@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Recria os 4 projetos de teste em evals/fixtures/ (spring, python, skillproj, vazio).
+# Recria os 5 projetos de teste em evals/fixtures/ (spring, python, skillproj, vazio, node).
 set -euo pipefail
 E=$(cd "$(dirname "$0")" && pwd)
 F=$E/fixtures
@@ -184,5 +184,148 @@ EOF
 # ---------- skillproj: cópia da skill v1 ----------
 K=$F/skillproj; mkdir -p $K; cp -r "$E/fixture-sources/skill-v1/." $K/
 
-for d in $P $Q $K; do (cd $d && git init -q && git add -A && git -c user.name=fx -c user.email=fx@exemplo.invalid commit -qm "estado inicial"); done
+# ---------- node: React 18 + TypeScript + Vite + Vitest, pnpm (v2.8, R13); sem node_modules ----------
+N=$F/node; mkdir -p $N/src/components
+cat > $N/package.json <<'EOF'
+{
+  "name": "vitrine",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.1",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.9",
+    "vitest": "^2.1.3"
+  }
+}
+EOF
+# shortcut: lockfile resumido (só os importadores), porque a fixture nunca instala nada; troque por um real se algum caso precisar instalar
+cat > $N/pnpm-lock.yaml <<'EOF'
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      react:
+        specifier: ^18.3.1
+        version: 18.3.1
+      react-dom:
+        specifier: ^18.3.1
+        version: 18.3.1(react@18.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: ^16.0.1
+        version: 16.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@types/react':
+        specifier: ^18.3.11
+        version: 18.3.11
+      '@types/react-dom':
+        specifier: ^18.3.1
+        version: 18.3.1
+      '@vitejs/plugin-react':
+        specifier: ^4.3.2
+        version: 4.3.2(vite@5.4.9)
+      jsdom:
+        specifier: ^25.0.1
+        version: 25.0.1
+      typescript:
+        specifier: ^5.6.3
+        version: 5.6.3
+      vite:
+        specifier: ^5.4.9
+        version: 5.4.9
+      vitest:
+        specifier: ^2.1.3
+        version: 2.1.3(jsdom@25.0.1)
+EOF
+cat > $N/tsconfig.json <<'EOF'
+{
+  "compilerOptions": {
+    "target": "ES2020", "lib": ["ES2020", "DOM"], "module": "ESNext", "moduleResolution": "bundler",
+    "jsx": "react-jsx", "strict": true, "noEmit": true, "skipLibCheck": true, "types": ["vitest/globals"]
+  },
+  "include": ["src"]
+}
+EOF
+cat > $N/vite.config.ts <<'EOF'
+/// <reference types="vitest" />
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  test: { environment: 'jsdom', globals: true },
+})
+EOF
+cat > $N/index.html <<'EOF'
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="UTF-8" /><title>Vitrine</title></head>
+  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>
+EOF
+cat > $N/src/main.tsx <<'EOF'
+import { createRoot } from 'react-dom/client'
+import { App } from './App'
+
+createRoot(document.getElementById('root')!).render(<App />)
+EOF
+cat > $N/src/App.tsx <<'EOF'
+import { CartaoProduto } from './components/CartaoProduto'
+
+export function App() {
+  return <CartaoProduto nome="Caneca" preco={39.9} />
+}
+EOF
+cat > $N/src/components/CartaoProduto.tsx <<'EOF'
+type Props = { nome: string; preco: number; esgotado?: boolean }
+
+export function CartaoProduto({ nome, preco, esgotado = false }: Props) {
+  return (
+    <div className="cartao">
+      <h2>{nome}</h2>
+      <p>R$ {preco.toFixed(2)}</p>
+      <button disabled={esgotado}>{esgotado ? 'Esgotado' : 'Comprar'}</button>
+    </div>
+  )
+}
+EOF
+cat > $N/src/components/CartaoProduto.test.tsx <<'EOF'
+import { render, screen } from '@testing-library/react'
+import { CartaoProduto } from './CartaoProduto'
+
+test('mostra nome e preço', () => {
+  render(<CartaoProduto nome="Caneca" preco={39.9} />)
+  expect(screen.getByText('Caneca')).toBeTruthy()
+  expect(screen.getByText('R$ 39.90')).toBeTruthy()
+})
+
+test('desabilita o botão quando esgotado', () => {
+  render(<CartaoProduto nome="Caneca" preco={39.9} esgotado />)
+  expect((screen.getByRole('button') as HTMLButtonElement).disabled).toBe(true)
+})
+EOF
+printf 'node_modules/\ndist/\n' > $N/.gitignore
+
+for d in $P $Q $K $N; do (cd $d && git init -q && git add -A && git -c user.name=fx -c user.email=fx@exemplo.invalid commit -qm "estado inicial"); done
 echo "fixtures criadas em $F"
