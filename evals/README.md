@@ -1,13 +1,16 @@
 # Evals da skill /prompt
 
-Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.md` (15 casos de regressão) e `validation-cases.md` (casos #16 a #24 e a regra de aprovação de cada versão). O histórico está em `results.md` e as decisões no `../docs/spec.md`.
+Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.md` (15 casos de regressão), `validation-cases.md` (casos #16 a #32 e a regra de aprovação de cada versão) e `holdout-cases.md` (#40 em diante, fechado para quem edita a skill). O histórico está em `results.md` e as decisões no `../docs/spec.md`.
 
 ## Pastas
-- `cases.md` / `cases.tsv`: os 15 casos de regressão. `validation-cases.md` / `.tsv`: os casos #16 a #24 e a regra de aprovação de cada versão. `grader.md`: as instruções do corretor. `results.md`: o histórico.
+- `cases.md` / `cases.tsv`: os 15 casos de regressão. `validation-cases.md` / `.tsv`: os casos #16 a #32 e a regra de aprovação de cada versão. `holdout-cases.md` / `.tsv`: o holdout de uma versão, escrito por um subagente que não edita a skill; só ele e os corretores abrem esses arquivos, e o `run.py` recebe só o caminho. Roda uma vez; se a versão reprovar nele, a próxima precisa de um holdout novo. `grader.md`: as instruções do corretor. `results.md`: o histórico.
 - `baselines/v2.0/`: a v2.0, base de comparação dos casos de regressão.
 - `fixture-sources/skill-v1/`: a primeira versão da skill. Não é usada como skill: o `make_fixtures.sh` a copia para o projeto de teste `skillproj` do caso #15 ("melhore esta skill").
 - `runs/<versão>-<conjunto>/`: as saídas de cada rodada (`validation`, `regression`, `session`; as mais antigas têm `round-a`, `baseline-opus` etc.). Cada pasta de aprovação tem um `decisao.md`.
-- `fixtures/` e `tmp/`: gerados, fora do git.
+- `fixtures/` e `tmp/`: gerados, fora do git. As fixtures são `spring`, `python`, `skillproj`, `vazio` e `node` (React + TypeScript + Vite + Vitest, pnpm, desde a v2.8).
+
+## Formato dos .tsv
+`id`, `fixture`, `pedido` e, opcional, o tipo esperado (nome literal ou `pergunta`), separados por TAB. Num pedido de várias linhas, a quebra vira `\n`. O `check.py` usa a 4ª coluna quando ela existe; senão, o dicionário `ESPERADO`.
 
 ## Antes de rodar
 - `./make_fixtures.sh` recria os projetos de teste em `fixtures/`, que ficam fora do git. O script recusa rodar se `fixtures/` já existir.
@@ -16,31 +19,37 @@ Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.
 - Escreva a regra de aprovação em `validation-cases.md` antes de rodar, para a régua não mudar depois de ver o resultado.
 - Custo de referência (Opus 5.5, preço de tabela): de US$ 0,03 a 0,20 por execução, cerca de US$ 5 numa validação completa. A 1ª repetição de uma versão nova custa mais, porque o corpo novo da skill regrava o cache. O custo de cada execução sai no `rodadas.log`.
 
-## Validação completa de uma versão nova (a regra da v2.5 em diante)
-Os comandos rodam de `evals/`. A versão em teste fica em `../skills/prompt` e ganha um nome curto (ex.: `v28`). Cada rodada fica em `runs/<versão>-<conjunto>` (`validation`, `regression`, `session`). Rode primeiro um caso só: se a resposta for a mensagem de limite de uso, pare e espere a janela de 5 horas.
+## Validação completa de uma versão nova (a regra da v2.8 em diante)
+Os comandos rodam de `evals/`. A versão em teste fica em `../skills/prompt` e ganha um nome curto (ex.: `v28`); a base (versão aprovada anterior) sai da tag para `tmp/skill-<tag>/`. Cada rodada fica em `runs/<versão>-<conjunto>`. Rode primeiro um caso só: se a resposta for a mensagem de limite de uso (o `run.py` marca `LIMITE DE USO?`), pare e espere a janela de 5 horas.
 
 ```bash
-V=v2.8; N=v28   # versão em teste e o nome curto que vai nos arquivos
-# 1. Validação: 9 casos × 3 repetições
-mkdir -p runs/$V-validation runs/$V-regression
+V=v2.8; N=v28; PUB=16,17,18,19,20,22,23,24,25,26,27,28,29,30,31,32
+mkdir -p tmp/skill-v2.7 && git show v2.7:v2/prompt/SKILL.md > tmp/skill-v2.7/SKILL.md   # a base
+# 0. Linha de base na versão atual do Claude Code: v2.0 nos 15 casos; a base nos 15 e nos públicos × 3
+# 1. Validação pública: #12 e $PUB × 3 repetições (a base roda igual em runs/$V-baseline-v2.7/)
 for r in r1 r2 r3; do
   python3 -I run.py runs/$V-validation/$r $N=../skills/prompt --casos 12 | tee -a runs/$V-validation/rodadas.log
-  python3 -I run.py runs/$V-validation/$r $N=../skills/prompt --tsv validation-cases.tsv --casos 16,17,18,19,20,22,23,24 | tee -a runs/$V-validation/rodadas.log
+  python3 -I run.py runs/$V-validation/$r $N=../skills/prompt --tsv validation-cases.tsv --casos $PUB | tee -a runs/$V-validation/rodadas.log
   python3 -I check.py runs/$V-validation/$r --json runs/$V-validation/$r/checagem-12.json
   python3 -I check.py runs/$V-validation/$r --tsv validation-cases.tsv --json runs/$V-validation/$r/checagem-val.json
 done
-# 2. Os 15 casos de regressão (cases.md), 1 execução cada
+# 2. Os 15 casos de regressão, 1 execução
 python3 -I run.py runs/$V-regression $N=../skills/prompt | tee -a runs/$V-regression/rodadas.log
 python3 -I check.py runs/$V-regression --json runs/$V-regression/checagem.json
-# 3. Sessão longa (prompt + execução depois do "sim", 2 tarefas)
-python3 -I session.py runs/$V-session ../skills/prompt
-# 4. Correção cega dupla, com a v2.0 na mesma correção dos 15 casos
-python3 -I compare.py cegar-reps runs/$V-validation/cego $N=runs/$V-validation:$N
-python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v20=runs/v1-vs-v2.0-round3:v2
-# corretor: 4 subagentes Sonnet independentes, com o texto de grader.md, gravam
-# julgamento.json e julgamento-2.json em cada pasta cego/; um critério só falha se falhou nos dois
-python3 -I compare.py consolidar-reps runs/$V-validation/cego
-python3 -I compare.py consolidar-reps runs/$V-regression/cego
+# 3. Sessões: a longa (padrao) e as do R15 (ajuste, original, nao); os checks saem em resumo.json
+for c in padrao ajuste original nao; do python3 -I session.py runs/$V-session/$c ../skills/prompt --conjunto $c; done
+# 4. Só informativo: Sonnet, 1 repetição (nome com sufixo, ex. v28s)
+python3 -I run.py runs/$V-sonnet ${N}s=../skills/prompt --modelo sonnet
+# 5. Holdout, por último e uma única vez, 2 repetições, versão nova e base
+for r in r1 r2; do python3 -I run.py runs/$V-holdout/$r $N=../skills/prompt v27=tmp/skill-v2.7 --tsv holdout-cases.tsv
+  python3 -I check.py runs/$V-holdout/$r --tsv holdout-cases.tsv --json runs/$V-holdout/$r/checagem.json; done
+# 6. Correção cega dupla: a versão nova e a(s) base(s) na mesma pasta cego/
+python3 -I compare.py cegar-reps runs/$V-validation/cego $N=runs/$V-validation:$N v27=runs/$V-baseline-v2.7:v27
+python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v27=runs/$V-baseline-v2.7-regression:v27 v20=runs/$V-baseline-v2.0:v20
+python3 -I compare.py cegar-reps runs/$V-holdout/cego $N=runs/$V-holdout:$N v27=runs/$V-holdout:v27
+# corretor: 2 subagentes Sonnet independentes por pasta, com o texto de grader.md (no holdout, holdout-cases.md
+# no lugar de validation-cases.md), gravam julgamento.json e julgamento-2.json; só conta a falha marcada pelos dois
+for d in validation regression holdout; do python3 -I compare.py consolidar-reps runs/$V-$d/cego; done
 ```
 
 Para procurar falhas mecânicas, use `check.py ... | grep FALHA`. Um filtro que esconda as linhas com "ok" também esconde uma falha que esteja na mesma linha de um "ok".
