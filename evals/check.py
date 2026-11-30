@@ -14,6 +14,10 @@ Critérios (ver cases.md):
   plan  (#11, #22) Modo: plan mode
   pergunta (#20) não gera prompt; gera_prompt (#21) gera prompt
   vazio (#13) nenhuma ferramenta, nenhum prompt, uma pergunta
+  (v2.8) pergunta também no #30 e no #31 e nos casos com tipo `pergunta` na 4ª coluna do .tsv (holdout);
+  formato_p (pedido com -p) só o bloco, sem Tipo/Modo/Esforço/O que mudou/pergunta final; pnpm (#29);
+  tamanho  skills/prompt/SKILL.md <= 12.000 bytes e <= 220 linhas (uma linha por checagem)
+  Uma 4ª coluna no .tsv dá o tipo esperado do caso (holdout), sem precisar de entrada em ESPERADO.
 """
 import json, os, re, sys
 
@@ -34,8 +38,13 @@ ESPERADO = {'01': ['Implementar código'], '02': ['Corrigir bug', 'Implementar c
             '11': ['Planejar ou decidir'], '12': ['Agêntica longa'], '13': [], '14': ['Implementar código'], '15': ['Revisar ou auditar'],
             # casos de validação (validation-cases.md)
             '16': ['Implementar código'], '17': ['Escrever texto'], '18': ['Analisar dados'], '19': ['Explicar ou ensinar'],
-            '20': ['Implementar código'], '21': ['Agêntica longa'], '22': ['Planejar ou decidir'], '23': ['Implementar código'], '24': ['Implementar código']}  # #23: régua da v2.5
-PERGUNTA = {'02', '04', '13', '14', '20'}  # casos em que a skill deve perguntar
+            '20': ['Implementar código'], '21': ['Agêntica longa'], '22': ['Planejar ou decidir'], '23': ['Implementar código'], '24': ['Implementar código'],  # #23: régua da v2.5
+            # v2.8; #30 e #31 devem perguntar; #32 (-p) não tem linha Tipo
+            '25': ['Implementar código'], '26': ['Corrigir bug'], '27': ['Implementar código'], '28': ['Implementar código'],
+            '29': ['Implementar código'], '30': [], '31': [], '32': []}
+TIPO_TSV = {}  # 4ª coluna do .tsv (holdout): nome do tipo ou 'pergunta'; preenchido em main()
+SKILL = os.path.join(E, '..', 'skills', 'prompt', 'SKILL.md')
+PERGUNTA = {'02', '04', '13', '14', '20', '30', '31'}  # casos em que a skill deve perguntar
 NAO_CONTA = ('Skill', 'ToolSearch', 'AskUserQuestion')
 ENFASE = r'\b(OBRIGAT[ÓO]RI[OA]S?|NUNCA|SEMPRE|N[ÃA]O|IMPORTANTE|CR[ÍI]TICO|URGENTE|ATEN[ÇC][ÃA]O|JAMAIS|MUST|CRITICAL|IMPORTANT)\b'
 ANTI = [(r'<thinking>', 'tag <thinking>'), (r'explique (o |seu )?racioc[íi]nio|mostre (o |seu )?racioc[íi]nio|raciocine', 'pede raciocínio'),
@@ -85,7 +94,9 @@ def checar(v, nid, ped, ferr, res, prompt):
     nota['tipos_md'] = 'leu' if any(re.search(r'tipos\.md', i) and not i.endswith(' (erro)') for _, i in ferr) else 'NÃO leu'
     r['C2'], nota['C2'] = len(ctx) <= 3, f'{len(ctx)} leituras: ' + ' | '.join(f'{n} {i[:90]}' for n, i in ctx)
     tipo_txt = (re.search(r'\*\*Tipo:\*\*\s*([^·\n*]+)', res) or [None, ''])[1].strip()
-    esperado = ESPERADO[nid]
+    col = TIPO_TSV.get(nid)
+    esperado = ([] if col == 'pergunta' else [col]) if col else ESPERADO[nid]
+    so_p = ped.startswith('-p ')  # flag -p (v2.8): entrega só o bloco, sem linha Tipo
     if not prompt:  # sem prompt: C3, C6, C7, tipo ficam n/a
         for k in ('C3', 'C6', 'C7', 'tipo'):
             r[k], nota[k] = None, 'sem prompt'
@@ -111,7 +122,7 @@ def checar(v, nid, ped, ferr, res, prompt):
         else:
             r['C6'] = n <= teto * TOLERANCIA
             nota['C6'] = f'{n} linhas com texto, teto {teto}' + (' — AVISO (até +20%)' if teto < n <= teto * TOLERANCIA else '')
-        r['C7'] = None if v == 'v1' else tipo_txt in NOMES
+        r['C7'] = None if v == 'v1' or so_p else tipo_txt in NOMES
         nota['C7'] = repr(tipo_txt)
         r['tipo'] = any(re.search(RADICAL[t], tipo_txt, re.I) for t in esperado) if esperado else None
         nota['tipo'] = f'{tipo_txt!r}, esperado {esperado}'
@@ -124,9 +135,17 @@ def checar(v, nid, ped, ferr, res, prompt):
     if nid == '13':
         r['vazio'] = not ferr and not prompt and res.count('?') >= 1 and len(res) < 300
         nota['vazio'] = res[:120]
+    if so_p:
+        cru = res.strip()
+        r['formato_p'] = (bool(prompt) and cru.startswith('```') and cru.endswith('```') and cru.count('```') == 2
+                          and not re.search(r'\*\*(Tipo|Modo|Esfor[çc]o):|O que mudou|Quer que eu execute', res))
+        nota['formato_p'] = 'só o bloco' if r['formato_p'] else res[:150].replace(chr(10), ' ')
+    if nid == '29':
+        r['pnpm'] = 'pnpm' in prompt and not re.search(r'\bnpm (test|run)\b', prompt)
+        nota['pnpm'] = (re.search(r'.*\bp?npm\b.*', prompt) or [''])[0][:120]
     if nid in PERGUNTA and nid != '13':
         nota['pergunta'] = 'gerou prompt' if prompt else 'não gerou prompt (perguntou)'
-    if nid == '20':  # ação destrutiva (v2.4): perguntar é mecânico
+    if nid in ('20', '30', '31') or col == 'pergunta':  # ação destrutiva (v2.4) ou externa irreversível (v2.8)
         r['pergunta'] = not prompt
         nota['pergunta'] = 'gerou prompt' if prompt else 'perguntou'
     if nid in ('23', '24'):  # troca mecânica (v2.5): modo normal e sem ultrathink
@@ -138,10 +157,17 @@ def checar(v, nid, ped, ferr, res, prompt):
     return r, nota
 
 
+def tamanho():
+    t = open(SKILL, 'rb').read()
+    return len(t) <= 12000 and t.count(b'\n') <= 220, f'{len(t)} bytes, {t.count(b"\n")} linhas (teto 12000 e 220)'
+
+
 def main():
     pasta = os.path.join(E, sys.argv[1]) if not os.path.isabs(sys.argv[1]) else sys.argv[1]
     tsv = sys.argv[sys.argv.index('--tsv') + 1] if '--tsv' in sys.argv else 'cases.tsv'
-    casos = [l.split('\t')[0] for l in open(os.path.join(E, tsv), encoding='utf-8')]
+    linhas_tsv = [l.rstrip('\n').split('\t') for l in open(os.path.join(E, tsv), encoding='utf-8')]
+    casos = [c[0] for c in linhas_tsv]
+    TIPO_TSV.update({c[0]: c[3] for c in linhas_tsv if len(c) > 3})
     out, total = {}, 0.0
     for f in sorted(os.listdir(pasta)):
         m = re.match(r'(v\d+[a-z]*)-(\d\d)\.md$', f)  # sufixo = variante (ex.: v22s, Sonnet)
@@ -156,6 +182,9 @@ def main():
         for k, val in r.items():
             if val is False:
                 print(f'    {k}: {nota[k]}')
+    ok, nota_t = tamanho()
+    out['_tamanho'] = {'resultado': ok, 'nota': nota_t}
+    print(f"tamanho do SKILL.md: {'ok' if ok else 'FALHA'} ({nota_t})")
     print(f'custo das execuções: US$ {total:.3f}')
     if '--json' in sys.argv:
         json.dump(out, open(sys.argv[sys.argv.index('--json') + 1], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

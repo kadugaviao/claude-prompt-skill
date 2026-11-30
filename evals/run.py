@@ -1,23 +1,24 @@
 """Roda os casos de evals/cases.tsv com `claude -p "/prompt <pedido>"`.
 
-Uso: python3 -I evals/run.py <saida> <versao=pasta-da-skill> [...] [--casos 01,02] [--paralelo 5] [--so-md] [--tsv cases.tsv]
+Uso: python3 -I evals/run.py <saida> <versao=pasta-da-skill> [...] [--casos 01,02] [--paralelo 5] [--so-md] [--tsv cases.tsv] [--modelo opus]
 Ex.: python3 -I evals/run.py runs/v2.8-regression v28=../skills/prompt
 
 Cada versão ganha um HOME próprio em evals/tmp/home/<versao>/ com só aquela skill instalada.
+No .tsv, `\n` no pedido vira quebra de linha (pedidos de várias linhas); uma 4ª coluna (tipo esperado) é ignorada aqui.
 O token OAuth vai por variável de ambiente (CLAUDE_CODE_OAUTH_TOKEN); nenhum arquivo de credencial é copiado.
 """
-import glob, json, os, shutil, subprocess, sys
+import glob, json, os, re, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
 E = os.path.dirname(os.path.abspath(__file__))
 args = sys.argv[1:]
-COM_VALOR = ('--casos', '--paralelo', '--tsv')
+COM_VALOR = ('--casos', '--paralelo', '--tsv', '--modelo')
 # effortLevel no settings não vale para o Opus 5.5 (docs model-config); --effort vale para a sessão.
 # Um `effort` no frontmatter da skill passa por cima, e a checagem pós-execução acusa.
 ESFORCO = 'medium'
 # Versão da linha de base: outra versão muda o prompt de sistema e o custo. O binário é compartilhado
 # com as sessões do usuário, então DISABLE_AUTOUPDATER só protege estas execuções; a checagem é a trava.
-VERSAO = '2.1.323'
+VERSAO = '2.1.332'
 # Chama o binário da versão fixada, não o `claude` do PATH (que se atualiza com as sessões do usuário).
 # shortcut: o atualizador apaga versões antigas com o tempo; se sumir, mude VERSAO e rode a linha de base de novo.
 CLAUDE = os.path.expanduser(f'~/.local/share/claude/versions/{VERSAO}')
@@ -42,7 +43,7 @@ for v, src in versoes.items():
     if os.path.isdir(skill):
         shutil.rmtree(skill)  # só a pasta da skill dentro do HOME temporário
     shutil.copytree(os.path.join(E, src), skill)
-    json.dump({'model': 'opus'}, open(os.path.join(home, '.claude', 'settings.json'), 'w'))
+    json.dump({'model': opts.get('--modelo', 'opus')}, open(os.path.join(home, '.claude', 'settings.json'), 'w'))
 
 
 def token():
@@ -55,13 +56,13 @@ def rel(s):
 
 
 def roda(job):
-    v, (nid, fx, ped) = job
+    v, (nid, fx, ped) = job[0], job[1][:3]
     env = {k: val for k, val in os.environ.items() if k not in LIMPAR}
     env.update(HOME=os.path.join(E, 'tmp/home', v), CLAUDE_CODE_OAUTH_TOKEN=token(), DISABLE_AUTOUPDATER='1')
     raw = os.path.join(saida, 'raw', f'{v}-{nid}.jsonl')
     with open(raw, 'w') as out, open(raw + '.err', 'w') as err:
         skill_dir = os.path.join(E, 'tmp/home', v, '.claude', 'skills', 'prompt')
-        r = subprocess.run([CLAUDE, '-p', f'/prompt {ped}'.rstrip(), '--output-format', 'stream-json', '--verbose',
+        r = subprocess.run([CLAUDE, '-p', f'/prompt {ped}'.rstrip().replace('\\n', '\n'), '--output-format', 'stream-json', '--verbose',
                             '--add-dir', skill_dir, '--effort', ESFORCO],
                            cwd=os.path.join(E, 'fixtures', fx), env=env, stdout=out, stderr=err,
                            stdin=subprocess.DEVNULL, timeout=900)
@@ -133,12 +134,14 @@ def gera_md(v, nid, fx, ped, raw, code):
            for i, (tid, n, inp) in enumerate(tools, 1)] or ['(nenhuma)']
     md += ['', '## Resposta final', '', res, '']
     open(os.path.join(saida, f'{v}-{nid}.md'), 'w', encoding='utf-8').write('\n'.join(md))
-    return f'{v}-{nid} exit={code} ${cost:.3f}' + ('' if ok else f' ERRO: esforço {sorted(map(str, ef))} (esperado {ESFORCO}), versão {sorted(map(str, ver))} (esperada {VERSAO})'), ok
+    # resposta de limite de uso não vale como execução: parar e esperar a janela (evals/README.md)
+    limite = ' LIMITE DE USO?' if re.search(r'hit your limit|usage limit|limite de uso|rate limit', res, re.I) else ''
+    return f'{v}-{nid} exit={code} ${cost:.3f}{limite}' + ('' if ok else f' ERRO: esforço {sorted(map(str, ef))} (esperado {ESFORCO}), versão {sorted(map(str, ver))} (esperada {VERSAO})'), ok
 
 
 if '--so-md' in args:
     for v in versoes:
-        for nid, fx, ped in casos:
+        for nid, fx, ped, *_ in casos:
             print(gera_md(v, nid, fx, ped, os.path.join(saida, 'raw', f'{v}-{nid}.jsonl'), 0)[0])
     sys.exit()
 jobs = [(v, c) for v in versoes for c in casos]
