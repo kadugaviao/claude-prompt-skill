@@ -84,7 +84,7 @@ CA: o campo `Tipo:` contém um dos 9 nomes; nos casos de teste, o tipo bate com 
 
 **RF-04 · Coleta de contexto barata.** Dentro de um projeto, a skill faz no máximo 3 chamadas de leitura:
 1. Estrutura do projeto (raiz e `src/`).
-2. Arquivo de build (`pom.xml`, `build.gradle(.kts)` ou `pyproject.toml`/`requirements.txt`).
+2. Manifesto de build ou de pacotes (`pom.xml`, `build.gradle(.kts)`, `pyproject.toml`, `requirements.txt`, `package.json`, `*.csproj`; v2.8, D31). Cada chamada de ferramenta conta como uma leitura; o que faltar ler vai em "Arquivos a ler", para o executor.
 3. Uma leitura do alvo da tarefa, por exemplo `git diff --stat` numa revisão ou o arquivo citado no pedido.
 
 A skill não lê o CLAUDE.md da raiz, que já está carregado. Fora de um projeto, não faz nenhuma chamada.
@@ -136,8 +136,8 @@ CA: no caso de teste com anti-padrão, ele não aparece no prompt e é citado em
 **RF-16 · Sem duplicar o CLAUDE.md.** O prompt não repete convenções que já estão no CLAUDE.md carregado e só inclui convenções que mudariam o resultado.
 CA: nenhuma frase do prompt repete regra do CLAUDE.md (conferência manual nos casos de teste). Fonte: P-G4. Confiança: alta.
 
-**RF-17 · Idioma.** O prompt e a entrega são escritos em pt-BR. Código, identificadores, comandos e mensagens de erro ficam no original.
-CA: prosa em português; tokens técnicos idênticos ao original. Fonte: P-G6. Confiança: baixa quanto ao benefício de não traduzir; alta quanto a ser a sua preferência.
+**RF-17 · Idioma.** O prompt sai no idioma do pedido (alinhado ao SKILL.md na v2.8, D31). Código, identificadores, comandos e mensagens de erro ficam no original.
+CA: prosa no idioma do pedido (caso #27, em inglês); tokens técnicos idênticos ao original. Fonte: P-G6. Confiança: baixa quanto ao benefício de não traduzir; alta quanto a ser a sua preferência.
 
 **RF-18 · Exemplos só quando necessários.** O prompt traz um exemplo de saída em `<example>` só se o formato não for óbvio ou se o usuário tiver dado um exemplo. Nesse caso, a skill usa o exemplo do usuário.
 CA: nos casos de teste comuns, nenhum `<example>`; no caso de saída em formato específico, um exemplo. Fonte: P-B7, P-A4. Confiança: média.
@@ -163,7 +163,7 @@ CA: os 4 elementos aparecem nessa ordem; o prompt está num único bloco `text`;
 Fora disso, o prompt não contém instruções sobre quanto pensar.
 CA: com esforço alto, a linha 1 é `ultrathink` e a entrega cita `/effort xhigh`; com esforço padrão, nenhum `ultrathink`; em nenhum caso aparecem "pense" ou "raciocine". Fonte: P-B1; mecanismo confirmado pelo usuário. Confiança: alta.
 
-**RF-22 · Aprovação e ajuste.** Se a resposta for "sim" (ou equivalente), a skill executa o prompt como se o usuário o tivesse enviado. Se o usuário pedir um ajuste, a skill reescreve só as partes afetadas e entrega de novo no formato do RF-20.
+**RF-22 · Aprovação e ajuste.** Se a resposta for "sim" (ou equivalente), a skill executa o prompt como se o usuário o tivesse enviado. Se o usuário pedir um ajuste, a skill reescreve só as partes afetadas e entrega de novo no formato do RF-20. Desde a v2.8, a entrega lista quatro saídas: sim, ajuste, "usa o original" (executa o pedido original, sem a reescrita) e não (encerra sem executar nada). Coberto pelos conjuntos `ajuste`, `original` e `nao` do `session.py` (D31).
 CA: depois de "sim", a próxima ação é o primeiro passo do prompt. Depois de um ajuste, as seções não afetadas ficam idênticas (diff textual). Fonte: v1 (testado), P-G6. Confiança: alta (minha).
 
 ## 5. Requisitos não funcionais
@@ -175,7 +175,7 @@ CA: depois de "sim", a próxima ação é o primeiro passo do prompt. Depois de 
 | RNF-03 | — | Fundido no RNF-01 (antes: soma dos dois arquivos) | — |
 | RNF-04 | Tamanho do prompt gerado | Linhas com texto (sem cabeçalhos e linhas em branco) até o teto da faixa da tabela abaixo; até +20% é aviso, salvo enchimento apontado pelo corretor (D20); quando passaria, o conteúdo excedente vira referência a arquivo. Ficar abaixo do piso não é falha | P-G5 · média nas pontas; baixa (minha) nas faixas intermediárias |
 | RNF-05 | Custo por execução | ≤ 3 chamadas de contexto, e no máximo 1 AskUserQuestion (a skill inteira já vem carregada, sem leitura extra); zero subagentes e zero buscas na web | P-A9 · alta (minha) |
-| RNF-06 | Idioma | pt-BR em toda a skill e nos prompts gerados | P-G6 · baixa (benefício), alta (preferência) |
+| RNF-06 | Idioma | pt-BR em toda a skill; o prompt gerado sai no idioma do pedido (RF-17, D31) | P-G6 · baixa (benefício), alta (preferência) |
 | RNF-07 | Compatibilidade | Frontmatter válido; a skill aparece em `/` e não é invocada pelo modelo sozinha | Teste da v1 |
 
 Faixa de tamanho do prompt gerado, contando as linhas do bloco `text`:

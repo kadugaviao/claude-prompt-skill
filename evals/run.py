@@ -135,7 +135,7 @@ def gera_md(v, nid, fx, ped, raw, code):
     md += ['', '## Resposta final', '', res, '']
     open(os.path.join(saida, f'{v}-{nid}.md'), 'w', encoding='utf-8').write('\n'.join(md))
     # resposta de limite de uso não vale como execução: parar e esperar a janela (evals/README.md)
-    limite = ' LIMITE DE USO?' if re.search(r'hit your limit|usage limit|limite de uso|rate limit', res, re.I) else ''
+    limite = ' LIMITE DE USO?' if re.search(r'hit your .{0,20}limit|usage limit|limite de uso|rate limit', res, re.I) else ''
     return f'{v}-{nid} exit={code} ${cost:.3f}{limite}' + ('' if ok else f' ERRO: esforço {sorted(map(str, ef))} (esperado {ESFORCO}), versão {sorted(map(str, ver))} (esperada {VERSAO})'), ok
 
 
