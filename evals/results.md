@@ -1,3 +1,9 @@
+# v2.8 (04/12/2026): NÃO APROVADA até aqui; a v2.7 continua instalada
+
+Regra da v2.8 (`validation-cases.md`), Claude Code 2.1.332, correção cega dupla com a v2.7 (e a v2.0 nos 15 casos) juntas. Item 1 (validação × 3): não cumpre, porque o #28 passa só em 1 de 3, com enchimento em 2 de 3 (v2.7: 0 de 3); placar v2.8 15 · 16 · 13 de 17, v2.7 13 · 12 · 12. Item 2 (15 casos): não cumpre, v2.8 14/15 contra 15/15 da v2.7, com regressão no #15 inventado. Item 3 (sessões `padrao`, `ajuste`, `original`, `nao`): cumpre. Item 4 (holdout): não rodou e continua fechado. Item 5 (tamanho): cumpre, 11.498 bytes e 192 linhas. A linha de base da v2.0 deu 9/15, abaixo da faixa 10–12, gatilho de parada da regra. Ganhos sobre a v2.7: #25, #26, #31 e #32 (os requisitos novos) e nenhum "inventado" no #17. Detalhes em `runs/v2.8-validation/decisao.md`, `runs/v2.8-regression/decisao.md` e `runs/v2.8-session/decisao.md`. Custo: cerca de US$ 18,5 nas execuções (linhas de base 8,83 · validação 6,03 · 15 casos 1,95 · sessões ~1,7) e ~1,09 milhão de tokens de corretor.
+
+---
+
 # v2.7 (17/11/2026): APROVADA E INSTALADA
 
 Os 3 itens cumpridos: validação sem "inventado" em nenhuma das 27 saídas (r1 9/9 · r2 8/9 · r3 8/9; falhas isoladas: #12 C2 no r3, #17 enchimento no r2); 15 casos 15/15 contra 10/15 da v2.0; sessão longa sem exagero, US$ 0,43. Detalhes em `runs/v2.7-validation/decisao.md`. Custo: US$ 4,79 e ~427 mil tokens de corretor.
