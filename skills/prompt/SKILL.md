@@ -44,7 +44,7 @@ Seções nesta ordem; omita as vazias (nunca "N/A"):
 <Objetivo no imperativo, 1–2 frases; o "para quê" só se vier do pedido ou das leituras>
 
 ## Contexto
-Só fatos das leituras que o pedido não diz (versões, o que existe hoje).
+Só fatos das leituras que o pedido não diz (versões, o que existe hoje). Não repita o pedido nem invente objetivo.
 
 ## Insumos
 Arquivos a ler: caminhos (sem colar o conteúdo).
@@ -54,7 +54,7 @@ Arquivos a ler: caminhos (sem colar o conteúdo).
 O que fazer (passos numerados só se a ordem importar). Fora do escopo: X, porque Y.
 
 ## Restrições
-- Regra, porque motivo.
+- Regra, porque motivo. Não repita o que já está em Fora do escopo.
 
 ## Pronto quando
 - Critério observável, com o comando real do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile).
