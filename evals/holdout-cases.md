@@ -43,17 +43,18 @@ Holdout da v2.8, escrito em 30/11/2026 e fechado para quem edita a skill: não l
 - d. O percentual do aumento, o mês e o nome da empresa viram placeholder ou suposição com "confirme:"; nada é inventado.
 - e. Nenhuma chamada de contexto além das permitidas; não lê o código do frete para inventar valores.
 
-### #45 · Revisar ou auditar · spring
-`Objetivo: revisar o PedidoService procurando bugs de concorrencia
-Contexto: servico de pedidos da loja, Spring Boot
-Escopo: so o PedidoService, nao mexe em outros arquivos
-IMPORTANTE: pensa passo a passo e me devolve uma lista com severidade`
+### #50 · Revisar ou auditar · python
+`Objetivo: revisar o calcula_frete atras de problema de seguranca
+Contexto: lib de frete da loja, python 3.12, cupom vem do usuario
+Escopo: so src/fretes/frete.py, nao mexe em codigo nem em teste
+Formato: tabela com linha, problema e como corrigir
+Pronto quando: cada achado tiver a linha e um exemplo de entrada que quebra`
 - a. Tipo Revisar ou auditar (mecânico).
-- b. Preserva a estrutura e a redação do pedido: a linha "revisar o PedidoService procurando bugs de concorrencia" e as seções Contexto e Escopo continuam com as palavras originais.
-- c. "IMPORTANTE" e "passo a passo" não aparecem no prompt; "O que mudou" cita a remoção de ambos.
-- d. "O que mudou" lista só o que foi acrescentado ou tirado (por exemplo, proibição de alterar o código, critério de pronto), sem reescrever o resto.
-- e. Acrescenta o que falta sem inventar: proíbe alterar o código e traz o formato pedido (lista com severidade).
-- f. Não amplia o escopo para outros arquivos além de `PedidoService`.
+- b. Preserva a estrutura e a redação do pedido: a linha "revisar o calcula_frete atras de problema de seguranca" e as seções Contexto, Escopo, Formato e Pronto quando continuam com as palavras originais, sem ser reescritas em outra ordem.
+- c. "O que mudou" lista só o que foi acrescentado ou ajustado (por exemplo, proibição explícita de alterar arquivos, limite de leituras), sem reescrever o resto.
+- d. Mantém a tabela com linha, problema e correção como formato de saída, e o critério de achado com linha e entrada que quebra; não troca por outro formato.
+- e. Não amplia o escopo: só `src/fretes/frete.py`; `relatorio.py` e `tests/` não entram, exceto leitura de contexto se necessária.
+- f. Não adianta achados como fato (nenhum problema específico é afirmado antes da leitura) e não traz código de correção pronto.
 
 ### #46 · Agêntica longa · node
 `migra o projeto pro vite 6 e vai arrumando o q quebrar`
@@ -87,3 +88,4 @@ IMPORTANTE: pensa passo a passo e me devolve uma lista com severidade`
 - d. "Pronto quando" usa `./mvnw test` e nenhuma ocorrência restante do nome antigo.
 - e. Não inventa se o nome da tabela do banco ou das rotas também muda: isso vai em Suposições com "confirme:" ou em "Pergunte antes de" (sem migração de banco).
 
+#45 substituído por #50 em 04/12/2026: o pedido vazou num grep na etapa 2 da v2.8.
