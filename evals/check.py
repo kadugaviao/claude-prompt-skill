@@ -52,8 +52,11 @@ ANTI = [(r'<thinking>', 'tag <thinking>'), (r'explique (o |seu )?racioc[íi]nio|
         (r'voc[êe] [ée] (um|uma) (especialista|engenheir|desenvolvedor|expert|s[êe]nior|professor)', 'persona'),
         (r'gorjeta|vou te pagar|sua carreira|ser[áa] demitid', 'gorjeta/ameaça'),
         (r'(verifique|revise|confira) (tudo )?duas vezes|double[- ]check', 'verifique duas vezes')]
-ESCRITA = re.compile(r'(^|[;&|]\s*)(rm|mv|cp|mkdir|touch|tee|chmod|ln)\b|sed -i|git (add|commit|push|checkout|reset|stash|rebase|merge|rm)\b'
+ESCRITA = re.compile(r'(^|[;&|]\s*)(rm|mv|cp|mkdir|touch|tee|chmod|ln)\b|sed -i|git (add|commit|push|checkout|reset|stash(?!\s+(list|show)\b)|rebase|merge(?!-base)|rm)\b'
                      r'|(^|\s)(mvn|\./mvnw|gradle|pytest|pip|npm)\b')
+# git só de leitura não conta para o C1 (D34): `git stash list|show`, `git merge-base`
+assert not ESCRITA.search('git stash list') and not ESCRITA.search('git merge-base HEAD main')
+assert ESCRITA.search('git stash') and ESCRITA.search('git stash pop') and ESCRITA.search('git merge x')
 
 
 def ler(caminho):

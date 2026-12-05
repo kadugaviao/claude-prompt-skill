@@ -18,12 +18,12 @@ COM_VALOR = ('--casos', '--paralelo', '--tsv', '--modelo')
 ESFORCO = 'medium'
 # Versão da linha de base: outra versão muda o prompt de sistema e o custo. O binário é compartilhado
 # com as sessões do usuário, então DISABLE_AUTOUPDATER só protege estas execuções; a checagem é a trava.
-VERSAO = '2.1.332'
-# Chama o binário da versão fixada, não o `claude` do PATH (que se atualiza com as sessões do usuário).
-# shortcut: o atualizador apaga versões antigas com o tempo; se sumir, mude VERSAO e rode a linha de base de novo.
-CLAUDE = os.path.expanduser(f'~/.local/share/claude/versions/{VERSAO}')
+VERSAO = '2.1.337'
+# Chama uma cópia do binário fora de ~/.local/share/claude/versions, que o atualizador limpa (apagou a 2.1.323
+# e a 2.1.332 no meio de rodadas); o `claude` do PATH se atualiza com as sessões do usuário (D33).
+CLAUDE = os.path.expanduser(f'~/.local/share/claude-evals/{VERSAO}')
 if not os.path.exists(CLAUDE):
-    sys.exit(f'binário {CLAUDE} não existe: mude VERSAO e rode a linha de base de novo (README)')
+    sys.exit(f'binário {CLAUDE} não existe: copie-o de ~/.local/share/claude/versions/{VERSAO} (README)')
 opts = {a: args[i + 1] for i, a in enumerate(args) if a in COM_VALOR}
 pos = [a for i, a in enumerate(args) if not a.startswith('--') and (i == 0 or args[i - 1] not in COM_VALOR)]
 saida = os.path.join(E, pos[0])

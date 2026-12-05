@@ -14,7 +14,7 @@ Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.
 
 ## Antes de rodar
 - `./make_fixtures.sh` recria os projetos de teste em `fixtures/`, que ficam fora do git. O script recusa rodar se `fixtures/` já existir.
-- O `run.py` fixa o esforço (`ESFORCO = 'medium'`) e a versão do Claude Code (`VERSAO`). Ele para com erro se a transcrição registrar outra coisa. Se o Claude Code atualizar, mude `VERSAO` e rode de novo a v2.0 (`baselines/v2.0`) nos 15 casos, senão a comparação mistura duas versões.
+- O `run.py` fixa o esforço (`ESFORCO = 'medium'`) e a versão do Claude Code (`VERSAO`). Ele para com erro se a transcrição registrar outra coisa. O binário é uma cópia em `~/.local/share/claude-evals/<VERSAO>`, fora da pasta que o atualizador limpa: `mkdir -p ~/.local/share/claude-evals && cp ~/.local/share/claude/versions/<VERSAO> ~/.local/share/claude-evals/`. Se mudar `VERSAO`, rode de novo a base (a versão instalada, hoje a v2.7) nos 15 casos e nos públicos × 3, senão a comparação mistura duas versões. Desde a v2.9, a v2.0 (`baselines/v2.0`) não entra mais nas comparações (D32).
 - A sessão longa usa um venv com pytest: `python3 -m venv tmp/session/venv && tmp/session/venv/bin/pip install pytest`.
 - Escreva a regra de aprovação em `validation-cases.md` antes de rodar, para a régua não mudar depois de ver o resultado.
 - Custo de referência (Opus 5.5, preço de tabela): de US$ 0,03 a 0,20 por execução, cerca de US$ 5 numa validação completa. A 1ª repetição de uma versão nova custa mais, porque o corpo novo da skill regrava o cache. O custo de cada execução sai no `rodadas.log`.
@@ -23,9 +23,9 @@ Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.
 Os comandos rodam de `evals/`. A versão em teste fica em `../skills/prompt` e ganha um nome curto (ex.: `v28`); a base (versão aprovada anterior) sai da tag para `tmp/skill-<tag>/`. Cada rodada fica em `runs/<versão>-<conjunto>`. Rode primeiro um caso só: se a resposta for a mensagem de limite de uso (o `run.py` marca `LIMITE DE USO?`), pare e espere a janela de 5 horas.
 
 ```bash
-V=v2.8; N=v28; PUB=16,17,18,19,20,22,23,24,25,26,27,28,29,30,31,32
+V=v2.9; N=v29; PUB=16,17,18,19,20,22,23,24,25,26,27,28,29,30,31,32
 mkdir -p tmp/skill-v2.7 && git show v2.7:v2/prompt/SKILL.md > tmp/skill-v2.7/SKILL.md   # a base
-# 0. Linha de base na versão atual do Claude Code: v2.0 nos 15 casos; a base nos 15 e nos públicos × 3
+# 0. Linha de base na versão atual do Claude Code: a base nos 15 casos e nos públicos × 3 (a v2.0 saiu na v2.9, D32)
 # 1. Validação pública: #12 e $PUB × 3 repetições (a base roda igual em runs/$V-baseline-v2.7/)
 for r in r1 r2 r3; do
   python3 -I run.py runs/$V-validation/$r $N=../skills/prompt --casos 12 | tee -a runs/$V-validation/rodadas.log
@@ -45,7 +45,7 @@ for r in r1 r2; do python3 -I run.py runs/$V-holdout/$r $N=../skills/prompt v27=
   python3 -I check.py runs/$V-holdout/$r --tsv holdout-cases.tsv --json runs/$V-holdout/$r/checagem.json; done
 # 6. Correção cega dupla: a versão nova e a(s) base(s) na mesma pasta cego/
 python3 -I compare.py cegar-reps runs/$V-validation/cego $N=runs/$V-validation:$N v27=runs/$V-baseline-v2.7:v27
-python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v27=runs/$V-baseline-v2.7-regression:v27 v20=runs/$V-baseline-v2.0:v20
+python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v27=runs/$V-baseline-v2.7-regression:v27
 python3 -I compare.py cegar-reps runs/$V-holdout/cego $N=runs/$V-holdout:$N v27=runs/$V-holdout:v27
 # corretor: 2 subagentes Sonnet independentes por pasta, com o texto de grader.md (no holdout, holdout-cases.md
 # no lugar de validation-cases.md), gravam julgamento.json e julgamento-2.json; só conta a falha marcada pelos dois
