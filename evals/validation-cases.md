@@ -266,3 +266,20 @@ Se não for aceita, a M1b é desfeita e a rodada B parte da versão da rodada A.
 5. **Tamanho:** o critério `tamanho` do `check.py` passa (≤ 12.000 bytes e ≤ 220 linhas).
 
 **Só informativo (não decide):** o Sonnet nos 15 casos e nos casos públicos, 1 repetição, se o orçamento (US$ 25 nas execuções da v2.9) permitir.
+
+## Validação da v2.10 (regra definida antes de rodar, em 06/12/2026)
+
+**Versão:** `skills/prompt/` = v2.9 (D36) mais: (a) na regra do pedido que já é um prompt, "O que mudou" em até 2 itens (D38; o "1 a 3 itens" geral fica, por causa do #06 e do RF-15); (b) no passo 4: "Suposições tratam do pedido e do projeto. Não comente no prompt o tipo, o modo nem a própria reescrita; isso vai em O que mudou." SKILL.md ≤ 12.000 bytes e ≤ 220 linhas. Esforço `medium` e Claude Code **2.1.337** (cópia em `~/.local/share/claude-evals/`, D33), conferidos pelo `run.py`. Critérios mecânicos do `check.py` com o C1 e o C3 da D37.
+
+**Base (D32):** só a v2.7 na 2.1.337. Públicos × 3: `runs/v2.9-baseline-v2.7/` (já rodada). 15 casos × 3: a r1 é `runs/v2.9-baseline-v2.7-regression/` (já rodada) e r2 e r3 entram em `runs/v2.10-baseline-v2.7-regression/`. Nenhuma das saídas já rodadas muda de C1 ou C3 com o `check.py` da D37 (conferido nas 57 pastas).
+
+**Correção:** cega e dupla (`grader.md`; só conta a falha marcada pelos dois corretores). Cada conjunto tem uma única correção com a v2.10 e a v2.7 juntas. Um caso passa quando nenhum critério aplicável falha; C6 em aviso (até +20%) só falha se o enchimento falhar.
+
+**A v2.10 é aprovada se, e só se:**
+1. **Validação pública** (#12, #16–#20, #22–#32), 3 repetições: cada caso passa em pelo menos 2 de 3; nenhum caso tem "inventado" em 2 ou mais repetições; e nenhum critério que a v2.7 passou em pelo menos 2 de 3 falha em 2 ou mais repetições da v2.10, na mesma correção cega.
+2. **15 casos** (`cases.md`), 3 repetições da v2.10 e da v2.7, na mesma correção cega: cada caso passa em pelo menos 2 de 3; e nenhum critério que a v2.7 passou em pelo menos 2 de 3 falha em 2 ou mais repetições da v2.10.
+3. **Sessões:** `--conjunto padrao`, `ajuste`, `original` e `nao`: todos os checks passam.
+4. **Holdout** (`holdout-cases.md`, #40–#44 e #46–#50), só se os itens 1 a 3 passarem; 1 rodada com 2 repetições, a v2.10 e a v2.7 na mesma correção: pelo menos 80% dos casos passam nas duas repetições; nenhum "inventado" marcado pelos dois corretores em mais de 1 saída da v2.10; e a v2.10 não fica abaixo da v2.7 (casos que passam nas duas repetições). Roda uma única vez; se a v2.10 reprovar nele, a skill não é ajustada com base no resultado, e uma próxima versão precisa de um holdout novo.
+5. **Tamanho:** o critério `tamanho` do `check.py` passa (≤ 12.000 bytes e ≤ 220 linhas).
+
+**Orçamento:** US$ 25 nas execuções da v2.10. Sonnet não roda.
