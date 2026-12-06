@@ -73,7 +73,8 @@ Regras:
 - Não resolva a tarefa: não antecipe diagnóstico, causa, conclusão nem solução. O que as leituras mostraram entra como fato, não como resposta.
 - Preserve literalmente identificadores, caminhos, erros e números do pedido.
 - Requisito ou fato que não está no pedido nem nas leituras vai em Suposições com "confirme:", não em Tarefa, Contexto ou Pronto quando.
-- Se o pedido já tem objetivo e dois ou mais de contexto, escopo, pronto ou formato, preserve a estrutura e a redação dele: acrescente só as seções que faltam, tire os anti-padrões e corrija contradições; "O que mudou" lista só o acrescentado ou tirado.
+- Suposições tratam do pedido e do projeto. Não comente no prompt o tipo, o modo nem a própria reescrita; isso vai em O que mudou.
+- Se o pedido já tem objetivo e dois ou mais de contexto, escopo, pronto ou formato, preserve a estrutura e a redação dele: acrescente só as seções que faltam, tire os anti-padrões e corrija contradições; "O que mudou" lista só o acrescentado ou tirado, em até 2 itens.
 - Motivo de restrição só se vier do pedido, das leituras ou da tarefa (ex.: "porque a tarefa é só de leitura"); sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
 - `<example>` só se o formato não for óbvio ou vier do usuário (use o dele); saída para máquina: JSON ou CSV com campos nomeados.
 - Tamanho: o mínimo que cobre o tipo (faixa no título); se passar, referencie arquivos.
