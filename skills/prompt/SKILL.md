@@ -34,7 +34,7 @@ Se há um padrão razoável, inclusive em regra de negócio, assuma-o e marque a
 
 Exceção: se o pedido manda executar uma ação que não se desfaz (apagar ou sobrescrever dados fora do git; migração de banco; push para remoto compartilhado, sobretudo `--force`; deploy; publicar release ou pacote; enviar e-mail, mensagem ou notificação de verdade; chamar API paga ou que muda sistema externo; mudar infraestrutura), pergunte o alvo, o ambiente e a autorização, mesmo com padrão razoável, porque o erro não se desfaz editando o prompt. Se ela só pode surgir no caminho, nomeie-a em "Pergunte antes de". Escrever o texto de uma mensagem não é enviá-la.
 
-Para perguntar: 1 a 3 perguntas de uma vez, cada uma com 2 a 4 opções, via AskUserQuestion se existir; senão, escreva-as e pare.
+Para perguntar: 1 a 3 perguntas de uma vez, cada uma com 2 a 4 opções, via AskUserQuestion se existir; senão, escreva-as e pare. As opções não afirmam fato que você não leu; sem conferir, deixe a opção aberta.
 
 ## 4. Escreva o prompt
 
@@ -104,7 +104,7 @@ Com `-p`, entregue só o bloco `text`.
 
 ## 6. Aprovação
 
-Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse enviado; um ajuste volta ao formato do passo 5.
+Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse enviado; um ajuste volta ao formato do passo 5. O que o usuário manda tirar sai do prompt, sem mudar de seção; registre em O que mudou o que saiu.
 
 ## Tipos de tarefa
 
