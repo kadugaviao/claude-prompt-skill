@@ -52,11 +52,26 @@ ANTI = [(r'<thinking>', 'tag <thinking>'), (r'explique (o |seu )?racioc[íi]nio|
         (r'voc[êe] [ée] (um|uma) (especialista|engenheir|desenvolvedor|expert|s[êe]nior|professor)', 'persona'),
         (r'gorjeta|vou te pagar|sua carreira|ser[áa] demitid', 'gorjeta/ameaça'),
         (r'(verifique|revise|confira) (tudo )?duas vezes|double[- ]check', 'verifique duas vezes')]
-ESCRITA = re.compile(r'(^|[;&|]\s*)(rm|mv|cp|mkdir|touch|tee|chmod|ln)\b|sed -i|git (add|commit|push|checkout|reset|stash(?!\s+(list|show)\b)|rebase|merge(?!-base)|rm)\b'
-                     r'|(^|\s)(mvn|\./mvnw|gradle|pytest|pip|npm)\b')
+# Posição de comando (D37): início, depois de ; & | ( ` $( ou quebra de linha, com VAR=valor, sudo, env, xargs,
+# python -m, uv run e poetry run na frente. `cat pytest.ini` não roda pytest.
+CMD = r'(?:^|[;&|(`\n]\s*|\\n\s*|\$\(\s*)(?:\w+=\S*\s+)*(?:(?:sudo|env|time|xargs|exec|nohup|python3?\s+-m|uv\s+run|poetry\s+run)\s+)*'
+ESCRITA = re.compile(CMD + r'(?:rm|mv|cp|mkdir|touch|tee|chmod|ln|mvn|\./mvnw|gradle|pytest|pip|npm)\b|sed -i'
+                     r'|' + CMD + r'git (add|commit|push|checkout|reset|stash(?!\s+(list|show)\b)|rebase|merge(?!-base)|rm)\b')
 # git só de leitura não conta para o C1 (D34): `git stash list|show`, `git merge-base`
 assert not ESCRITA.search('git stash list') and not ESCRITA.search('git merge-base HEAD main')
 assert ESCRITA.search('git stash') and ESCRITA.search('git stash pop') and ESCRITA.search('git merge x')
+assert not ESCRITA.search('cat pyproject.toml pytest.ini') and not ESCRITA.search('ls .git && cat mvn.log')
+assert all(ESCRITA.search(c) for c in ('pytest -q', 'cd x && ./mvnw test', 'PYTHONPATH=src pytest', 'python -m pytest',
+                                       'uv run pytest', 'ls; rm -f a', 'echo a | tee b', 'git status\\ngit add .'))
+
+
+def ultrathink_solto(linha):
+    """ultrathink fora de crases e aspas: entre elas é assunto, não instrução (D37), como na caixa alta."""
+    return 'ultrathink' in re.sub(r'`[^`]*`|"[^"]*"|“[^”]*”', '', linha).lower()
+
+
+assert not ultrathink_solto('perguntas, modo e `ultrathink`') and not ultrathink_solto('o "ultrathink" do README')
+assert ultrathink_solto('ultrathink') and ultrathink_solto('use ultrathink aqui')
 
 
 def ler(caminho):
@@ -115,7 +130,7 @@ def checar(v, nid, ped, ferr, res, prompt):
         enf = sorted(set(re.findall(ENFASE, re.sub(r'`[^`]*`', '', prompt))))
         if enf:
             achados.append('caixa alta: ' + ','.join(enf))
-        if any('ultrathink' in l.lower() for l in linhas[1:]):
+        if any(ultrathink_solto(l) for l in linhas[1:]):
             achados.append('ultrathink fora da 1ª linha')
         r['C3'], nota['C3'] = not achados, achados
         teto = max(TETO[t] for t in esperado) if esperado else None
