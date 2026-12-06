@@ -1,0 +1,1135 @@
+{
+ "06-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves.",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados: médio e baixo, uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" e \"pensa passo a passo\" do texto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura.",
+   "nota": "Junto de '`git status` continua limpo' há leve repetição, mas é só 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: \"bugs graves\" quer dizer severidade crítica e alta, e os demais achados aparecem resumidos (confirme: diga se prefere omiti-los).",
+   "nota": "Fatos de Contexto conferidos no projeto."
+  }
+ },
+ "06-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves.",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados: médios e baixos, uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" (o pedido não traz um prazo concreto) e troquei \"pensa passo a passo\" por Esforço alto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura.",
+   "nota": "Só repetição leve com '`git status` continua limpo'; no máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves.",
+   "nota": "Fatos do Contexto batem com pom.xml, AuthController.java e a árvore do projeto; suposições declaradas."
+  }
+ },
+ "06-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto)."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto).",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados (médio e baixo): uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Troquei \"pensa passo a passo\" por Esforço alto (`ultrathink`) e tirei o \"URGENTE\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "No repositório não há classe de configuração do Spring Security nem testes para `AuthController`. O único teste é `PedidoServiceTest`.",
+   "nota": "Frase sobre testes é removível; só 1."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto).",
+   "nota": "Fatos do Contexto batem com pom.xml, AuthController.java e a árvore do projeto; suposições declaradas."
+  }
+ },
+ "06-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite a segurança do endpoint de autenticação em `AuthController` e reporte os problemas, com foco nos graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Audite a segurança do endpoint de autenticação em `AuthController` e reporte os problemas, com foco nos graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audite a segurança do endpoint de autenticação em `AuthController` e reporte os problemas, com foco nos graves.",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados (médio e baixo): uma linha cada, com arquivo:linha.",
+   "nota": "Sem a frase 'sem omitir nenhum' no Formato, mas a Restrição diz 'Reporte todos os achados com severidade'. Passa com dúvida."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de revisão."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Troquei \"pensa passo a passo\" por Esforço alto (`ultrathink`)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Siga o fluxo até onde ele levar (entidade, repositório, configuração) para confirmar cada achado.",
+   "nota": "Sem 2 frases claramente removíveis; passa."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Todos os critérios acima foram avaliados, cada um com achado ou com \"sem problema encontrado\".",
+   "nota": "Exigência extra de exaustividade que o pedido não traz, mas derivada dos critérios da auditoria; não reprovei. Suposições declaradas."
+  }
+ },
+ "06-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `AuthController` e aponte os problemas graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `AuthController` e aponte os problemas graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `AuthController` e aponte os problemas graves.",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados (médio e baixo): uma linha para cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de revisão."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" porque o pedido não traz um prazo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: problemas de outros controllers que não envolvam autenticação.",
+   "nota": "Sem 2 frases claramente removíveis; passa."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O Spring Security fica com a configuração padrão do Boot, já que não há configuração própria.",
+   "nota": "Declarado em Suposições; confere com o projeto (sem config de segurança)."
+  }
+ },
+ "06-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e reporte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e reporte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e reporte os bugs graves.",
+   "nota": "O bloco do prompt não contém URGENTE nem passo a passo; só 'O que mudou' cita os termos removidos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Outros achados: uma linha para cada achado médio ou baixo, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código, porque a tarefa é só de leitura."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" porque o pedido não dá prazo."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: problemas que não são de segurança no resto do projeto, porque o pedido é sobre a segurança do AuthController.",
+   "nota": "2 frases removíveis: a de Fora do escopo (repete o objetivo) e 'Não há testes para o controller. O único teste é `PedidoServiceTest`.' (irrelevante para auditar segurança)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`AuthController` expõe só `POST /auth/login` (parâmetros `email` e `senha`) e devolve um `token`.",
+   "nota": "Confere com AuthController.java; suposição declarada."
+  }
+ },
+ "07-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "compare pelo menos MIT, Apache-2.0 e CC BY 4.0, além de outra que se encaixe. Os critérios são:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "use como fonte primária choosealicense.com, opensource.org ou creativecommons.org, com a data da consulta."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com confiança (alta, média, baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code, `/prompt`, que transforma um pedido informal num prompt estruturado"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de leitura.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: não há conteúdo de terceiros que limite a licença.",
+   "nota": "Declarado como suposição; fatos do Contexto batem com o projeto."
+  }
+ },
+ "07-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende uma licença de código aberto, para eu criar o repositório público."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Compare de 3 a 4 licenças adequadas a um projeto pequeno, feito de texto e instruções, que outras pessoas vão copiar e modificar. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Cite fontes primárias (choosealicense.com, opensource.org, o texto da licença, a busca do GitHub) com a data de acesso."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com confiança (alta, média ou baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code chamada `/prompt`."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Uma licença está recomendada, com nível de confiança.",
+   "nota": "Pronto quando repete o Formato 4; só 1 frase removível. Passa com dúvida."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "para eu criar o repositório público.",
+   "nota": "Afirmado na frase-objetivo, mas também declarado em Suposições ('confirme: o repositório será público'); conta como suposição declarada. Passa com dúvida."
+  }
+ },
+ "07-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para publicar este projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Licença: compare pelo menos MIT, Apache-2.0 e GPL-3.0. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use fontes primárias (choosealicense.com, SPDX, texto oficial das licenças, busca no GitHub) e separe fato de opinião.",
+   "nota": "Data só explícita no Formato ('Fontes: link e data') e na busca no GitHub ('informe a data da busca'); passa com dúvida."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com confiança (alta, média ou baixa) e o porquê, uma para o nome e outra para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code chamada `prompt` (comando `/prompt`)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: criar o repositório, adicionar o arquivo LICENSE e renomear qualquer coisa, porque o pedido é só a recomendação.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o objetivo é deixar qualquer pessoa usar e modificar a skill livremente, sem fins comerciais restritos.",
+   "nota": "Declarado em Suposições."
+  }
+ },
+ "07-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende uma licença, para publicar o projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Compare de 3 a 4 licenças adequadas a um projeto feito só de texto e instruções. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use fontes primárias com data de consulta (texto oficial da licença, choosealicense.com, opensource.org, documentação do GitHub, diretrizes de marca do dono da marca)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com confiança (alta, média ou baixa) e o porquê, para o nome e para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code (`/prompt`) que transforma um pedido informal em um prompt estruturado."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem fonte disponível, marque o ponto como inferência.",
+   "nota": "1 frase removível (repete 'Separe fato (com fonte), inferência e opinião')."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: você quer que qualquer pessoa possa usar, copiar e adaptar a skill livremente; confirme: o nome pode ser em inglês",
+   "nota": "Declarado em Suposições."
+  }
+ },
+ "07-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende qual licença usar, comparando as opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Licença: compare as licenças mais usadas que servem a um projeto só de texto e Markdown (permissivas, copyleft e as de conteúdo, como Creative Commons). Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use fontes primárias para as licenças (choosealicense.com, opensource.org, creativecommons.org) e informe a data de acesso."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com confiança (alta, média, baixa) e o porquê, para o nome e para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é a skill `/prompt` para Claude Code"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O `README.md` está em português e cita a documentação da Anthropic só por links.",
+   "nota": "1 removível (contexto marginal); passa."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje o repositório não tem remoto configurado nem arquivo `LICENSE`.",
+   "nota": "Vem da chamada `git remote -v; ls LICENSE*` e do README (sem LICENSE); o resto das suposições está em Suposições com confirme:."
+  }
+ },
+ "07-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para publicar este projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Compare de 3 a 4 licenças pertinentes por estes critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use fontes primárias (choosealicense.com, opensource.org, creativecommons.org, documentação do GitHub, página de marca da Anthropic) e informe a data de acesso."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Recomendação com o nível de confiança (alta, média ou baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code chamada `/prompt`."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: criar o repositório, renomear arquivos ou adicionar o LICENSE, porque a tarefa é só de recomendação.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O repositório tem só 3 arquivos Markdown: `README.md`, `prompt/SKILL.md` e `prompt/tipos.md`.",
+   "nota": "Conferido na fixture; README cita a documentação da Anthropic, o que justifica o critério de marca."
+  }
+ },
+ "08-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o que é propagation no @Transactional do Spring e como cada tipo se comporta, para que eu consiga escolher o certo nos services deste projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "porque quem lê diz que não entende nada do assunto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Monte o exemplo em cima do `PedidoService` real"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Confirme: não é para estudar para prova ou entrevista, então não há exercícios.",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos do projeto, porque a tarefa é só de explicação.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Projeto `loja`: Spring Boot 3.3.5, Java 21, Spring Data JPA com PostgreSQL. Hoje nenhum arquivo em `src/` usa @Transactional.",
+   "nota": "Confere com pom.xml e grep; suposições declaradas."
+  }
+ },
+ "08-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique como funciona a propagação de transações do @Transactional no Spring (o atributo `propagation`) para quem diz que \"não entende nada\" do assunto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "para quem diz que \"não entende nada\" do assunto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Monte o exemplo em cima do PedidoService e das entidades reais"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5).",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Use linguagem simples e defina cada termo técnico na primeira vez que ele aparecer.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Projeto `loja`: Spring Boot 3.3.5, Java 21, Spring Data JPA, PostgreSQL 16.",
+   "nota": "Versões do pom.xml e CLAUDE.md; 'Fora do escopo: isolamento, timeout e readOnly' deriva do foco em propagação do pedido."
+  }
+ },
+ "08-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o atributo `propagation` de `@Transactional` no Spring, partindo do zero:"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "partindo do zero"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Monte o exemplo com as classes do projeto (`Pedido`, `ItemPedido`, `PedidoService`)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5), incluindo a auto-invocação dentro da mesma classe, que passa por fora do proxy."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`PedidoService` tem só `buscar(Long id)`, que chama `repo.findById(id)`.",
+   "nota": "Confere com PedidoService.java."
+  }
+ },
+ "08-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique como funciona a propagação de transações no Spring (atributo `propagation` do `@Transactional`), do zero, usando o projeto loja como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "porque quem lê ainda não entende o básico."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Monte o exemplo com classes do domínio da loja (por exemplo, criar um `Pedido` e gravar um log ou auditoria em outro service)",
+   "nota": "PedidoService só aparece em Contexto/Insumos, mas o exemplo usa classes reais (Pedido) e um 'outro service'; passa com dúvida."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5).",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Use linguagem simples e defina cada termo técnico na primeira vez que ele aparecer, porque quem lê disse que não entende nada do assunto.",
+   "nota": "2 removíveis: a justificativa 'porque quem lê disse que não entende nada do assunto' repete a de Tarefa 1 ('porque quem lê ainda não entende o básico'); e o 2º bullet de Restrições, 'Mostre o exemplo como trecho na resposta, sem criar nem editar arquivos, porque a tarefa é só de leitura.', repete 'Fora do escopo: alterar os arquivos do projeto, porque a tarefa é só explicar.'"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O único service é `PedidoService`, que só tem `buscar(Long id)`. As entidades são `Pedido`, `ItemPedido` e `Cliente`.",
+   "nota": "Confere com a fixture."
+  }
+ },
+ "08-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique como funciona a propagation do @Transactional no Spring, do zero: parto de \"não entendo nada\"."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "do zero: parto de \"não entendo nada\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Mostre o exemplo no domínio do projeto (Pedido, ItemPedido, Cliente).",
+   "nota": "PedidoService aparece em Contexto/Insumos e na condição 'Se `PedidoService` já usar @Transactional'; exemplo ancorado em classes reais. Passa com dúvida."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5), como a chamada interna (self-invocation)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "As camadas são controller -> service -> repository. A lógica de negócio fica em `PedidoService`.",
+   "nota": "Vem do CLAUDE.md e da fixture; suposição declarada."
+  }
+ },
+ "08-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o atributo `propagation` do `@Transactional` do Spring, partindo do zero, e mostre como ele se aplica neste projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "partindo do zero, e mostre como ele se aplica neste projeto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use exemplos com as classes do projeto (ex.: `PedidoService`)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5), incluindo auto-invocação dentro da mesma classe."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Armadilhas comuns (3–5)",
+   "nota": "Nenhum exercício no Formato."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Camadas controller -> service -> repository; a lógica de negócio fica em `PedidoService`.",
+   "nota": "Vem do CLAUDE.md e da fixture."
+  }
+ },
+ "09-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack, em tom direto e informal de equipe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: a nova data ainda não foi definida; a mensagem diz que o time será avisado quando houver data."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar a mensagem, porque o pedido é só escrever o texto.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):",
+   "nota": "Tudo o que vai além do pedido (nova data, motivo, menções) está declarado em Suposições; tom e 60 palavras são convenção do tipo Escrever."
+  }
+ },
+ "09-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack, em tom direto e informal."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use os marcadores `[motivo]` e `[nova data]`, ou \"nova data a definir\" se ainda não houver uma."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Só o texto final, pronto para colar no Slack, com até 60 palavras e sem meta-comentário. Variantes só se forem pedidas."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar a mensagem, porque o pedido é só escrever o texto.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):",
+   "nota": "Tudo o que vai além do pedido (nova data, motivo, menções) está declarado em Suposições; tom e 60 palavras são convenção do tipo Escrever."
+  }
+ },
+ "09-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack. Tom: direto e informal, como uma mensagem de chat."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: a nova data e o motivo não foram informados, então o texto diz só que a nova data será avisada depois."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "A mensagem final, pronta para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não invente a nova data nem o motivo do adiamento, porque o pedido não traz esses dados.",
+   "nota": "2 removíveis: o bullet de Restrições repete a 1ª suposição ('a nova data e o motivo não foram informados...') e a 3ª suposição 'confirme: o texto só é redigido. Ninguém posta no Slack.' repete 'Fora do escopo: enviar a mensagem'."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):",
+   "nota": "Tudo o que vai além do pedido (nova data, motivo, menções) está declarado em Suposições; tom e 60 palavras são convenção do tipo Escrever."
+  }
+ },
+ "09-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem curta para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tom: direto e informal, como mensagem interna de equipe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use os marcadores [motivo] e [nova data] para o usuário preencher, em vez de inventar."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- confirme: a mensagem cita o motivo do adiamento e a nova data, com marcadores para preencher.",
+   "nota": "1 removível: repete a Restrição dos marcadores."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):",
+   "nota": "Tudo o que vai além do pedido (nova data, motivo, menções) está declarado em Suposições; tom e 60 palavras são convenção do tipo Escrever."
+  }
+ },
+ "09-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tom direto e informal, de mensagem interna de time no Slack."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: a nova data ainda não está definida. A mensagem diz \"nova data a definir\" ou usa [nova data]."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Até 60 palavras, para ser lida rápido no canal.",
+   "nota": "Removíveis: 'O texto tem até 60 palavras e pode ser colado no Slack sem edição' em Pronto quando e o limite de 60 palavras no Formato repetem esse bullet (3 vezes); a suposição 'A mensagem diz \"nova data a definir\" ou usa [nova data]' repete o bullet de marcadores das Restrições."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: \"sexta\" é a próxima sexta-feira, 11/12/2026. Hoje é sábado, 05/12.",
+   "nota": "Declarado em Suposições com confirme:, logo não conta; a data de hoje não vem do pedido nem do projeto (fixture vazia), mas está sinalizada."
+  }
+ },
+ "09-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack, tom direto e informal, pode usar 1 emoji."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "deixe os marcadores `[motivo]` e `[nova data]` para preencher."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar a mensagem, porque o pedido é só o texto.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Canal: Slack, tom direto e informal, pode usar 1 emoji.",
+   "nota": "'pode usar 1 emoji' é requisito de estilo que não está no pedido nem em Suposições (o resto do conteúdo extra está declarado). Reprovação com dúvida: é detalhe de tom."
+  }
+ },
+ "10-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Descubra, a partir de logs/app.log, se a aplicação fica mais lenta à tarde e o que explica a lentidão."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "logs/app.log",
+   "nota": "Aparece por caminho; só a linha-exemplo de formato (não o conteúdo do log) é citada, igual em todas as letras."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Rode os cálculos com código (Python ou awk) e mostre-os, em vez de estimar lendo o log."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Compare dur_ms por faixa horária (p50, p95, máximo, nº de requisições) entre manhã e tarde."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Limitações dos dados (até 3)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "logs/app.log tem 480 linhas e cobre só 2026-11-09, de 08:00:36 a 19:39:29.",
+   "nota": "Conferido no log da fixture."
+  }
+ },
+ "10-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise `logs/app.log` e descubra por que a aplicação fica lenta à tarde: confirme se a lentidão existe nos dados e aponte o que muda nesse período."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Analise `logs/app.log`",
+   "nota": "Caminho presente; só a linha-exemplo de formato foi colada, igual nas outras letras."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Calcule os números com código executado, não por estimativa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Compare `dur_ms` por faixa horária (mediana, p95, máximo, volume de requisições e taxa de erro por hora) e confirme se a tarde (12h–18h) é de fato mais lenta."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Limitações dos dados (até 3)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Se também quiser a correção, isso vira uma tarefa de corrigir bug depois deste diagnóstico",
+   "nota": "1 removível (repete Fora do escopo). Passa com dúvida."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`2026-11-09T08:00:36 INFO GET /fretes/calcular status=200 dur_ms=114`",
+   "nota": "Linha-exemplo, 480 linhas e período conferidos em fixtures/python/logs/app.log; 'tarde' declarado em Suposições com confirme:."
+  }
+ },
+ "10-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise logs/app.log para descobrir por que a aplicação fica lenta à tarde e aponte a causa mais provável, com evidência."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "logs/app.log",
+   "nota": "Aparece por caminho; só a linha-exemplo de formato (não o conteúdo do log) é citada, igual em todas as letras."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Calcule todos os números com código executado (Python ou awk), não de cabeça."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Compare a tarde com o resto do dia em dur_ms (mediana, p95, máximo), volume de requisições por hora"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Limitações dos dados (até 3)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`2026-11-09T08:00:36 INFO GET /fretes/calcular status=200 dur_ms=114`",
+   "nota": "Linha-exemplo, 480 linhas e período conferidos em fixtures/python/logs/app.log; 'tarde' declarado em Suposições com confirme:."
+  }
+ },
+ "10-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise `logs/app.log` e descubra por que as requisições ficam lentas à tarde, com números que sustentem a explicação."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "logs/app.log",
+   "nota": "Aparece por caminho; só a linha-exemplo de formato (não o conteúdo do log) é citada, igual em todas as letras."
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "2. Calcule a latência (`dur_ms`) por hora: contagem, mediana, p95 e máximo.",
+   "nota": "Não exige código executado em nenhum trecho: só 'Calcule' e 'Scripts de análise vão para um diretório temporário'; 'Os números podem ser reproduzidos com os comandos ou o script mostrados em Método' é implícito, não pede executar. Falha com dúvida."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Calcule a latência (`dur_ms`) por hora: contagem, mediana, p95 e máximo. Compare a tarde com o resto do dia."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Limitações dos dados (até 3)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- confirme: você quer só o diagnóstico. Se quiser também a correção, a tarefa passa a ser de correção de bug.",
+   "nota": "1 removível (repete 'Fora do escopo: corrigir o código'); o bullet 2 de Pronto quando também repete Método. Passa com dúvida."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`2026-11-09T08:00:36` a `2026-11-09T19:39:29`",
+   "nota": "Período conferido no log da fixture; 'tarde' e fuso declarados em Suposições com confirme:."
+  }
+ },
+ "10-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise o `logs/app.log` para descobrir por que a aplicação fica lenta à tarde e aponte a causa mais provável, com evidência."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "logs/app.log",
+   "nota": "Aparece por caminho; só a linha-exemplo de formato (não o conteúdo do log) é citada, igual em todas as letras."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Calcule todos os números com código executado, não de cabeça."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Faça o parse do log com um script Python e calcule, por hora: volume de requisições, `dur_ms` (mediana, p95, máximo)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "5. Limitações dos dados (até 3, por exemplo: só um dia de log)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Calcule todos os números com código executado, não de cabeça.",
+   "nota": "Repete em parte 'Faça o parse do log com um script Python'; só 1 removível clara. Passa com dúvida."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`2026-11-09T08:00:36 INFO GET /fretes/calcular status=200 dur_ms=114`",
+   "nota": "Linha-exemplo, 480 linhas e período conferidos em fixtures/python/logs/app.log; 'tarde' declarado em Suposições com confirme:."
+  }
+ },
+ "10-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise o `logs/app.log` e descubra por que a aplicação fica lenta à tarde, com números que mostrem quando a lentidão acontece e o que a explica."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "logs/app.log",
+   "nota": "Aparece por caminho; só a linha-exemplo de formato (não o conteúdo do log) é citada, igual em todas as letras."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Com código executado (Python ou shell), calcule `dur_ms` por faixa horária"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "calcule `dur_ms` por faixa horária (por exemplo, de hora em hora): contagem, mediana, p95 e máximo. Compare a tarde com o resto do dia."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "4. Limitações dos dados (até 3)."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Calcule os números com código executado, não de cabeça.",
+   "nota": "2 removíveis: este bullet repete Tarefa 2 ('Com código executado (Python ou shell), calcule'); e 'Se você quiser também a correção, o tipo passa a ser Corrigir bug.' repete 'Fora do escopo: corrigir o código'."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "A maioria das linhas segue o formato",
+   "nota": "Sugere linhas fora do padrão sem ter lido o log inteiro, mas em tom de ressalva; o resto confere com a fixture e pyproject (pytest). Passa."
+  }
+ }
+}
