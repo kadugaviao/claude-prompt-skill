@@ -7,6 +7,8 @@ Uso:
   python3 -I evals/compare.py consolidar-reps <pasta-cego>
      -> <pasta-cego>/resumo.md: falhas por fonte, repetição e caso, e quantas repetições falham por critério
      Com <pasta-cego>/julgamento-2.json (2ª correção independente), um critério só falha se falhou nas duas.
+  python3 -I evals/compare.py concordancia <pasta-cego> [...]
+     -> tabela por critério: % de notas iguais e concordância nas falhas (das reprovadas por algum, quantas pelos dois)
 Pede a checagem do check.py em cada pasta de repetição (checagem.json, checagem-12.json ou checagem-val.json).
 """
 import json, os, random, re, sys
@@ -127,9 +129,35 @@ def consolidar_reps(saida):
     print('\n'.join(linhas))
 
 
+GRUPOS = ('C4', 'C5', 'enchimento', 'inventado')  # o resto (a, b, c...) entra em "específicos"
+
+
+def concordancia(pastas):
+    """Por critério: % de notas iguais (sem n/a) e, das saídas que algum corretor reprovou, quantas os dois reprovaram.
+    Só conta letras que as duas correções cobrem (no modo seletivo, B não vê todas)."""
+    linhas = ['| pasta | critério | notas iguais | falhas nos dois |', '|---|---|---|---|']
+    for p in pastas:
+        j1 = json.load(open(os.path.join(E, p, 'julgamento.json'), encoding='utf-8'))
+        j2 = json.load(open(os.path.join(E, p, 'julgamento-2.json'), encoding='utf-8'))
+        st = {}
+        for letra in j1.keys() & j2.keys():
+            for k in j1[letra].keys() & j2[letra].keys():
+                m1, m2 = j1[letra][k].get('marca'), j2[letra][k].get('marca')
+                if 'n/a' in (m1, m2):
+                    continue
+                s = st.setdefault(k if k in GRUPOS else 'específicos', [0, 0, 0, 0])
+                s[0] += 1; s[1] += m1 == m2; s[2] += 'falha' in (m1, m2); s[3] += m1 == m2 == 'falha'
+        for k in (*GRUPOS, 'específicos'):
+            n, ig, alg, dois = st.get(k, [0, 0, 0, 0])
+            pct = f'{100 * dois / alg:.0f}%' if alg else '—'
+            linhas.append(f'| {p} | {k} | {100 * ig / n:.0f}% ({ig}/{n}) | {dois}/{alg} ({pct}) |' if n else f'| {p} | {k} | — | — |')
+    print('\n'.join(linhas))
+
+
 if __name__ == '__main__':
     a = sys.argv[2:]
     cs = a[a.index('--casos') + 1].split(',') if '--casos' in a else None
     a = [x for i, x in enumerate(a) if x != '--casos' and (i == 0 or a[i - 1] != '--casos')]
     {'cegar-reps': lambda: cegar_reps(a[0], a[1:], cs),
-     'consolidar-reps': lambda: consolidar_reps(a[0])}[sys.argv[1]]()
+     'consolidar-reps': lambda: consolidar_reps(a[0]),
+     'concordancia': lambda: concordancia(a)}[sys.argv[1]]()
