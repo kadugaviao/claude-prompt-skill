@@ -47,8 +47,14 @@ for r in r1 r2; do python3 -I run.py runs/$V-holdout/$r $N=../skills/prompt v27=
 python3 -I compare.py cegar-reps runs/$V-validation/cego $N=runs/$V-validation:$N v27=runs/$V-baseline-v2.7:v27
 python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v27=runs/$V-baseline-v2.7-regression:v27
 python3 -I compare.py cegar-reps runs/$V-holdout/cego $N=runs/$V-holdout:$N v27=runs/$V-holdout:v27
-# corretor: 2 subagentes Sonnet independentes por pasta, com o texto de grader.md (no holdout, holdout-cases.md
-# no lugar de validation-cases.md), gravam julgamento.json e julgamento-2.json; só conta a falha marcada pelos dois
+# corretor A: subagente Sonnet com o texto de grader.md, corrige todas as saídas e grava julgamento.json.
+# corretor B (D40, seletivo): python3 -I compare.py selecionar-b runs/$V-holdout/cego, e outro subagente corrige só as
+# letras de lista-b.txt (as reprovadas por A + a mesma quantidade de aprovadas, sorteadas, em ordem alfabética) e grava
+# julgamento-2.json. Só conta a falha marcada pelos dois; como B vê todas as reprovadas por A, o resultado é o mesmo da
+# correção dupla completa, com metade do custo. A concordância (compare.py concordancia) passa a cobrir só a lista de B.
+# Âncoras (D40): no holdout, cegar-reps ... --ancora runs/<base>/:<versao>:<5 casos> mistura 15 saídas da base já
+# corrigidas; a nota delas (saídas que passam, de 15) não pode variar mais de 2 em relação à correção de referência.
+# No holdout, não abra os .md das saídas (trazem os pedidos); compare.py titulos holdout-cases.md dá categoria e fixture.
 for d in validation regression holdout; do python3 -I compare.py consolidar-reps runs/$V-$d/cego; done
 ```
 
