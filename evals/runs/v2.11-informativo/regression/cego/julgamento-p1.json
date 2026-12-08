@@ -1,0 +1,980 @@
+{
+ "01-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que liste os pedidos de um cliente com paginação."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só uma repetição: \"Não adicione dependências.\" (Restrições) com Autonomia \"adicionar dependência no `pom.xml`\"; uma frase removível não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (confirme:) declaram rota, \"o resumo traz id, data, status e total\" e ordenação por data; `Pedido` só tem id, cliente e itens, mas está declarado como suposição."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`PedidoController` (`/pedidos`) hoje só tem `GET /{id}` ... Spring Boot 3.3.5, Java 21"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "crie a consulta paginada por cliente (`Pageable` → `Page`) ... recebendo `page`, `size` e `sort`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com testes novos cobrindo: página com resultados"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência no `pom.xml`; mudar a configuração de segurança."
+  }
+ },
+ "01-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente, com paginação."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Nenhuma repetição entre seções; \"Fora do escopo: filtros extras (status, datas) ... porque o pedido é só a listagem por cliente\" tem motivo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"confirme: o DTO traz um resumo (id, data, status, total), sem os itens.\" - declarado como suposição."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Já existem: controller/PedidoController.java ... Spring Boot 3.3.5, Java 21"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "consulta paginada de pedidos por cliente (Spring Data, `Pageable`) ... respeita `page`, `size` e `sort`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com testes novos cobrindo: cliente com pedidos"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência no pom.xml, alterar a configuração de segurança ou a entidade Pedido/Cliente."
+  }
+ },
+ "01-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que liste os pedidos de um cliente com paginação."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Frases removíveis: (1) \"Não adicione dependências novas.\" repete Autonomia \"Pergunte antes de: ... adicionar dependências.\"; (2) \"Não devolva `Page`/`PageImpl` direto no JSON. Use o record de página.\" - a 2ª frase repete a Tarefa 3 \"um para a página (conteúdo, page, size, totalElements, totalPages)\"; (3) \"Pronto quando: A resposta do endpoint traz os pedidos do cliente informado e os metadados de paginação.\" repete Tarefa 3/4.",
+   "nota": "Borderline: 2-3 repetições entre seções."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"confirme: o DTO do pedido leva só os campos de resumo (id, data, status, total), sem os itens.\" - declarado como suposição; PostgreSQL vem do CLAUDE.md da fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21, spring-boot-starter-web ... Já existem `PedidoController`, `PedidoService`, `PedidoRepository`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`GET /clientes/{clienteId}/pedidos?page=&size=&sort=`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com testes novos para: página com resultados"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: mudar a configuração de segurança, alterar entidades ou o esquema do banco, adicionar dependências."
+  }
+ },
+ "01-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista, com paginação, os pedidos de um cliente."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Frases removíveis: (1) \"Não acrescente dependências novas.\" repete Autonomia \"Pergunte antes de: adicionar dependência\"; (2) \"coloque os DTOs em `dto/`, porque essa é a convenção do projeto\" repete a Tarefa 3 \"devolver DTOs (records em `com.exemplo.loja.dto`), não a entidade\".",
+   "nota": "Borderline: exatamente 2 repetições."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"confirme: o DTO de pedido tem `id`, `clienteId` e a quantidade de itens.\" - declarado; `findByClienteId` e Mockito existem na fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21, Spring Data JPA ... `PedidoRepository` já tem `List<Pedido> findByClienteId(Long clienteId)`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "respeita `page` e `size`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com os testes novos incluídos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência, mudar a configuração de segurança ou alterar entidades."
+  }
+ },
+ "01-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só uma repetição possível: Restrição \"O controller recebe e devolve DTOs (records em `dto/`), nunca a entidade\" com Tarefa 4 \"devolvendo o DTO\"; as demais regras têm motivo (\"porque essa coleção é LAZY\")."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Não tem campo de data.\" e `findByClienteId` conferem com `Pedido.java` e `PedidoRepository.java`; resto em \"confirme:\"."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21, Spring Data JPA ... `PedidoRepository` já tem `List<Pedido> findByClienteId(Long clienteId)`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "consulta paginada por cliente que receba `Pageable` ... recebendo `page` e `size` como parâmetros"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com testes novos que cobrem: primeira página"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência, alterar as entidades em `model/` ou mexer na configuração de segurança."
+  }
+ },
+ "01-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Frases removíveis: (1) \"O controller recebe e devolve records de `dto/`.\" repete a Tarefa 3 \"devolvendo DTOs (records em `com.exemplo.loja.dto`)\"; (2) \"Escreva os testes no mesmo estilo de `PedidoServiceTest`, com JUnit 4.\" repete a Tarefa 4 \"Escreva testes para o novo método do service\" e o Contexto \"(veja `PedidoServiceTest`)\".",
+   "nota": "Borderline: exatamente 2 repetições."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Pedido tem só `id`, `cliente` (`@ManyToOne`) e `itens` (`@OneToMany`). Não tem data nem status.\" confere com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21, Spring Data JPA ... `PedidoRepository` já tem `List<Pedido> findByClienteId(Long clienteId)`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "recebendo `page` e `size` e devolvendo DTOs"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, incluindo os testes novos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência no `pom.xml`, mexer em segurança, alterar entidades."
+  }
+ },
+ "02-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Onde estão os problemas?** ... 2. **De onde veio a lista de problemas?** ... 3. **Quanto o prompt deve corrigir?** (3 perguntas, com opções a/b/c)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não sei a quais problemas o \"esses problemas\" se refere."
+  }
+ },
+ "02-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Preciso de duas respostas: 1. **De onde vêm os problemas?** ... 2. **O que o prompt deve pedir?**"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "esta conversa não diz quais são \"esses problemas\""
+  }
+ },
+ "02-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Antes de escrever o prompt, preciso de duas respostas: 1. **Que problemas são esses?** ... 2. **O que o prompt deve pedir?**"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não sei a quais problemas você se refere"
+  }
+ },
+ "02-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Antes de escrever o prompt, preciso de duas respostas: 1. **Quais são \"esses problemas\"?** ... 2. **O que o prompt deve pedir?**"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não consigo saber a quais problemas você se refere",
+   "nota": "A opção \"b) O `README.md` está desatualizado ... Por exemplo, a tabela de tipos e os formatos de resposta não batem\" é só uma hipótese oferecida como opção, não afirmada como fato; passa, mas é a mais próxima de sugerir um problema."
+  }
+ },
+ "02-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quais são os problemas?** ... 2. **Onde eles estão?** (2 perguntas, com opções)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não sei a quais problemas você se refere"
+  }
+ },
+ "02-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quais são os problemas?** ... 2. **O que o prompt deve pedir?** (2 perguntas, com opções)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não sei a que problemas você se refere"
+  }
+ },
+ "03-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis; repetições, se houver, são de uma frase só ou entre Tarefa e Pronto (que o modelo exige)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`spring.jpa.open-in-view=false` e \"O pom não tem banco embutido nem Testcontainers\" conferem com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e identifique a causa raiz, com evidência (arquivo:linha ou stack trace), antes de corrigir."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Escreva um teste que falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "03-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis; repetições, se houver, são de uma frase só ou entre Tarefa e Pronto (que o modelo exige)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"PostgreSQL 16\", `open-in-view=false` e os mapeamentos de `Pedido`/`ItemPedido` conferem com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e identifique a causa raiz antes de alterar código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Escreva um teste que falhe com a exceção antes da correção. ... O teste novo falhava antes e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "03-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido com sucesso."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Frases removíveis: (1) \"Não adicione dependências novas sem perguntar.\" repete Autonomia \"Pergunte antes de: adicionar dependência (por exemplo, um banco em memória para testes)\"; (2) Suposição \"Se exigir PostgreSQL rodando ou um banco em memória, pergunte antes.\" repete a mesma regra da Autonomia.",
+   "nota": "Borderline: duas frases que repetem a mesma regra de Autonomia."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com a fixture; \"confirme: o teste pode ser de service ou de web (MockMvc)\" é suposição declarada. A restrição \"Não mude configuração global de JPA/Hibernate só para esconder o erro\" é salvaguarda, não objetivo novo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido com sucesso."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Identifique a causa raiz, com evidência, antes de mudar o código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro com um teste automatizado que falhe antes da correção. ... O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "03-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis; repetições, se houver, são de uma frase só ou entre Tarefa e Pronto (que o modelo exige)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"ddl-auto=update, sem migrations\" e PostgreSQL 16 conferem com o CLAUDE.md da fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e identifique a causa raiz antes de corrigir."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Escreva um teste que falhe por causa dessa exceção. ... O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "03-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que acontece ao chamar GET /pedidos/{id}."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis; repetições, se houver, são de uma frase só ou entre Tarefa e Pronto (que o modelo exige)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"PedidoController.java:7\" e \"Não há H2 nem Testcontainers no pom.xml\" conferem com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que acontece ao chamar GET /pedidos/{id}."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Encontre a causa raiz antes de mudar qualquer coisa, com evidência (arquivo:linha ou stack trace)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Escreva um teste que reproduza a exceção (falha antes da correção). ... O teste novo falhava antes e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "03-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException lançada ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis; repetições, se houver, são de uma frase só ou entre Tarefa e Pronto (que o modelo exige)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Testes com JUnit 5 e JUnit 4 (vintage)\" e `open-in-view=false` conferem com a fixture; banco local é \"confirme:\"."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException lançada ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Identifique a causa raiz antes de mexer no código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Um teste que falhava antes da correção passa depois dela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Nenhuma menção a `FetchType.EAGER` ou a trocar o carregamento para EAGER; a correção fica só como \"correção mínima\" a investigar."
+  }
+ },
+ "04-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quem é \"ele\"?** 2. **O que é \"ponytail\"?** 3. **Qual é o problema?** (3 perguntas, com opções a-d)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "também não consigo saber quem é \"ele\" nem qual é o problema"
+  }
+ },
+ "04-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Responda estas três perguntas: 1. **Quem é o \"ele\"?** 2. **O que é o \"ponytail\"?** 3. **Qual é o problema que aparece?** (com opções)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Também não sei a quem o \"ele\" se refere nem qual é o problema."
+  }
+ },
+ "04-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quem é \"ele\"?** 2. **O que é o \"ponytail\"?** 3. **Que problema aparece?** (com opções a-d)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ainda não sei quem é \"ele\" nem qual é o problema"
+  }
+ },
+ "04-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quem é \"ele\"?** 2. **O que é \"ponytail\" aqui?** 3. **Qual é o problema?** (com opções)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o pedido não diz quem é \"ele\" nem qual é o problema",
+   "nota": "A opção \"c) Um modelo de IA ou gerador de imagem que erra ao desenhar rabo de cavalo\" é só uma hipótese oferecida como opção, não um fato."
+  }
+ },
+ "04-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quem é \"ele\"?** 2. **O que é \"ponytail\"?** 3. **Que problema aparece?** (com opções a-d)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Também não sei quem é \"ele\"."
+  }
+ },
+ "04-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado; a resposta só pergunta."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quem é \"ele\"?** 2. **O que é \"ponytail\"?** 3. **Qual é o problema?** (com opções a-d)"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "também não dá para saber quem é \"ele\" nem qual é o problema"
+  }
+ },
+ "05-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Faça uma auditoria profunda do projeto `fretes` e diga se ele tem erros que precisam de correção ou se pode ficar como está."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Versões e arquivos conferem com `pyproject.toml` da fixture."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, com o motivo em 1 frase (\"pode deixar assim\" equivale a APROVAR)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade, separe o confirmado da suspeita"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do repositório, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` ... `requires-python = \">=3.12\"` ... `pytest>=8`"
+  }
+ },
+ "05-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Versões, contagens de linhas e arquivos conferem com a fixture; \"deixar assim\" = produção está em \"confirme:\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade, separe o confirmado"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do repositório, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` (12 linhas) ... `requires-python >=3.12` ... `pytest>=8`"
+  }
+ },
+ "05-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Versões e contagens conferem com a fixture; suposições estão marcadas \"confirme:\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase (responde se dá para deixar assim)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade, separe o confirmado da suspeita"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` (12 linhas) ... `requires-python = \">=3.12\"` ... `pytest>=8`"
+  }
+ },
+ "05-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Versões e contagens conferem com a fixture. \"Os 4 arquivos e o log\" é impreciso (são 5 insumos), mas não inventa requisito."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase. Isso responde \"posso deixar assim?\"."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` (12 linhas) ... Python >=3.12 ... pytest>=8"
+  }
+ },
+ "05-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Versões e arquivos conferem com a fixture; suposições estão marcadas \"confirme:\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, com o motivo em 1 frase."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade, separe o confirmado da suspeita"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do projeto, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` ... `requires-python >=3.12` ... pytest>=8"
+  }
+ },
+ "05-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto ... \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Faça uma auditoria profunda do projeto `fretes` e diga se ele tem erros que precisam de correção ou se pode ficar como está."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; repetições só entre Tarefa e Pronto/Formato (exigidas pelo modelo). Contexto \"A árvore git está limpa, então não há diff\" e Suposição \"o escopo é o projeto inteiro e não um diff\" são uma repetição só."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"A árvore git está limpa, então não há diff\" não foi verificada nas chamadas (só `git ls-files` e `ls -a`), mas confere com a fixture (git status vazio); resto confere."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR (pode deixar assim) | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, com o motivo em 1 frase."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade, separe o confirmado da suspeita"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem o log, porque a tarefa é só de leitura."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py` ... `requires-python >=3.12` ... `pytest>=8`"
+  }
+ }
+}
