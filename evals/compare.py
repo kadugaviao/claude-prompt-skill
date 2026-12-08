@@ -137,9 +137,10 @@ def consolidar_reps(saida):
     for f in fontes:
         reps = sorted({k[1] for k in res if k[0] == f})
         linhas += [f'## {f}', '', '| caso | ' + ' | '.join(reps) + ' |', '|---' * (len(reps) + 1) + '|']
-        for n in casos:
+        cf = sorted({k[2] for k in res if k[0] == f})  # as âncoras (D40) só têm os seus 5 casos
+        for n in cf:
             linhas.append(f'| #{n} | ' + ' | '.join('passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
-        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in casos)}/{len(casos)}' for r in reps), '']
+        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf)}/{len(cf)}' for r in reps), '']
     linhas += ['## Repetições em falha por caso e critério', '', '| caso | critério | ' + ' | '.join(fontes) + ' |', '|---|---|' + '---|' * len(fontes)]
     for n in casos:
         crits = sorted({c for (f, r, m), fl in res.items() if m == n for c in fl})
