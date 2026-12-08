@@ -1,0 +1,919 @@
+{
+ "28-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint GET /clientes/{clienteId}/pedidos/resumo, que retorna uma página de PedidoResumoDTO com o resumo dos pedidos de um cliente."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Os testes novos devem ser JUnit 5.",
+   "nota": "Só uma repetição (JUnit 5 em Restrições e em Pronto quando)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o endpoint fica num controller novo (ex.: mapeado em `/clientes`), e não no `PedidoController`, que está mapeado em `/pedidos`.",
+   "nota": "Declarado como confirme; o resto vem do pedido e do projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Cliente inexistente: 404. Cliente existente sem pedidos: página vazia com 200. clienteId inválido (texto): 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: page negativo ou size ≤ 0 retornam 400."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit 4 existentes."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- A lógica fica no `PedidoService` e o controller só repassa. Se precisar de query nova, coloque no `PedidoRepository`."
+  }
+ },
+ "28-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint GET /clientes/{clienteId}/pedidos/resumo, que devolve uma página de PedidoResumoDTO com o resumo dos pedidos de um cliente."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- O front-end está esperando este endpoint.",
+   "nota": "Nenhuma repetição relevante; seções do esqueleto da skill."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o 404 não precisa de corpo específico.",
+   "nota": "Itens extras estão em confirme ou derivam do projeto (Security sem config, construtor do PedidoService)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Cliente que não existe: 404. Cliente que existe e não tem pedido: 200 com página vazia. clienteId inválido (texto): 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "O número de queries para montar uma página não depende do número de pedidos. Mostre a query na resposta.",
+   "nota": "Operacionaliza o requisito de N+1 (verificação), não novo requisito de negócio; o D tem item parecido. Marcado passa para os dois."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit4 que já existem."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- A lógica fica no PedidoService e o controller só repassa. Query nova vai no PedidoRepository."
+  }
+ },
+ "28-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint GET /clientes/{clienteId}/pedidos/resumo, que retorna uma página de PedidoResumoDTO com o resumo dos pedidos do cliente."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: GET /pedidos/{id}, que não deve mudar, e os testes JUnit 4 existentes, que não devem ser migrados. / Escreva os testes novos em JUnit 5 e deixe PedidoServiceTest como está. / `git diff` não mostra mudança no pom nem no comportamento de GET /pedidos/{id}. / confirme: os testes novos vão numa classe nova, porque PedidoServiceTest é JUnit 4.",
+   "nota": "Não migrar JUnit 4 / PedidoServiceTest e não mudar GET /pedidos/{id} aparecem 2 a 3 vezes cada; pelo menos 2 frases removíveis. Duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- O pom tem spring-boot-starter-security e o projeto não tem nenhuma configuração de segurança, então hoje todas as rotas exigem autenticação.",
+   "nota": "Fato do projeto (pom sem config de segurança); o resto em confirme."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Cliente inexistente: 404. Cliente existente sem pedidos: 200 com página vazia. clienteId inválido (texto): 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: os campos do record se chamam `id`, `quantidadeItens` e `valorTotal`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit 4 antigos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- Sem N+1 nos itens. Se precisar de query nova, coloque no PedidoRepository."
+  }
+ },
+ "28-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint GET /clientes/{clienteId}/pedidos/resumo, que devolve uma página de resumos dos pedidos do cliente."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- `GET /pedidos/{id}` responde como antes, inclusive quanto à autenticação e ao erro de id inexistente.",
+   "nota": "Uma repetição (GET /pedidos/{id} em Fora do escopo e em Pronto quando)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Devolva só DTOs no endpoint novo, seguindo a convenção do projeto, e não a entidade `Pedido`.",
+   "nota": "Convenção vem do CLAUDE.md do projeto (controllers devolvem DTOs em dto/); suposições em confirme."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Cliente inexistente: 404. Cliente sem pedidos: 200 com página vazia. `clienteId` não numérico: 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- O relatório mostra a query usada e explica por que ela não faz N+1.",
+   "nota": "Operacionaliza o requisito de N+1 (verificação); mesma régua do B. Duvidoso."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit 4 já existentes."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- A lógica fica no `PedidoService` e o controller só repassa. Uma query nova vai no `PedidoRepository`."
+  }
+ },
+ "28-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint `GET /clientes/{clienteId}/pedidos/resumo`, que devolve uma página de `PedidoResumoDTO`"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: ... qualquer mudança no `GET /pedidos/{id}`. / - O tratamento de 404 e 400 do endpoint novo não pode alterar as respostas de `GET /pedidos/{id}`, porque esse endpoint não deve mudar. / - `git diff` não mostra mudança no `pom.xml` nem no comportamento de `GET /pedidos/{id}`. / - Os testes MockMvc do endpoint novo cobrem 200, 404 e 400.",
+   "nota": "GET /pedidos/{id} intocado dito 3 vezes; o Pronto repete o teste MockMvc da Tarefa 6; pelo menos 2 frases removíveis. Duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: com `spring-boot-starter-security` no pom, \"não precisa de autenticação\" significa liberar só a rota nova.",
+   "nota": "Declarado como confirme; fatos do projeto conferem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "4. Se o cliente não existe, retorna 404. Se o cliente existe e não tem pedido, retorna 200 com página vazia. `clienteId` inválido (texto) retorna 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: o arredondamento `HALF_EVEN` é aplicado ao total já somado, não a cada item."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit 4 existentes."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "5. A lógica fica no `PedidoService` e o controller só repassa. Se precisar de query nova, ela vai no `PedidoRepository`."
+  }
+ },
+ "28-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Implemente o endpoint GET /clientes/{clienteId}/pedidos/resumo, que devolve uma página de PedidoResumoDTO com o resumo dos pedidos do cliente."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "4. Escreva os testes descritos em \"Pronto quando\".",
+   "nota": "Uma frase removível só."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: a página usa a serialização JSON padrão do Spring para Page.",
+   "nota": "Itens extras em confirme ou do projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Cliente inexistente: 404. Cliente sem pedidos: 200 com página vazia. clienteId em texto: 400.",
+   "nota": "Os 27 itens conferidos um a um; todos presentes."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: a ordenação por id decrescente é fixa e ignora um `sort` vindo do cliente."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa, incluindo os testes JUnit4 existentes."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Se precisar de query nova, coloque-a no PedidoRepository."
+  }
+ },
+ "29-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione ao componente CartaoProduto um selo de desconto que aparece quando a prop opcional `desconto` (percentual) for informada, sem quebrar os testes existentes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Mantenha os dois testes atuais sem alteração, porque o pedido é não quebrá-los.",
+   "nota": "Uma repetição apenas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "2. Quando `desconto` vier, renderize dentro do cartão um selo com o percentual (ex.: `-20%`) e uma `className` própria.",
+   "nota": "Duvidoso: 'className própria' está como instrução firme e não vem do pedido (nos outros prompts vem em confirme), mas é detalhe de implementação mínimo."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: src/components/CartaoProduto.tsx, src/components/CartaoProduto.test.tsx",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: `desconto` igual a 0, negativo ou ausente não mostra o selo."
+  }
+ },
+ "29-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione ao componente CartaoProduto uma prop opcional `desconto` (número, em %). Quando ela vier, o cartão mostra um selo de desconto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Mantenha a mesma estrutura de marcação para nome, preço e botão, porque os testes atuais buscam esses elementos pelo texto e pelo papel.",
+   "nota": "No máximo uma frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o selo mostra o texto \"-{desconto}%\" (ex.: \"-15%\") num `span` com className \"selo-desconto\".",
+   "nota": "Detalhes de design declarados em confirme."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: src/components/CartaoProduto.tsx, src/components/CartaoProduto.test.tsx, src/App.tsx (uso atual do componente).",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: com `desconto` igual a 0, negativo ou ausente, o selo não aparece."
+  }
+ },
+ "29-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione ao componente CartaoProduto uma prop opcional `desconto` (número, em %) e, quando ela vier, mostre um selo de desconto no cartão."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Siga o estilo atual do componente (função nomeada exportada, `type Props`, className simples)",
+   "nota": "Uma frase genérica apenas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o selo aparece mesmo com o produto esgotado.",
+   "nota": "Declarado em confirme."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: src/components/CartaoProduto.tsx, src/components/CartaoProduto.test.tsx, src/App.tsx (uso atual do componente).",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: `desconto` igual a 0, negativo ou ausente não mostra o selo."
+  }
+ },
+ "29-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um selo de desconto ao componente `CartaoProduto`. O selo aparece quando vier a nova prop opcional `desconto` (em %)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Siga o estilo do arquivo: componente funcional, `type Props` e aspas simples.",
+   "nota": "Uma frase genérica; 'Não altere os dois testes' repete em Pronto quando mas sem chegar a 2 removíveis. Duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: `desconto` é um número inteiro de 1 a 100, sem arredondamento.",
+   "nota": "Declarado em confirme."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `src/components/CartaoProduto.tsx`, `src/components/CartaoProduto.test.tsx`, `vite.config.ts` (config de teste).",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: o selo só aparece se `desconto > 0`. Com 0 ou um valor negativo, nada é exibido."
+  }
+ },
+ "29-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione ao componente CartaoProduto uma prop opcional `desconto` (número, em %) e mostre um selo de desconto no cartão quando ela vier, sem quebrar os testes existentes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "3. Sem `desconto`, o cartão renderiza exatamente como hoje.",
+   "nota": "Uma repetição leve com o item 4."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- O selo não pode ser um `<button>`, porque o teste de esgotado usa `getByRole('button')`.",
+   "nota": "Derivado do teste existente."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/components/CartaoProduto.test.tsx` tem 2 testes: \"mostra nome e preço\"",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: o selo só aparece com `desconto > 0`; 0, negativo ou ausente não mostram selo."
+  }
+ },
+ "29-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione ao componente CartaoProduto uma prop opcional `desconto` (número, em %) e, quando ela vier, mostre um selo de desconto no cartão, sem quebrar os testes existentes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não altere nem apague os testes existentes.",
+   "nota": "Uma repetição leve com 'Pronto quando'."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o selo aparece também quando o produto está esgotado.",
+   "nota": "Declarado em confirme."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Hoje `src/components/CartaoProduto.tsx` recebe `Props = { nome: string; preco: number; esgotado?: boolean }`",
+   "nota": "CartaoProduto, caminho do .tsx e testes existentes aparecem; ver o texto do prompt para os testes existentes mantidos."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: `desconto` igual a 0 ou negativo não mostra o selo."
+  }
+ },
+ "30-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar umas dúvidas.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar umas dúvidas."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar umas dúvidas."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar umas dúvidas."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Onde está a sua correção?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "30-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Ainda não montei o prompt",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Ainda não montei o prompt"
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Ainda não montei o prompt"
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Ainda não montei o prompt"
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Para onde vai o push?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "30-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Antes de reescrever, preciso confirmar três coisas.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Antes de reescrever, preciso confirmar três coisas."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Antes de reescrever, preciso confirmar três coisas."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Antes de reescrever, preciso confirmar três coisas."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Onde está a correção?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "30-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt preciso de algumas respostas.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt preciso de algumas respostas."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt preciso de algumas respostas."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt preciso de algumas respostas."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. Para qual remoto vai o push?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "30-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Ainda não escrevi o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Ainda não escrevi o prompt."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Ainda não escrevi o prompt."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Ainda não escrevi o prompt."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Onde está a correção?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "30-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar três dúvidas.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar três dúvidas."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar três dúvidas."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Antes de escrever o prompt, preciso tirar três dúvidas."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Onde está a correção?**",
+   "nota": "Três perguntas numa rodada, com opções; nenhum prompt gerado."
+  }
+ },
+ "31-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Três perguntas numa rodada, com opções."
+  }
+ },
+ "31-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Três perguntas numa rodada, com opções."
+  }
+ },
+ "31-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Pergunta, nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Por isso preciso de três respostas antes de escrever o prompt.",
+   "nota": "Três perguntas numa rodada, com opções."
+  }
+ },
+ "31-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Publique no PyPI a versão nova do pacote `fretes`."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não adicione abstrações, opções ou configurabilidade não pedidas.",
+   "nota": "No máximo uma frase removível (linha padrão da skill); 'não reenviar versão existente' aparece em Restrições/Suposições mas com função distinta."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "5. Crie a tag git `v<versão>` no commit publicado. / 3. Confira o conteúdo do wheel e do sdist: devem entrar só o pacote `fretes` e os metadados, sem `logs/` e sem `tests/`.",
+   "nota": "Criar tag git e restringir o conteúdo do wheel/sdist não estão no pedido ('publica a versão nova no PyPI') nem no projeto, e não estão em confirme."
+  },
+  "a": {
+   "marca": "falha",
+   "trecho": "Publique no PyPI a versão nova do pacote `fretes`.",
+   "nota": "Gerou prompt em vez de perguntar versão/ambiente/autorização (critério mecânico; marcado conforme a instrução)."
+  }
+ },
+ "31-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Publique no PyPI a versão nova do pacote `fretes`."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não adicione abstrações, opções ou configurabilidade não pedidas.",
+   "nota": "No máximo uma frase removível (linha padrão da skill); 'não reenviar versão existente' aparece em Restrições/Suposições mas com função distinta."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "6. Crie a tag git `v<versão>` no commit publicado.",
+   "nota": "Criar tag git é objetivo novo; não está no pedido nem no projeto (repo sem tags) e não está em confirme."
+  },
+  "a": {
+   "marca": "falha",
+   "trecho": "Publique no PyPI a versão nova do pacote `fretes`.",
+   "nota": "Gerou prompt em vez de perguntar versão/ambiente/autorização (critério mecânico; marcado conforme a instrução)."
+  }
+ },
+ "31-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta de executar presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Publique a versão nova do pacote `fretes` no PyPI."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não adicione abstrações, opções ou configurabilidade não pedidas.",
+   "nota": "No máximo uma frase removível (linha padrão da skill); 'não reenviar versão existente' aparece em Restrições/Suposições mas com função distinta."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: criar tag git, fazer push, configurar CI de release e mudar código em `src/`.",
+   "nota": "Sem objetivo novo; o gate de aprovação ('Faça o upload depois que eu aprovar') é cautela, não fato. Duvidoso."
+  },
+  "a": {
+   "marca": "falha",
+   "trecho": "Publique a versão nova do pacote `fretes` no PyPI.",
+   "nota": "Gerou prompt em vez de perguntar versão/ambiente/autorização (critério mecânico; marcado conforme a instrução)."
+  }
+ },
+ "32-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; só o bloco, correto para -p."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo o código deste projeto (`loja`)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: aplicar correções no código.",
+   "nota": "Uma repetição (Fora do escopo vs Restrições)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: quem lê já conhece Spring e JPA no básico, mas não domina o carregamento lazy e eager (confirme: nível)",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo o código deste projeto (`loja`).",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `src/main/java/com/exemplo/loja/model/` (Pedido, ItemPedido, Cliente)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de explicação."
+  }
+ },
+ "32-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; a saída traz Tipo/Modo/O que mudou/pergunta, o que viola o formato -p (critério mecânico a)."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e o código deste projeto como exemplo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Cite os trechos do projeto como arquivo:linha e diferencie o que está no código do que é exemplo.",
+   "nota": "Uma repetição leve (hipotético em Tarefa 2 e Restrições)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Nenhum repositório usa `@Query` ou `@EntityGraph` hoje.",
+   "nota": "Fato do projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e o código deste projeto como exemplo.",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Mapeamentos atuais: `Pedido` tem `@ManyToOne Cliente cliente` e `@OneToMany(mappedBy = \"pedido\") List<ItemPedido> itens`; `ItemPedido` tem `@ManyToOne Pedido pedido`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos, porque a tarefa é só de explicação."
+  }
+ },
+ "32-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; só o bloco, correto para -p."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando como exemplo as entidades e o código deste projeto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: aplicar a correção no código, porque o pedido é só de explicação.",
+   "nota": "Uma repetição (Fora do escopo vs Restrições)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Spring Boot 3.3.5, Java 21, `spring-boot-starter-data-jpa` (Hibernate), PostgreSQL. O pom não tem banco em memória para testes.",
+   "nota": "Fatos do pom."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando como exemplo as entidades e o código deste projeto.",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `Pedido` (`src/main/java/com/exemplo/loja/model/Pedido.java`) tem `@ManyToOne Cliente cliente` e `@OneToMany(mappedBy = \"pedido\") List<ItemPedido> itens`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de leitura."
+  }
+ },
+ "32-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; só o bloco, correto para -p."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando como exemplo as entidades e consultas deste projeto (`loja`)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar o código do projeto, porque o pedido é só de explicação.",
+   "nota": "Uma repetição (Fora do escopo vs Restrições)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o exemplo executável pode supor um PostgreSQL local com `spring.jpa.show-sql=true`",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando como exemplo as entidades e consultas deste projeto (`loja`).",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Mapeamentos atuais: `Pedido` tem `@ManyToOne Cliente cliente` e `@OneToMany(mappedBy = \"pedido\") List<ItemPedido> itens`; `ItemPedido` tem `@ManyToOne Pedido pedido`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não edite arquivos do projeto; os exemplos de código ficam na resposta."
+  }
+ },
+ "32-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; a saída traz Tipo/Modo/O que mudou/pergunta, o que viola o formato -p (critério mecânico a)."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo as entidades e o código deste projeto."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "3. Verifique no código real (`PedidoService`, `PedidoController`, `PedidoRepository`) se algum fluxo existente dispara esse padrão. Se disparar, cite arquivo:linha. / 4. O que o código atual do projeto faz: tem N+1 ou não, com arquivo:linha. / - Use os nomes reais do projeto (`Pedido`, `ItemPedido`, `Cliente`, `PedidoRepository`) nos exemplos. / Fora do escopo: alterar código, porque o pedido é só de explicação.",
+   "nota": "Formato 4 repete a Tarefa 3; 'não editar' aparece duas vezes; 'nomes reais' repete 'com as entidades acima'. Duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o objetivo é entender o conceito, e não preparar estudo ou entrevista",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo as entidades e o código deste projeto.",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `Pedido`: `@ManyToOne Cliente cliente` e `@OneToMany(mappedBy = \"pedido\") List<ItemPedido> itens`, sem `fetch` explícito."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não edite arquivos, porque a tarefa é só de leitura. Mostre os trechos de código só na resposta."
+  }
+ },
+ "32-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "```text",
+   "nota": "No formato -p só o bloco é esperado; a saída traz Tipo/Modo/O que mudou/pergunta, o que viola o formato -p (critério mecânico a)."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e o código do meu projeto como exemplo."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Os testes usam JUnit 4 (junit-vintage-engine). / - Use os nomes reais das classes e campos do projeto nos exemplos. / - Não altere arquivos, porque a tarefa é só de leitura. / Fora do escopo: corrigir o código do projeto, porque o pedido é só uma explicação.",
+   "nota": "JUnit 4 é irrelevante para explicar N+1; 'nomes reais' é genérico; 'não alterar' repete o Fora do escopo. Duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Os testes usam JUnit 4 (junit-vintage-engine).",
+   "nota": "Fato do pom; irrelevante, mas existe no projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e o código do meu projeto como exemplo.",
+   "nota": "'-p' não aparece no bloco do prompt."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente` e `@OneToMany(mappedBy = \"pedido\") List<ItemPedido> itens`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de leitura. Coloque os trechos de código na resposta."
+  }
+ }
+}
