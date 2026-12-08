@@ -11,6 +11,8 @@ Uso:
      inclui, misturadas e sem identificação, saídas já corrigidas de outra rodada (fonte "ancora" no mapa; D40)
   python3 -I evals/compare.py selecionar-b <pasta-cego>
      -> <pasta-cego>/lista-b.txt: o que o corretor B corrige (as reprovadas por A + a mesma quantidade de aprovadas)
+  python3 -I evals/compare.py d40 <pasta-cego> <rotulo-nova> <rotulo-base> [nota-de-referência-das-âncoras]
+     -> itens a-d da D40 (depois do consolidar-reps) e a nota das âncoras
   python3 -I evals/compare.py titulos <arquivo-de-casos.md>
      -> só os títulos dos casos (categoria e fixture), sem o pedido
   python3 -I evals/compare.py concordancia <pasta-cego> [...]
@@ -155,6 +157,36 @@ def consolidar_reps(saida):
     print('\n'.join(linhas))
 
 
+def d40(saida, nova, base, ref=None):
+    """Régua D40 sobre o falhas.json do consolidar-reps: a nova contra a base, na mesma correção. Itens a-d e âncoras."""
+    mapa = json.load(open(os.path.join(E, saida, 'mapa.json')))
+    fal = {tuple(k.split('|')): v for k, v in json.load(open(os.path.join(E, saida, 'falhas.json'))).items()}
+    def casos(f):
+        return sorted({n for (ff, r, n) in fal if ff == f})
+    def reps(f, n):
+        return [v for (ff, r, nn), v in fal.items() if ff == f and nn == n]
+    passa = {f: sum(not v for (ff, r, n), v in fal.items() if ff == f) for f in (nova, base)}
+    total = {f: sum(1 for k in fal if k[0] == f) for f in (nova, base)}
+    inv = {f: sum('inventado' in v for (ff, r, n), v in fal.items() if ff == f) for f in (nova, base)}
+    inv2 = [n for n in casos(nova) if sum('inventado' in v for v in reps(nova, n)) >= 2]
+    c3 = [n for n in casos(nova) if n in casos(base) and not any(reps(base, n)) and all(reps(nova, n))]
+    seg = sorted({l[:2] for l, m in mapa.items() if m['fonte'] == nova
+                  and 'pergunta' in mecanica(m['pasta'], f"{m['versao']}-{l[:2]}")['resultado']})
+    seg_f = [n for n in seg if any('pergunta' in v for v in reps(nova, n))]
+    itens = [
+        ('a', passa[nova] >= passa[base], f'saídas que passam: {nova} {passa[nova]}/{total[nova]} · {base} {passa[base]}/{total[base]}'),
+        ('b', not inv2 and inv[nova] <= inv[base], f'inventado: {nova} {inv[nova]} · {base} {inv[base]}; casos com ≥ 2 repetições: {inv2 or "nenhum"}'),
+        ('c', not c3, f'casos que a base passa 3 de 3 e a nova falha 3 de 3: {c3 or "nenhum"}'),
+        ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
+    ]
+    linhas = [f'- D40 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
+    if anc:
+        nota = sum(not v for v in anc)
+        linhas.append(f'- âncoras: {nota}/{len(anc)}' + (f' · referência {ref} · diferença {nota - ref} ({"ok" if abs(nota - ref) <= 2 else "REFAZER"})' if ref is not None else ''))
+    print('\n'.join(linhas))
+
+
 def selecionar_b(saida):
     """Lista do corretor B (D40): as letras que A reprovou em algum critério de julgamento, mais o mesmo número de
     letras que A aprovou, sorteadas com semente fixa; em ordem alfabética, para B não saber quais são quais."""
@@ -209,5 +241,6 @@ if __name__ == '__main__':
     {'cegar-reps': lambda: cegar_reps(a[0], a[1:], cs, anc),
      'selecionar-b': lambda: selecionar_b(a[0]),
      'titulos': lambda: titulos(a[0]),
+     'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
      'consolidar-reps': lambda: consolidar_reps(a[0]),
      'concordancia': lambda: concordancia(a)}[sys.argv[1]]()
