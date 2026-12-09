@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && tail -3 logs/app.log\", \"descri"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "25 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Analisar dados · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Calcule, para cada hora, a porcentagem das requisições registradas em `logs/app.log` que levaram mais de 1 segundo."
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"A porcentagem de cada hora foi calculada a partir de contagens reais.\" (Pronto) repete \"sem estimar a partir de amostras\"; \"confirme: linhas sem `dur_ms` ficam fora do cálculo e são informadas à parte\" repete Tarefa 1 \"conte as que fogem do padrão\" e o Formato 4 \"incluindo as linhas descartadas\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "`logs/app.log` tem 480 linhas ... de 2026-11-09T08:00 a 19:39 (confere com a fixture: 480 linhas, 08:00:36 a 19:39:29)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Arquivos a ler: `logs/app.log` (só uma linha-amostra de formato, sem conteúdo do log colado)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: \"passa de 1 segundo\" é `dur_ms > 1000` (estritamente maior)."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Tabela: hora | total | > 1 s | % > 1 s"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Faça o cálculo com um script Python ou um comando de shell executado de verdade, sem estimar a partir de amostras."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Limitações dos dados (até 3), incluindo as linhas descartadas."
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 1,
+  "total": 15,
+  "pass_rate": 0.93
+ }
+}

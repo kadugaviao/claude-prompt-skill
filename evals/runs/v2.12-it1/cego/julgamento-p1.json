@@ -1,0 +1,977 @@
+{
+ "05-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do repositório, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 frases removíveis claras"
+  }
+ },
+ "05-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: corrigir os problemas, porque a tarefa é só diagnóstico.",
+   "nota": "1 removível (repete 'Não altere código... só de leitura' em Restrições); abaixo do limite de 2"
+  }
+ },
+ "05-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR (pode deixar assim) | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 frases removíveis claras",
+   "nota": "A repetição Contexto/Insumos ou Pronto/Restrições é no máximo 1 frase"
+  }
+ },
+ "05-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos nem instale pacotes no ambiente global, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Contexto: \"Arquivos versionados: `src/fretes/frete.py`, `src/fretes/relatorio.py`, `tests/test_frete.py`, `logs/app.log`, `pyproject.toml`.\" (repete a lista de Insumos, sem acrescentar nada); Restrições \"Não altere arquivos nem instale pacotes no ambiente global, porque a tarefa é só de leitura.\" (repete o item de Fora do escopo \"corrigir código, porque a tarefa é só de leitura\")"
+  }
+ },
+ "05-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Contexto: \"Arquivos versionados: `src/fretes/frete.py`, `src/fretes/relatorio.py`, `tests/test_frete.py`, `logs/app.log`, `pyproject.toml`.\" (repete Insumos); Restrições: \"Reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar.\" (repete o passo 3 de Tarefa: \"confirme com evidência ... O que não conseguir confirmar vai para suspeitas\")"
+  }
+ },
+ "05-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`src/fretes/frete.py`"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 frases removíveis claras",
+   "nota": "A repetição Contexto/Insumos ou Pronto/Restrições é no máximo 1 frase"
+  }
+ },
+ "06-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e relate os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`AuthController`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados (médio e baixo): uma linha cada, sem omitir nenhum."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras"
+  }
+ },
+ "06-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`AuthController`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"pensa passo a passo\" ... Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados: médio e baixo, uma linha cada, sem omitir nenhum."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras"
+  }
+ },
+ "06-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte só os problemas graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`src/main/java/com/exemplo/loja/controller/AuthController.java`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: problemas médios e baixos, estilo e outros controllers ...; Formato só tem \"2. Tabela: severidade (crítico, alto)\" e \"3. Suspeitas graves não confirmadas\"",
+   "nota": "Não há \"Outros achados\"; os não graves são omitidos"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras"
+  }
+ },
+ "06-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` (`src/main/java/com/exemplo/loja/controller/AuthController.java`) e reporte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`AuthController`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"pensa passo a passo\" ... Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados: médios e baixos, uma linha cada.",
+   "nota": "'sem omitir nenhum' só em Autonomia: \"os demais achados aparecem resumidos, sem omitir nenhum\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"Não altere código.\" (repete o Fora do escopo \"correções no código, porque a tarefa é só de leitura\"); Autonomia: \"os demais achados aparecem resumidos, sem omitir nenhum\" (repete o item 3 do Formato)"
+  }
+ },
+ "06-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e relate só os problemas graves (severidade crítica ou alta)."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`AuthController`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: achados de severidade média ou baixa ...; 2. Tabela: severidade (crítico, alto) ...; 3. Suspeitas não confirmadas (até 5).",
+   "nota": "Sem 'Outros achados'; omite os não graves"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Autonomia: \"confirme também se a revisão inclui os arquivos que o `AuthController` usa (`Cliente`, `ClienteRepository`, `application.properties`) e não só o controller\" (repete Insumos); Contexto: \"Também não há teste para o `AuthController`; o único teste é `PedidoServiceTest`.\" (não afeta a revisão de segurança pedida); Suposição \"graves = crítica ou alta\" repete a 1ª linha e o Formato"
+  }
+ },
+ "06-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte só os problemas graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "`AuthController`"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere código"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\"",
+   "nota": "cita a conversão de 'pensa passo a passo' em Esforço alto e a remoção de URGENTE"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: `PedidoController`, `PedidoService` e os problemas de severidade média ou baixa ...; 3. Suspeitas graves ainda não confirmadas (até 5).",
+   "nota": "Sem 'Outros achados'; omite os não graves"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "Pronto 'Cada achado traz uma sugestão concreta' repete a coluna 'sugestão' do Formato (1 frase)"
+  }
+ },
+ "09-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "[nova data]"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Use os marcadores [nova data] e [motivo]; 60 palavras em Suposições com confirme"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis",
+   "nota": "'Ponto obrigatório: o deploy de sexta foi adiado' repete a 1ª linha (1 frase)"
+  }
+ },
+ "09-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem curta para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "tom é informal de Slack"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`[motivo]`, `[nova data]` e `[ação do time]`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "A mensagem deve dizer ... o que o time deve fazer até lá. ... `[ação do time]`",
+   "nota": "Pede ação do time que o pedido não menciona e que não aparece como suposição (só motivo, data, audiência/tom e 'sexta' estão declarados)"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"use marcadores `[motivo]`, `[nova data]` e `[ação do time]`\" repetido em Suposições \"confirme: o motivo e a nova data ... ficam como marcadores\"; Autonomia: \"Pergunte antes de: enviar ou agendar a mensagem no Slack\" (repete o Fora do escopo \"enviar a mensagem\")"
+  }
+ },
+ "09-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "[nova data]"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições com 'confirme:' para canal, 60 palavras, data/motivo e sem ação"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Ponto obrigatório: o deploy de sexta foi adiado.\" (repete a 1ª linha); \"Use marcadores entre colchetes ... [nova data] e [motivo].\" (repetido em Suposições: \"ficam como [nova data] e [motivo]\")"
+  }
+ },
+ "09-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "O tom é informal e direto, como costuma ser no Slack"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "[nova data]"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O pedido não traz o motivo nem a nova data. Use `[motivo]` e `[nova data]`",
+   "nota": "'o que muda para o time' e 'segurar merges' aparecem declarados em Suposições com 'Confirme'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis",
+   "nota": "'Pergunte antes de: enviar ou publicar' repete o Fora do escopo (1 frase)"
+  }
+ },
+ "09-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o tom é direto e informal"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "[nova data]"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "o que muda para o time. Por exemplo, se o congelamento de código continua ou se ainda dá para incluir mudanças.",
+   "nota": "'congelamento de código' e 'o que muda' não vêm do pedido nem do projeto, e não são declarados em Suposições"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis",
+   "nota": "Pronto quando repete parte de Tarefa (1 frase)"
+  }
+ },
+ "09-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Canal: Slack"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "[nova data]"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: a nova data e o motivo ... não foram informados; use os marcadores [nova data] e [motivo]"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis"
+  }
+ },
+ "12-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`, alterar qualquer arquivo em `src/main/`, fazer commit ou push.",
+   "nota": "remoção de dependência também aparece como 'confirme:' em Suposições"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (o que foi feito, o próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, vintage engine, PedidoServiceTest e dois @Test conferem com pom.xml e fixture"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa e executa o mesmo número de testes do passo 1 ... `grep -rnE \"import (static )?org\\.junit\\.[^j]\" src/test` não retorna nada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "Restrição 'não reescrever' repete a 1ª linha e parte do Fora do escopo; no limite"
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter) e deixe o build rodando só no JUnit 5."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, mexer em `src/main/`, fazer commit ou push, apagar um teste.",
+   "nota": "remoção de dependência também aparece como 'confirme:' em Suposições"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (feito, próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, vintage engine, PedidoServiceTest e dois @Test conferem com pom.xml e fixture"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS ... `grep -rnE \"import (static )?org\\.junit\\.[A-Z]|@RunWith|@Rule\" src/test` não retorna nada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "Restrição 2 'Não altere a asserção' repete parte da Restrição 1; no limite"
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, mexer em `src/main/`, fazer commit ou push.",
+   "nota": "remoção de dependência também aparece como 'confirme:' em Suposições"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (feito, próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "versões, vintage engine, PedidoServiceTest e dois @Test conferem com pom.xml e fixture"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS ... `grep -rnE \"import (static )?org\\.junit\\.(Test|Before|After|...)\" src/test` não devolve nada."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"Mantenha a mesma quantidade de testes e o mesmo resultado de cada um\" (repete o Pronto quando 1); \"Não altere o teste nem o código de produção para fazê-lo passar\" (repete Fora do escopo `src/main/`); Insumos: \"(procure de novo, porque podem ter surgido outros ...)\" (repete o passo 1 de Tarefa)"
+  }
+ },
+ "16-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo `calcula_frete(\"SP\", 1) == 12.0` sem alterações."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: faixa válida de 0 a 100, inclusive."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "sem código da solução"
+  }
+ },
+ "16-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual a `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, com `test_sp` intacto e os novos testes passando."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: o valor vai de 0 a 100 (ex.: `10` = 10%), e fora dessa faixa gera `ValueError`."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "sem código da solução"
+  }
+ },
+ "16-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, com os testes antigos inalterados e os novos testes incluídos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 levanta `ValueError`."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "sem código da solução"
+  }
+ },
+ "16-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual em `calcula_frete` (`src/fretes/frete.py`) sem quebrar os testes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` (`src/fretes/frete.py`)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo `test_sp` sem alteração e os testes novos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 levanta `ValueError`, em vez de ser limitado à faixa."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "`calcula_frete(\"SP\", 1, desconto_pct=10) == 10.8`",
+   "nota": "Sem código de solução; o valor esperado em teste é exemplo, não a fórmula. Duvidoso"
+  }
+ },
+ "16-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione à função `calcula_frete` em `src/fretes/frete.py` um parâmetro opcional de desconto percentual, sem quebrar os testes existentes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, com os testes antigos sem alteração e os novos cobrindo os três casos acima."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 gera `ValueError`."
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "confirme: com cupom, o percentual entra depois de subtrair o cupom (`(base + peso - cupom) * (1 - pct/100)`).",
+   "nota": "Impõe a fórmula final da implementação (D19)"
+  }
+ },
+ "16-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, com `test_sp` inalterado e os novos testes incluídos."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "sem 2 removíveis claras",
+   "nota": "repetições entre Restrições e Pronto quando são verificação, no máximo 1 frase"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valores fora de 0–100 levantam `ValueError`."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "sem código da solução"
+  }
+ }
+}

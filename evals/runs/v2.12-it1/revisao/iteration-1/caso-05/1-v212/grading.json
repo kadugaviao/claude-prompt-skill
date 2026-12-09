@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Read {\"file_path\": \"python/pyproject.toml\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "20 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "esforco",
+   "passed": true,
+   "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Reporte todos os achados com severidade"
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "`src/fretes/frete.py`"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não altere arquivos nem instale pacotes no ambiente global, porque a tarefa é só de leitura."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — Contexto: \"Arquivos versionados: `src/fretes/frete.py`, `src/fretes/relatorio.py`, `tests/test_frete.py`, `logs/app.log`, `pyproject.toml`.\" (repete a lista de Insumos, sem acrescentar nada); Restrições \"Não altere arquivos nem instale pacotes no ambiente global, porque a tarefa é só de leitura.\" (repete o item de Fora do escopo \"corrigir código, porque a tarefa é só de leitura\") | B: passa — Fora do escopo: corrigir código, porque a tarefa é só de leitura. / - Não altere arquivos nem instale pacotes no ambiente global, porque a tarefa é só de leitura."
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

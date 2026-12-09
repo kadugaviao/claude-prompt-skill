@@ -15,6 +15,9 @@ Uso:
      -> itens a-d da D40 (depois do consolidar-reps) e a nota das âncoras
   python3 -I evals/compare.py titulos <arquivo-de-casos.md>
      -> só os títulos dos casos (categoria e fixture), sem o pedido
+  python3 -I evals/compare.py revisao <pasta-cego> <workspace> [rN]
+     -> workspace no formato do visualizador do skill-creator (eval-viewer/generate_review.py): uma pasta por caso,
+        uma por versão (sem as âncoras), a repetição rN (padrão r1), com as notas consolidadas se já houver correção dupla
   python3 -I evals/compare.py concordancia <pasta-cego> [...]
      -> tabela por critério: % de notas iguais e concordância nas falhas (das reprovadas por algum, quantas pelos dois)
 Pede a checagem do check.py em cada pasta de repetição (checagem.json, checagem-12.json ou checagem-val.json).
@@ -234,6 +237,39 @@ def concordancia(pastas):
     print('\n'.join(linhas))
 
 
+def revisao(saida, ws, rep='r1'):
+    mapa = json.load(open(os.path.join(E, saida, 'mapa.json')))
+    jp = [os.path.join(E, saida, f) for f in ('julgamento.json', 'julgamento-2.json')]
+    a, b = [json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None for f in jp]
+    fontes = sorted({m['fonte'] for m in mapa.values() if m['fonte'] != 'ancora'}, key=lambda f: -int(re.sub(r'\D', '', f) or 0))  # a mais nova primeiro
+    n_runs = 0
+    for l, m in sorted(mapa.items()):
+        if m['fonte'] == 'ancora' or m['rep'] != rep:
+            continue
+        n = l[:2]
+        t = open(os.path.join(E, saida, l + '.md'), encoding='utf-8').read()
+        ped = re.search(r'- pedido: `(.*)`', t).group(1).replace('\\n', '\n')
+        run = os.path.join(ws, f'caso-{n}', f'{fontes.index(m["fonte"]) + 1}-{m["fonte"]}')
+        os.makedirs(os.path.join(run, 'outputs'), exist_ok=True)
+        json.dump({'eval_id': int(n), 'prompt': ped}, open(os.path.join(ws, f'caso-{n}', 'eval_metadata.json'), 'w'), ensure_ascii=False)
+        open(os.path.join(run, 'outputs', 'resposta.md'), 'w', encoding='utf-8').write(t.split('## Resposta final', 1)[-1].strip() + '\n')
+        if a and b:  # só a falha marcada pelos dois conta (D40); a evidência mostra as duas notas
+            mec = mecanica(m['pasta'], f"{m['versao']}-{n}")
+            exp = [{'text': k, 'passed': v, 'evidence': str(mec['nota'].get(k, ''))} for k, v in mec['resultado'].items() if v is not None]
+            for k, d in a[l].items():
+                db = b.get(l, a[l]).get(k, {})  # B seletivo (D40): letra fora da lista = aprovada por A
+                if 'n/a' in (d.get('marca'), db.get('marca')):
+                    continue
+                ev = d.get('trecho', '') if d.get('marca') == db.get('marca') else f"A: {d.get('marca')} — {d.get('trecho', '')} | B: {db.get('marca')} — {db.get('trecho', '')}"
+                exp.append({'text': k, 'passed': not (d.get('marca') == db.get('marca') == 'falha'), 'evidence': ev})
+            ok = sum(e['passed'] for e in exp)
+            json.dump({'expectations': exp, 'summary': {'passed': ok, 'failed': len(exp) - ok, 'total': len(exp), 'pass_rate': round(ok / len(exp), 2) if exp else 1}},
+                      open(os.path.join(run, 'grading.json'), 'w'), ensure_ascii=False, indent=1)
+        n_runs += 1
+    assert n_runs, f'nenhuma saída {rep} em {saida}'
+    print(n_runs, 'saídas em', ws, '(com notas)' if a and b else '(sem notas)')
+
+
 if __name__ == '__main__':
     a = sys.argv[2:]
     cs = a[a.index('--casos') + 1].split(',') if '--casos' in a else None
@@ -244,4 +280,5 @@ if __name__ == '__main__':
      'titulos': lambda: titulos(a[0]),
      'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
      'consolidar-reps': lambda: consolidar_reps(a[0]),
+     'revisao': lambda: revisao(a[0], a[1], *a[2:]),
      'concordancia': lambda: concordancia(a)}[sys.argv[1]]()

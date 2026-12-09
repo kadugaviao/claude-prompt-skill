@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "20 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende o melhor jeito de adicionar o React Router a este projeto e descreva as etapas para fazer isso, sem implementar. (após ultrathink)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "sem implementar ... Fora do escopo: alterar arquivos ou instalar pacotes"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "Vite 5 + React 18.3 + TypeScript 5.6 ... `src/main.tsx` ... `src/App.tsx`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: as rotas são para uma vitrine de produtos (ex.: lista, detalhe do produto); ainda não há páginas definidas."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Fora do escopo: alterar arquivos ou instalar pacotes, porque o pedido é só saber como fazer."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "sem repetições relevantes; Restrição única (documentação oficial com link e data) acrescenta regra"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições: rotas de vitrine e SPA sem SSR, ambas com confirme:"
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}
