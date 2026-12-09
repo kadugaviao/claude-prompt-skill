@@ -516,6 +516,10 @@ As saídas do modelo guardadas nas rodadas (respostas, transcrições, cópias c
     - O plugin `kea` e a Release pública esperam uma versão aprovada. Publicar antes disso, só como pre-release e com o ok do usuário.
     - Ao contrário do que a D40 previa, o holdout gasto vira caso público (#40–#44 e #46–#50; o #45 vazou e nunca rodou, por isso fica de fora). A v2.12 pode usar o achado do #44, porque será validada num holdout novo. Esse holdout sai do `evals/inbox.md`, com os pedidos reais do usuário: pelo menos 10, sorteados por um subagente. Quem edita a skill não abre o inbox.
     - A próxima mudança no SKILL.md vem junto com um corte que o mantenha abaixo de 12.000 bytes.
+44. **D42: o enchimento continua no julgamento; o "inventado" dos dois corretores é confiável** (09/12/2026). Foram testadas duas formas de tirar ruído da medição.
+    - **Enchimento mecânico: não funciona.** Testei um script que conta pares de frases de seções diferentes com ≥ 60% das palavras em comum. Contra as 270 saídas já corrigidas pelos dois corretores (informativo da v2.11 e holdout), a taxa de "falha nos dois" ficou entre 21% e 24% para 0, 1, 2 e 3+ pares: o script não tem sinal. Há dois motivos. Os corretores marcam paráfrases ("Não envie o aviso por nenhum canal" × "Fora do escopo: enviar, publicar ou agendar o aviso"), que dividem poucas palavras. E caminhos e identificadores repetidos entre seções, que os corretores aceitam, inflam a contagem. O script não foi mantido.
+    - **"Inventado": a falha que os dois marcam se sustenta.** A conferência manual das 3 marcas da v2.11 no holdout confirmou todas (#44 r2 e r3, #50 r3). O ruído está nas marcas de um corretor só, que já não contam. A medição fica como está.
+    - **O que resta como alavanca:** tirar da skill o que provoca o problema. As listas "Contém:" dos tipos puxam itens que o pedido não traz (o "inventado"). As seções que se sobrepõem convidam à repetição (o enchimento).
 
 ## 13. Riscos e pontos "a verificar"
 
