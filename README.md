@@ -8,7 +8,7 @@ Skill `/prompt` para o Claude Code: transforma um pedido escrito às pressas num
 
 ## Instalar
 
-Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Ou, com o repositório clonado:
+Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Essa é a última versão aprovada. O `main` traz a v2.11, provisória (veja Versões). Para instalá-la a partir do repositório clonado:
 
 ```bash
 mkdir -p ~/.claude/skills/prompt
