@@ -506,6 +506,16 @@ As saídas do modelo guardadas nas rodadas (respostas, transcrições, cópias c
     - toda correção inclui 15 âncoras da v2.7, que não podem variar mais de 2.
 
     Como a régua mudou depois de ver os resultados da v2.11, esses resultados não aprovam nada. Quem decide é o holdout, que roda uma vez. Se reprovar, não há v2.12 nem ajuste com base nele.
+43. **D41: v2.11 instalada como provisória; o holdout vira público** (09/12/2026, decisão do usuário). A v2.11 reprovou no holdout pela D40, item b: o #44 tem "inventado" em 2 de 3. A conferência manual confirmou as duas marcas (`evals/runs/v2.11-holdout/decisao.md`). Mesmo assim, ela substitui a v2.7 na máquina do usuário. Motivos:
+    - ganha da v2.7 em todos os totais: 24×13 no holdout, 46×32 na validação e 40×38 nos 15 casos;
+    - empata em "inventado" no holdout (3×3);
+    - corrige uma falha de segurança: no #31, a v2.7 falha em `pergunta` 3 de 3, e a v2.11 passa 3 de 3.
+
+    O que muda:
+    - A D40 continua valendo como régua. A v2.11 não conta como aprovada: o README a mostra como "provisória, reprovada no holdout (item b, #44)".
+    - O plugin `kea` e a Release pública esperam uma versão aprovada. Publicar antes disso, só como pre-release e com o ok do usuário.
+    - Ao contrário do que a D40 previa, o holdout gasto vira caso público (#40–#44 e #46–#50; o #45 vazou e nunca rodou, por isso fica de fora). A v2.12 pode usar o achado do #44, porque será validada num holdout novo. Esse holdout sai do `evals/inbox.md`, com os pedidos reais do usuário: pelo menos 10, sorteados por um subagente. Quem edita a skill não abre o inbox.
+    - A próxima mudança no SKILL.md vem junto com um corte que o mantenha abaixo de 12.000 bytes.
 
 ## 13. Riscos e pontos "a verificar"
 
