@@ -1,0 +1,927 @@
+{
+ "11-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que funciona hoje."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos, porque a tarefa é só de leitura.",
+   "nota": "Repete 'só plano' em Fora do escopo, Restrições e Autonomia, mas cada trecho carrega algo a mais; abaixo do limiar (no máximo 1 frase removível clara)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Rodar `./mvnw test` para ver o estado atual é permitido.",
+   "nota": "Permissão não pedida, mas inócua e coerente com C1; não reprovo. Fatos do Contexto conferem com pom.xml, CLAUDE.md e git ls-files."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado e o critério de verificação de cada uma.\n4. Riscos e mitigação",
+   "nota": "Etapas com esforço e riscos."
+  }
+ },
+ "11-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que já funciona."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Escolha um caminho e diga por quê. Não basta listar opções.",
+   "nota": "Só 'Não basta listar opções' é removível (repete Tarefa 2); a duplicata Fora do escopo/Restrições é guarda de proteção comum a todas as letras."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`junit:junit` 4.13.2 + `junit-vintage-engine`, ao lado do `spring-boot-starter-test`. Há um só teste: `PedidoServiceTest`.",
+   "nota": "Contexto confere com o pom.xml e git ls-files; 'sem quebrar tudo' virou suposição com confirme:."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, `java.version` 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado, cada uma com os arquivos afetados (arquivo:linha) e a verificação."
+  }
+ },
+ "11-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que já funciona."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Por enquanto, só o plano: não altere nenhum arquivo.",
+   "nota": "Mesma ideia repetida em Restrições ('Só leitura'); no limite, 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: sem prazo definido; confirme: a migração é só desta aplicação, sem outros serviços dependentes",
+   "nota": "Suposições declaradas; 'forma de reverter' deriva de 'sem quebrar tudo'. Levemente duvidoso."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21, starters web"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas: o que muda, arquivos, verificação, esforço estimado e como reverter."
+  }
+ },
+ "11-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4, em etapas pequenas"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Aponte em qual arquivo cada mudança do plano bate.",
+   "nota": "Repete 'Todo item do levantamento cita o arquivo' de Pronto quando; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o alvo é a versão 4.0.x estável mais recente; confirme: o projeto continua no Java 21; confirme: não há prazo definido.",
+   "nota": "Fatos conferem com o projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21, starters web"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas com esforço estimado e o comando de verificação de cada uma."
+  }
+ },
+ "11-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4, em etapas que mantenham"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Para cada etapa, diga o que verifica que nada quebrou (`./mvnw test` e outros checks necessários) e como reverter.",
+   "nota": "Repete Tarefa 3 ('verificável e reversível') e Formato 3; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o alvo é a versão 4.x estável mais recente; confirme: não há prazo; confirme: Java 21 continua sendo a versão usada.",
+   "nota": "'Spring Framework 7' em Insumos é fonte a consultar, não requisito novo; 'reversível' deriva de 'sem quebrar tudo'."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas: o que muda, arquivos afetados, verificação, como reverter, esforço estimado."
+  }
+ },
+ "11-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar este projeto do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que funciona hoje."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não aplique a migração; entregue só o plano.",
+   "nota": "Repete Fora do escopo e Restrições; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "cada uma terminando com o build verde e um commit próprio.",
+   "nota": "Exige um commit por etapa, fluxo de git que não está no pedido nem no projeto e que não aparece em Suposições. Duvidoso (as demais letras só pedem 'reverter')."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21; starters"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado, cada uma com sua verificação."
+  }
+ },
+ "12-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter), até não sobrar"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não confie só no arquivo citado acima.",
+   "nota": "No máximo 1 frase removível; seções com função real."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: \"projeto inteiro\" significa só este módulo Maven (`loja`), porque não há outros módulos no repositório.",
+   "nota": "Fatos conferem com pom.xml e PedidoServiceTest.java."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com o mesmo número de testes executados da primeira execução"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar uma dependência nova, alterar arquivos em `src/main/`, apagar ou desativar um teste, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "1. Resultado em 1 frase.\n2. O que foi feito, por etapa, com os arquivos alterados.\n3. Verificação: comandos rodados e resultados, com os testes executados antes e depois.\n4. Pendências e decisões que precisam de você."
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter), de forma que"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Siga a convenção de camadas do CLAUDE.md se precisar mexer em algum setup de teste.",
+   "nota": "1 frase removível (generalidade); o resto tem função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: não precisa de commit ao final; as mudanças ficam no working tree para você revisar.",
+   "nota": "Suposição declarada; fatos conferem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com o mesmo número de testes executados do passo 1."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`; alterar código em `src/main/`; apagar ou desativar algum teste; commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter). No fim,"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere asserções nem valores esperados para fazer um teste passar.",
+   "nota": "Repete 'Preserve os mesmos casos de teste e as mesmas asserções' (1 frase removível); o resto tem função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o trabalho fica na branch atual (`main`), sem commit, para você revisar o diff.",
+   "nota": "Branch 'main' não foi verificada nas leituras, mas está sob 'confirme:'."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, e o número de testes executados é igual ao de antes da migração"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, alterar arquivos em `src/main/`, fazer commit ou push, apagar ou desativar um teste."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter) e deixe"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: a linha de base já falhar; algum teste falhar depois da migração por motivo que não seja a troca de JUnit; aparecer uso de JUnit 4 sem equivalente direto no JUnit 5 (ex.: `@Rule`, `@RunWith` customizado); alguma etapa pedir uma ação de \"Pergunte antes de\".",
+   "nota": "Último item é redundante com Pergunte antes de; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: editar arquivos em `src/test/` e as entradas de JUnit no `pom.xml`; rodar `./mvnw`; criar, atualizar e apagar `progress.md`; commits locais.",
+   "nota": "Autoriza commits locais sem perguntar, o que não está no pedido nem no projeto e não está em Suposições (as outras letras pedem confirmação antes de commit). Duvidoso: é permissão, não objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e o mesmo número de testes executados e aprovados da linha de base"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: push; adicionar qualquer dependência nova ao `pom.xml`; apagar arquivos de teste; alterar código em `src/main/`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter) e tire do build"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Rode `./mvnw test` de novo e compare com a primeira contagem.",
+   "nota": "Sem enchimento relevante."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: `spring-boot-starter-test` já traz o JUnit Jupiter e o `mockito-junit-jupiter`, então não precisa de dependência nova.",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e o mesmo número de testes executados da linha de base."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`, apagar arquivo de teste, alterar `src/main/`, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter). No fim,"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "5. Rode a verificação de \"Pronto quando\".",
+   "nota": "1 item protocolar na Tarefa; abaixo do limiar."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: se algum teste já falhar no passo 1, ele é registrado como pendência e não é corrigido nesta tarefa.",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e roda pelo menos o mesmo número de testes do passo 1."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, alterar arquivos em `src/main/`, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "13-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "14-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "15-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Os 5 critérios acima foram verificados e cada um aparece no relatório, mesmo sem achado.",
+   "nota": "Repete a Tarefa; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Há um único commit (\"estado inicial\") e nenhuma alteração pendente.",
+   "nota": "Conferido com git log/diff nas chamadas."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter e formato válidos para uma skill do Claude Code (campos, `$ARGUMENTS`, invocação por `/prompt`).",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, com o motivo em 1 frase (aprovar = pode instalar)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere nenhum arquivo e não rode o comando de instalação"
+  }
+ },
+ "15-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar com `cp -r prompt ~/.claude/skills/`"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Cite arquivo:linha em cada achado.",
+   "nota": "Repete a coluna arquivo:linha do Formato; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "lista 8 tipos de tarefa com seus formatos",
+   "nota": "README tem 8 tipos; confere."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos válidos para skills do Claude Code e `description` que permita o uso pretendido.",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(responde \"posso instalar?\")"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: instalar a skill ou rodar o `cp`"
+  }
+ },
+ "15-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ainda há algo a corrigir ou se ela já pode ser instalada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O veredito responde direto se dá para instalar agora.",
+   "nota": "Repete o Formato 1; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O repositório tem só um commit (\"estado inicial\") e a árvore está limpa, então não há diff.",
+   "nota": "Conferido pelas chamadas."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `prompt/SKILL.md`, `prompt/tipos.md`, `README.md`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Instalação: o frontmatter do `SKILL.md` é válido para uma skill do Claude Code",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(APROVAR significa que pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não rode o comando de instalação, porque instalar é a decisão que esta revisão vai apoiar."
+  }
+ },
+ "15-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para ser instalada"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Os 3 arquivos foram lidos inteiros e cada critério de 1 a 5 tem um achado ou um \"ok\".",
+   "nota": "Repete 'todos, inteiros' de Insumos; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Segundo o `README.md`, a instalação é `cp -r prompt ~/.claude/skills/`",
+   "nota": "Confere com README; URL de docs vem do README."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos e valores válidos segundo a documentação de skills do Claude Code",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(APROVAR = pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: instalar a skill ou rodá-la"
+  }
+ },
+ "15-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não há build nem testes automatizados.",
+   "nota": "Mais 'O veredito responde à pergunta \"posso instalar?\"' (repete o Formato 1): duas frases removíveis, no limite; mantive 'passa' pelo mesmo critério das outras letras (duvidoso)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Não há diff pendente, então o alvo é a skill inteira.",
+   "nota": "Conferido; 'confirme:' declarado na Autonomia."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md`, `prompt/tipos.md` e `README.md`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter do `SKILL.md`: campos que o Claude Code exige (`name`, `description`), YAML válido",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "APROVAR (pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos e não rode a instalação"
+  }
+ },
+ "15-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O veredito responde diretamente se dá para instalar agora.",
+   "nota": "Repete o Formato 1; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O `README.md` manda instalar com `cp -r prompt ~/.claude/skills/`",
+   "nota": "Confere com README."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos e valores válidos segundo a documentação de Skills.",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O veredito responde diretamente se dá para instalar agora."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos e não rode a instalação"
+  }
+ }
+}

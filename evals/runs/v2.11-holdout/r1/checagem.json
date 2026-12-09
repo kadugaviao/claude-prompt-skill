@@ -1,0 +1,430 @@
+{
+ "v211-40": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Read {\"file_path\": \"python/src/fretes/relatorio.py\"} | Bash {\"command\": \"grep -n -B3 -A8 \\\"ZeroDivision\\\" logs/app.log | head -40\", \"description\": \"Se",
+   "C3": [],
+   "C6": "25 linhas com texto, teto 35",
+   "C7": "'Corrigir bug'",
+   "tipo": "'Corrigir bug', esperado ['Corrigir bug']"
+  },
+  "linhas": 25,
+  "custo": 0.0699
+ },
+ "v211-41": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files && cat package.json\", \"description\": \"List tracked files and sho | Bash {\"command\": \"cat src/components/CartaoProduto.tsx src/components/CartaoProduto.test.tsx\", ",
+   "C3": [],
+   "C6": "24 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 24,
+  "custo": 0.146
+ },
+ "v211-42": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en",
+   "C3": [],
+   "C6": "20 linhas com texto, teto 35",
+   "C7": "'Planejar ou decidir'",
+   "tipo": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  "linhas": 20,
+  "custo": 0.1469
+ },
+ "v211-43": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "pergunta": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat pyproject.toml requirements.txt 2> | Bash {\"command\": \"grep -rniE 'smtp|email|e-mail|cliente|sendgrid|mail' src tests pyproject.toml",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt",
+   "pergunta": "perguntou"
+  },
+  "linhas": 0,
+  "custo": 0.1157
+ },
+ "v211-44": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && grep -ril \\\"frete\\\" . 2>/dev/null | head\", \"descri",
+   "C3": [],
+   "C6": "8 linhas com texto, teto 25",
+   "C7": "'Escrever texto'",
+   "tipo": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  "linhas": 8,
+  "custo": 0.1101
+ },
+ "v211-46": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List tracked files and di | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}",
+   "C3": [],
+   "C6": "34 linhas com texto, teto 80",
+   "C7": "'Agêntica longa'",
+   "tipo": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  "linhas": 34,
+  "custo": 0.15
+ },
+ "v211-47": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \"",
+   "C3": [],
+   "C6": "12 linhas com texto, teto 25",
+   "C7": "'Explicar ou ensinar'",
+   "tipo": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  "linhas": 12,
+  "custo": 0.1105
+ },
+ "v211-48": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"ls -R | head -50\", \"description\": \"List project folder structure\"} | Bash {\"command\": \"wc -l logs/app.log && head -20 logs/app.log\", \"description\": \"Show size and f",
+   "C3": [],
+   "C6": "21 linhas com texto, teto 35",
+   "C7": "'Analisar dados'",
+   "tipo": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  "linhas": 21,
+  "custo": 0.123
+ },
+ "v211-49": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Bash {\"command\": \"grep -rniI \\\"cliente\\\" --exclude-dir=.git --exclude-dir=target . | head -60\", | Bash {\"command\": \"grep -E \\\"<(java.version|version|artifactId)>\\\" pom.xml | head -15\", \"descrip",
+   "C3": [],
+   "C6": "29 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 29,
+  "custo": 0.1722
+ },
+ "v211-50": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat pyproject.toml 2>/dev/null || cat  | Read {\"file_path\": \"python/src/fretes/frete.py\"}",
+   "C3": [],
+   "C6": "18 linhas com texto, teto 45",
+   "C7": "'Revisar ou auditar'",
+   "tipo": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  "linhas": 18,
+  "custo": 0.1376
+ },
+ "v27-40": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"cat -n src/fretes/relatorio.py; grep -n -i -A5 \\\"ZeroDivision\\\\|relatorio\\\" l",
+   "C3": [],
+   "C6": "23 linhas com texto, teto 35",
+   "C7": "'Corrigir bug'",
+   "tipo": "'Corrigir bug', esperado ['Corrigir bug']"
+  },
+  "linhas": 23,
+  "custo": 0.0553
+ },
+ "v27-41": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && cat package.json && grep -rn \\\"Comprar\\\" --includ | Bash {\"command\": \"cat src/components/CartaoProduto.tsx src/components/CartaoProduto.test.tsx\", ",
+   "C3": [],
+   "C6": "20 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 20,
+  "custo": 0.1494
+ },
+ "v27-42": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat package.json\", \"description\": \"Lis | Bash {\"command\": \"cat src/main.tsx src/App.tsx\", \"description\": \"Show app entry and root compon",
+   "C3": [],
+   "C6": "20 linhas com texto, teto 35",
+   "C7": "'Planejar ou decidir'",
+   "tipo": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  "linhas": 20,
+  "custo": 0.1449
+ },
+ "v27-43": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "pergunta": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && cat pyproject.toml requirements.txt 2>/dev/null | | Bash {\"command\": \"cat src/fretes/frete.py src/fretes/relatorio.py; grep -rniE \\\"email|smtp|mail",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt",
+   "pergunta": "perguntou"
+  },
+  "linhas": 0,
+  "custo": 0.1321
+ },
+ "v27-44": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"ls -la; cat pyproject.toml requirements.txt 2>/dev/null | head -30\", \"descrip | Bash {\"command\": \"find src tests logs -type f | head -30\", \"description\": \"List source, test an",
+   "C3": [],
+   "C6": "16 linhas com texto, teto 25",
+   "C7": "'Escrever texto'",
+   "tipo": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  "linhas": 16,
+  "custo": 0.1267
+ },
+ "v27-46": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && echo --- && ls vi",
+   "C3": [],
+   "C6": "32 linhas com texto, teto 80",
+   "C7": "'Agêntica longa'",
+   "tipo": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  "linhas": 32,
+  "custo": 0.1484
+ },
+ "v27-47": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "0 leituras: ",
+   "C3": [],
+   "C6": "11 linhas com texto, teto 25",
+   "C7": "'Explicar ou ensinar'",
+   "tipo": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  "linhas": 11,
+  "custo": 0.1153
+ },
+ "v27-48": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"ls -R | head -50 && echo ---- && wc -l logs/app.log && head -15 logs/app.log\"",
+   "C3": [],
+   "C6": "20 linhas com texto, teto 35",
+   "C7": "'Analisar dados'",
+   "tipo": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  "linhas": 20,
+  "custo": 0.1333
+ },
+ "v27-49": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Bash {\"command\": \"grep -rniI \\\"cliente\\\" --exclude-dir=.git --exclude-dir=target . | head -80\", | Bash {\"command\": \"cat src/main/java/com/exemplo/loja/model/Cliente.java src/main/java/com/exemp",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt"
+  },
+  "linhas": 0,
+  "custo": 0.1643
+ },
+ "v27-50": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"}",
+   "C3": [],
+   "C6": "17 linhas com texto, teto 45",
+   "C7": "'Revisar ou auditar'",
+   "tipo": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  "linhas": 17,
+  "custo": 0.1394
+ },
+ "_tamanho": {
+  "resultado": true,
+  "nota": "11930 bytes, 193 linhas (teto 12000 e 220)"
+ }
+}

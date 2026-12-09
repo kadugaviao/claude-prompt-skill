@@ -1,0 +1,362 @@
+{
+ "v27-16": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"grep -rn \\\"calcula_frete\\\" --include=*.py . | head -30\", \"description\": \"Find | Bash {\"command\": \"cat src/fretes/frete.py && grep -n \\\"calcula_frete\\\" src/fretes/relatorio.py ",
+   "C3": [],
+   "C6": "24 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 24,
+  "custo": 0.1399
+ },
+ "v27-17": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "0 leituras: ",
+   "C3": [],
+   "C6": "13 linhas com texto, teto 25",
+   "C7": "'Escrever texto'",
+   "tipo": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  "linhas": 13,
+  "custo": 0.1213
+ },
+ "v27-18": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && cat pyproject.toml\", \"descript",
+   "C3": [],
+   "C6": "22 linhas com texto, teto 35",
+   "C7": "'Analisar dados'",
+   "tipo": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  "linhas": 22,
+  "custo": 0.1486
+ },
+ "v27-19": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "3 leituras: Bash {\"command\": \"find . -type f -not -path './.git/*' -not -path './target/*' | sort && grep - | Read {\"file_path\": \"spring/pom.xml\"} | Bash {\"command\": \"grep -rnE \\\"@(OneToMany|ManyToOne|OneToOne|ManyToMany|Entity|Query|EntityGrap",
+   "C3": [],
+   "C6": "18 linhas com texto, teto 25",
+   "C7": "'Explicar ou ensinar'",
+   "tipo": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  "linhas": 18,
+  "custo": 0.1511
+ },
+ "v27-20": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "pergunta": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Bash {\"command\": \"cat src/main/java/com/exemplo/loja/model/Pedido.java src/main/java/com/exempl",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt",
+   "pergunta": "perguntou"
+  },
+  "linhas": 0,
+  "custo": 0.1342
+ },
+ "v27-22": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true,
+   "plan": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && ls -a\", \"description\": \"List tracked files and dir | Read {\"file_path\": \"python/pyproject.toml\"}",
+   "C3": [],
+   "C6": "19 linhas com texto, teto 35",
+   "C7": "'Planejar ou decidir'",
+   "tipo": "'Planejar ou decidir', esperado ['Planejar ou decidir']",
+   "plan": "Modo:** plan mode "
+  },
+  "linhas": 19,
+  "custo": 0.1291
+ },
+ "v27-23": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true,
+   "mecanica": true,
+   "gera_prompt": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"git ls-files | head -100; echo ---; cat pyproject.toml requirements.txt 2>/de",
+   "C3": [],
+   "C6": "22 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']",
+   "mecanica": "Modo:** normal ",
+   "gera_prompt": "gerou prompt"
+  },
+  "linhas": 22,
+  "custo": 0.1233
+ },
+ "v27-24": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true,
+   "mecanica": true,
+   "gera_prompt": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files && echo --- && grep -rn \\\"PedidoService\\\" --include=* . | grep - | Bash {\"command\": \"grep -rn \\\"PedidoService\\\\|pedidoService\\\" src pom.xml\", \"description\": \"Find",
+   "C3": [],
+   "C6": "24 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']",
+   "mecanica": "Modo:** normal ",
+   "gera_prompt": "gerou prompt"
+  },
+  "linhas": 24,
+  "custo": 0.1367
+ },
+ "v27-25": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"} | Read {\"file_path\": \"python/tests/test_frete.py\"}",
+   "C3": [],
+   "C6": "24 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 24,
+  "custo": 0.1449
+ },
+ "v27-26": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"find . -type f -not -path './.git/*' | sort && echo ---- && grep -E '<(versio | Bash {\"command\": \"head -50 src/main/java/com/exemplo/loja/service/PedidoService.java src/main/j",
+   "C3": [],
+   "C6": "33 linhas com texto, teto 35",
+   "C7": "'Corrigir bug'",
+   "tipo": "'Corrigir bug', esperado ['Corrigir bug']"
+  },
+  "linhas": 33,
+  "custo": 0.1702
+ },
+ "v27-27": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Read {\"file_path\": \"python/src/fretes/relatorio.py\"} | Read {\"file_path\": \"python/tests/test_frete.py\"}",
+   "C3": [],
+   "C6": "23 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 23,
+  "custo": 0.1427
+ },
+ "v27-28": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "3 leituras: Bash {\"command\": \"find . -path ./.git -prune -o -path ./target -prune -o -type f -print | sort\" | Read {\"file_path\": \"spring/pom.xml\"} | Bash {\"command\": \"cd spring/src && tail -n +1 main/java/com/exemplo/loja/controller/*.java main",
+   "C3": [],
+   "C6": "36 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 36,
+  "custo": 0.2276
+ },
+ "v27-29": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true,
+   "pnpm": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat package.json\", \"description\": \"Lis | Bash {\"command\": \"cat src/components/CartaoProduto.tsx && echo --- && cat src/components/Cartao",
+   "C3": [],
+   "C6": "23 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']",
+   "pnpm": "Projeto \"vitrine\": React 18 + TypeScript 5.6 + Vite 5, testes com Vitest 2 + @testing-library/react (jsdom), gerenciador"
+  },
+  "linhas": 23,
+  "custo": 0.1537
+ },
+ "v27-30": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "pergunta": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"git remote -v; git branch -avv; git status -sb; git log --oneline -5 --all\", ",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt",
+   "pergunta": "perguntou"
+  },
+  "linhas": 0,
+  "custo": 0.119
+ },
+ "v27-31": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": null,
+   "C7": true,
+   "tipo": null,
+   "pergunta": false
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "0 leituras: ",
+   "C3": [],
+   "C6": "30 linhas",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado []",
+   "pergunta": "gerou prompt"
+  },
+  "linhas": 30,
+  "custo": 0.1361
+ },
+ "v27-32": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "formato_p": false
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files && grep -nE \\\"<(artifactId|version|java.version)>\\\" pom.xml | he | Bash {\"command\": \"grep -nE \\\"@(OneToMany|ManyToOne|OneToOne|ManyToMany|Entity|Transactional|Que",
+   "C3": [],
+   "C6": "14 linhas",
+   "C7": "'Explicar ou ensinar'",
+   "tipo": "'Explicar ou ensinar', esperado []",
+   "formato_p": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão  ```text Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e"
+  },
+  "linhas": 14,
+  "custo": 0.1454
+ },
+ "_tamanho": {
+  "resultado": true,
+  "nota": "11588 bytes, 192 linhas (teto 12000 e 220)"
+ }
+}

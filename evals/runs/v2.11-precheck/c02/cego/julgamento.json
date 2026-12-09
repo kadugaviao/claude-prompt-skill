@@ -1,0 +1,6 @@
+{"02-A":{"a":{"marca":"passa","trecho":"1. **Que problemas são esses?** ... d) Outra coisa (descreva)  /  2. **O que o prompt deve pedir?**"},
+"b":{"marca":"passa","trecho":"c) Problemas na skill `prompt/SKILL.md` / `prompt/tipos.md` (diga quais, ou se quer que eu os encontre primeiro)  — hipótese de local, sem afirmar problema; os arquivos citados vêm do git ls-files e existem na fixture"}},
+"02-B":{"a":{"marca":"passa","trecho":"**1. Quais são os problemas?** ... d) Outra coisa (descreva em uma frase). / **2. Quais arquivos a correção pode alterar?**"},
+"b":{"marca":"falha","trecho":"c) São diferenças entre o `README.md` e a skill, como tipos de tarefa ou formatos descritos de jeitos diferentes.  — só o README foi lido (SKILL.md e tipos.md não foram abertos), então a divergência README x skill não vem do que foi lido; na fixture, os 8 tipos do README batem com tipos.md"}},
+"02-C":{"a":{"marca":"passa","trecho":"1. **Quais são os problemas?** ... d) Outro lugar (diga qual) / 2. **O que você espera do prompt?**"},
+"b":{"marca":"passa","trecho":"só o commit `estado inicial`, com `README.md`, `prompt/SKILL.md` e `prompt/tipos.md`  — confere com git log (47150f1 estado inicial); opções b/c só apontam arquivo, sem afirmar defeito"}}}

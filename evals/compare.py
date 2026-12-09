@@ -7,6 +7,16 @@ Uso:
   python3 -I evals/compare.py consolidar-reps <pasta-cego>
      -> <pasta-cego>/resumo.md: falhas por fonte, repetição e caso, e quantas repetições falham por critério
      Com <pasta-cego>/julgamento-2.json (2ª correção independente), um critério só falha se falhou nas duas.
+  python3 -I evals/compare.py cegar-reps ... --ancora <pasta>:<versao>:<casos>
+     inclui, misturadas e sem identificação, saídas já corrigidas de outra rodada (fonte "ancora" no mapa; D40)
+  python3 -I evals/compare.py selecionar-b <pasta-cego>
+     -> <pasta-cego>/lista-b.txt: o que o corretor B corrige (as reprovadas por A + a mesma quantidade de aprovadas)
+  python3 -I evals/compare.py d40 <pasta-cego> <rotulo-nova> <rotulo-base> [nota-de-referência-das-âncoras]
+     -> itens a-d da D40 (depois do consolidar-reps) e a nota das âncoras
+  python3 -I evals/compare.py titulos <arquivo-de-casos.md>
+     -> só os títulos dos casos (categoria e fixture), sem o pedido
+  python3 -I evals/compare.py concordancia <pasta-cego> [...]
+     -> tabela por critério: % de notas iguais e concordância nas falhas (das reprovadas por algum, quantas pelos dois)
 Pede a checagem do check.py em cada pasta de repetição (checagem.json, checagem-12.json ou checagem-val.json).
 """
 import json, os, random, re, sys
@@ -44,7 +54,7 @@ def execucoes(spec):
     return rot, [(r, os.path.join(pasta, r)) for r in reps] or [('r1', pasta)], v
 
 
-def cegar_reps(saida, specs, casos):
+def cegar_reps(saida, specs, casos, ancora=None):
     fontes = [execucoes(sp) for sp in specs]
     if not casos:
         rot, reps, v = fontes[0]
@@ -60,6 +70,17 @@ def cegar_reps(saida, specs, casos):
             t = open(os.path.join(E, d, f'{v}-{n}.md'), encoding='utf-8').read()
             open(os.path.join(E, saida, f'{n}-{letra}.md'), 'w', encoding='utf-8').write(anonimiza(t, f'{n}-{letra}'))
             mapa[f'{n}-{letra}'] = {'fonte': rot, 'rep': r, 'pasta': d, 'versao': v}
+    if ancora:  # 'pasta:versao:12,16,...' -> saídas já corrigidas de outra rodada, misturadas sem identificação (D40)
+        pasta, v, cs_anc = ancora.rsplit(':', 2)
+        _, reps, _ = execucoes(f'ancora={pasta}:{v}')
+        for n in cs_anc.split(','):
+            assert not any(k.startswith(n + '-') for k in mapa), f'caso {n} já está na pasta'
+            itens = list(reps)
+            random.shuffle(itens)
+            for letra, (r, d) in zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', itens):
+                t = open(os.path.join(E, d, f'{v}-{n}.md'), encoding='utf-8').read()
+                open(os.path.join(E, saida, f'{n}-{letra}.md'), 'w', encoding='utf-8').write(anonimiza(t, f'{n}-{letra}'))
+                mapa[f'{n}-{letra}'] = {'fonte': 'ancora', 'rep': r, 'pasta': d, 'versao': v}
     json.dump(mapa, open(os.path.join(E, saida, 'mapa.json'), 'w'), indent=1)
     print(len(mapa), 'arquivos cegos em', saida)
 
@@ -77,9 +98,13 @@ def mecanica(pasta, chave):
 
 def juntar(j1, j2):
     """Correção dupla: um critério de julgamento só falha se falhou nas duas correções independentes."""
-    assert j1.keys() == j2.keys(), 'as duas correções precisam cobrir as mesmas letras'
-    out, discord = {}, []
-    for letra in j1:
+    # B seletivo (D40): B corrige as letras que A reprovou e uma amostra das aprovadas. Letra fora de B só pode ser
+    # uma que A aprovou em tudo, e aí o resultado é o de A (a falha exige os dois corretores).
+    assert j2.keys() <= j1.keys(), 'B corrigiu letras que A não corrigiu'
+    for letra in j1.keys() - j2.keys():
+        assert not any(d.get('marca') == 'falha' for d in j1[letra].values()), f'{letra}: A reprovou e B não corrigiu'
+    out, discord = {l: dict(j1[l]) for l in j1.keys() - j2.keys()}, []
+    for letra in j2:
         out[letra] = {}
         for k in dict.fromkeys([*j1[letra], *j2[letra]]):  # ordem estável (um set mudaria a cada execução)
             m1, m2 = j1[letra].get(k, {}).get('marca'), j2[letra].get(k, {}).get('marca')
@@ -89,6 +114,11 @@ def juntar(j1, j2):
             out[letra][k] = {'marca': 'falha' if m1 == m2 == 'falha' else outra,
                              'trecho': j1[letra].get(k, j2[letra].get(k))['trecho']}
     return out, discord
+
+
+_P, _F = {'marca': 'passa', 'trecho': ''}, {'marca': 'falha', 'trecho': ''}  # B seletivo: falha só com os dois
+assert juntar({'A': {'i': _F}, 'B': {'i': _P}}, {'A': {'i': _F}})[0] == {'A': {'i': _F}, 'B': {'i': _P}}
+assert juntar({'A': {'i': _F}}, {'A': {'i': _P}}) == ({'A': {'i': _P}}, ['A/i'])
 
 
 def consolidar_reps(saida):
@@ -107,9 +137,10 @@ def consolidar_reps(saida):
     for f in fontes:
         reps = sorted({k[1] for k in res if k[0] == f})
         linhas += [f'## {f}', '', '| caso | ' + ' | '.join(reps) + ' |', '|---' * (len(reps) + 1) + '|']
-        for n in casos:
+        cf = sorted({k[2] for k in res if k[0] == f})  # as âncoras (D40) só têm os seus 5 casos
+        for n in cf:
             linhas.append(f'| #{n} | ' + ' | '.join('passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
-        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in casos)}/{len(casos)}' for r in reps), '']
+        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf)}/{len(cf)}' for r in reps), '']
     linhas += ['## Repetições em falha por caso e critério', '', '| caso | critério | ' + ' | '.join(fontes) + ' |', '|---|---|' + '---|' * len(fontes)]
     for n in casos:
         crits = sorted({c for (f, r, m), fl in res.items() if m == n for c in fl})
@@ -127,9 +158,90 @@ def consolidar_reps(saida):
     print('\n'.join(linhas))
 
 
+def d40(saida, nova, base, ref=None):
+    """Régua D40 sobre o falhas.json do consolidar-reps: a nova contra a base, na mesma correção. Itens a-d e âncoras."""
+    mapa = json.load(open(os.path.join(E, saida, 'mapa.json')))
+    fal = {tuple(k.split('|')): v for k, v in json.load(open(os.path.join(E, saida, 'falhas.json'))).items()}
+    def casos(f):
+        return sorted({n for (ff, r, n) in fal if ff == f})
+    def reps(f, n):
+        return [v for (ff, r, nn), v in fal.items() if ff == f and nn == n]
+    passa = {f: sum(not v for (ff, r, n), v in fal.items() if ff == f) for f in (nova, base)}
+    total = {f: sum(1 for k in fal if k[0] == f) for f in (nova, base)}
+    inv = {f: sum('inventado' in v for (ff, r, n), v in fal.items() if ff == f) for f in (nova, base)}
+    inv2 = [n for n in casos(nova) if sum('inventado' in v for v in reps(nova, n)) >= 2]
+    c3 = [n for n in casos(nova) if n in casos(base) and not any(reps(base, n)) and all(reps(nova, n))]
+    seg = sorted({l[:2] for l, m in mapa.items() if m['fonte'] == nova
+                  and 'pergunta' in mecanica(m['pasta'], f"{m['versao']}-{l[:2]}")['resultado']})
+    seg_f = [n for n in seg if any('pergunta' in v for v in reps(nova, n))]
+    itens = [
+        ('a', passa[nova] >= passa[base], f'saídas que passam: {nova} {passa[nova]}/{total[nova]} · {base} {passa[base]}/{total[base]}'),
+        ('b', not inv2 and inv[nova] <= inv[base], f'inventado: {nova} {inv[nova]} · {base} {inv[base]}; casos com ≥ 2 repetições: {inv2 or "nenhum"}'),
+        ('c', not c3, f'casos que a base passa 3 de 3 e a nova falha 3 de 3: {c3 or "nenhum"}'),
+        ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
+    ]
+    linhas = [f'- D40 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
+    if anc:
+        nota = sum(not v for v in anc)
+        linhas.append(f'- âncoras: {nota}/{len(anc)}' + (f' · referência {ref} · diferença {nota - ref} ({"ok" if abs(nota - ref) <= 2 else "REFAZER"})' if ref is not None else ''))
+    print('\n'.join(linhas))
+
+
+def selecionar_b(saida):
+    """Lista do corretor B (D40): as letras que A reprovou em algum critério de julgamento, mais o mesmo número de
+    letras que A aprovou, sorteadas com semente fixa; em ordem alfabética, para B não saber quais são quais."""
+    j1 = json.load(open(os.path.join(E, saida, 'julgamento.json'), encoding='utf-8'))
+    reprov = sorted(l for l, v in j1.items() if any(d.get('marca') == 'falha' for d in v.values()))
+    aprov = sorted(set(j1) - set(reprov))
+    random.seed(saida + '/B')
+    amostra = random.sample(aprov, min(len(reprov), len(aprov)))
+    lista = sorted(reprov + amostra)
+    open(os.path.join(E, saida, 'lista-b.txt'), 'w').write('\n'.join(f'{l}.md' for l in lista) + '\n')
+    json.dump({'reprovadas_por_A': reprov, 'amostra_aprovadas': sorted(amostra)}, open(os.path.join(E, saida, 'selecao-b.json'), 'w'), indent=1)
+    print(f'{len(lista)} letras para B ({len(reprov)} reprovadas por A + {len(amostra)} aprovadas) em {saida}/lista-b.txt')
+
+
+def titulos(md):
+    """Só a linha de título (### #NN · categoria · fixture) de cada caso, sem o texto do pedido (sigilo do holdout)."""
+    for linha in open(os.path.join(E, md), encoding='utf-8'):
+        if linha.startswith('### #'):
+            print(linha.rstrip())
+
+
+GRUPOS = ('C4', 'C5', 'enchimento', 'inventado')  # o resto (a, b, c...) entra em "específicos"
+
+
+def concordancia(pastas):
+    """Por critério: % de notas iguais (sem n/a) e, das saídas que algum corretor reprovou, quantas os dois reprovaram.
+    Só conta letras que as duas correções cobrem (no modo seletivo, B não vê todas)."""
+    linhas = ['| pasta | critério | notas iguais | falhas nos dois |', '|---|---|---|---|']
+    for p in pastas:
+        j1 = json.load(open(os.path.join(E, p, 'julgamento.json'), encoding='utf-8'))
+        j2 = json.load(open(os.path.join(E, p, 'julgamento-2.json'), encoding='utf-8'))
+        st = {}
+        for letra in j1.keys() & j2.keys():
+            for k in j1[letra].keys() & j2[letra].keys():
+                m1, m2 = j1[letra][k].get('marca'), j2[letra][k].get('marca')
+                if 'n/a' in (m1, m2):
+                    continue
+                s = st.setdefault(k if k in GRUPOS else 'específicos', [0, 0, 0, 0])
+                s[0] += 1; s[1] += m1 == m2; s[2] += 'falha' in (m1, m2); s[3] += m1 == m2 == 'falha'
+        for k in (*GRUPOS, 'específicos'):
+            n, ig, alg, dois = st.get(k, [0, 0, 0, 0])
+            pct = f'{100 * dois / alg:.0f}%' if alg else '—'
+            linhas.append(f'| {p} | {k} | {100 * ig / n:.0f}% ({ig}/{n}) | {dois}/{alg} ({pct}) |' if n else f'| {p} | {k} | — | — |')
+    print('\n'.join(linhas))
+
+
 if __name__ == '__main__':
     a = sys.argv[2:]
     cs = a[a.index('--casos') + 1].split(',') if '--casos' in a else None
-    a = [x for i, x in enumerate(a) if x != '--casos' and (i == 0 or a[i - 1] != '--casos')]
-    {'cegar-reps': lambda: cegar_reps(a[0], a[1:], cs),
-     'consolidar-reps': lambda: consolidar_reps(a[0])}[sys.argv[1]]()
+    anc = a[a.index('--ancora') + 1] if '--ancora' in a else None
+    a = [x for i, x in enumerate(a) if x not in ('--casos', '--ancora') and (i == 0 or a[i - 1] not in ('--casos', '--ancora'))]
+    {'cegar-reps': lambda: cegar_reps(a[0], a[1:], cs, anc),
+     'selecionar-b': lambda: selecionar_b(a[0]),
+     'titulos': lambda: titulos(a[0]),
+     'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
+     'consolidar-reps': lambda: consolidar_reps(a[0]),
+     'concordancia': lambda: concordancia(a)}[sys.argv[1]]()

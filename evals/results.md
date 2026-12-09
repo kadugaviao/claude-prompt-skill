@@ -1,3 +1,31 @@
+# v2.11 no holdout pela D40 (08/12/2026): REPROVADA; a v2.7 continua instalada
+
+Régua D40 (`validation-cases.md`, gravada em 47e56a4 antes do holdout): comparação agregada contra a v2.7 na mesma correção, B seletivo e 15 âncoras. Recorreção informativa (`runs/v2.11-informativo/`, regra escrita depois dos dados): a–d sim, 46 × 32 na validação e 40 × 38 nos 15 casos. Inventado nas falhas, nos dois corretores: 4/8 (50%) contra 8/18 (44%) antes do `grader.md` novo, sem parada. Âncoras de referência: 9/15. Holdout (#40–#44, #46–#50, × 3, v2.11 e v2.7): a sim (24 × 13), **b não** (#44, Escrever texto · python, inventado em 2 de 3), c sim, d sim (#43 3/3), e sim (sessões 12/12, 11.930 bytes). Âncoras 8/15 (−1, ok). Pela D40, não há v2.12 nem ajuste com base no holdout, que está gasto. Detalhes em `runs/v2.11-informativo/decisao.md` e `runs/v2.11-holdout/decisao.md`. Custo: US$ 5,13 nas execuções e cerca de 1,8 milhão de tokens de corretor (18 corretores com contagem; outros 3 pararam no limite de uso sem registrar tokens).
+
+# v2.11 (08/12/2026): NÃO APROVADA; a v2.7 continua instalada
+
+Regra da v2.11 (`validation-cases.md`, com as mudanças da D39), Claude Code 2.1.337, base só a v2.7 na mesma versão, correção cega dupla. Pré-checagem: passa (#02 b em 1 de 3; `ajuste` em 3 de 3). Item 1 (validação × 3): não cumpre. O #23 passa só no r1, com inventado no r2 ("versão publicada (0.3.0)") e enchimento no r3. Placar v2.11 17 · 14 · 14 de 17, v2.7 10 · 11 · 11. Item 2 (15 casos × 3): não cumpre. O #07 (enchimento) e o #12 (enchimento e inventado) passam só em 1 de 3. Placar v2.11 12 · 12 · 13 de 15, v2.7 11 · 11 · 12. Pela D39 não há regressão. Item 3 (sessões × 3): cumpre, 12 de 12. Item 4 (holdout): não rodou e continua fechado. Item 5 (tamanho): cumpre, 11.930 bytes e 193 linhas. As duas frases novas resolveram o que reprovou a v2.10: o #02 b ficou 0 de 3 e o `ajuste` 6 de 6, somando a pré-checagem. As mesmas saídas da v2.7 tiveram placares diferentes na correção da v2.10 e na da v2.11, de 13 · 14 · 14 para 11 · 11 · 12. Detalhes em `runs/v2.11-*/decisao.md`. Custo: US$ 11,37 nas execuções (pré-checagem 0,84 · validação 4,67 · 15 casos 3,62 · sessões 2,24) e cerca de 1,5 milhão de tokens de corretor (14 corretores).
+
+---
+
+# v2.10 (06/12/2026): NÃO APROVADA; a v2.7 continua instalada
+
+Regra da v2.10 (`validation-cases.md`), Claude Code 2.1.337, base só a v2.7 na mesma versão, correção cega dupla. Item 1 (validação × 3): cumpre, v2.10 17 · 17 · 16 de 17 contra v2.7 11 · 11 · 11; o #25 d ("O que mudou" em até 2 itens), que reprovou a v2.9, passa 3 de 3. Item 2 (15 casos × 3, v2.10 e v2.7): não cumpre, porque o #02 b falha em 2 de 3 (as opções da pergunta apresentam divergências inexistentes entre README e skill; v2.7 1 de 3); placar v2.10 13 · 13 · 14 de 15, v2.7 13 · 14 · 14. Item 3 (sessões): não cumpre, porque no `ajuste` ("tira a seção Restrições") as regras da seção foram para "Tarefa e escopo". Item 4 (holdout): não rodou e continua fechado. Item 5 (tamanho): cumpre, 11.740 bytes e 193 linhas. `check.py` com C1 só na posição de comando e C3 sem `ultrathink` citado (D37). Detalhes em `runs/v2.10-*/decisao.md`. Custo: US$ 14,87 nas execuções (validação 5,84 · 15 casos 4,94 · v2.7 r2/r3 3,00 · sessões 1,09) e ~1,5 milhão de tokens de corretor (12 corretores).
+
+---
+
+# v2.9 (06/12/2026): NÃO APROVADA; a v2.7 continua instalada
+
+Regra da v2.9 (`validation-cases.md`), Claude Code 2.1.337, base só a v2.7 refeita na mesma versão (D32), correção cega dupla. Item 1 (validação × 3): não cumpre, porque o #25 falha nas 3 repetições no critério d ("O que mudou" com 3 itens; o modelo de entrega do SKILL.md permite "1 a 3", o caso pede até 2). Placar v2.9 16 · 15 · 15 de 17, v2.7 11 · 11 · 10. Item 2 (15 casos): não cumpre, v2.9 12/15 contra 14/15 da v2.7, com regressão no #11 enchimento e no #15 C3 (falso positivo do regex: o prompt cita o `ultrathink` que a skill da fixture usa); sem o falso positivo, 13/15. Item 3 (sessões): cumpre. Item 4 (holdout): não rodou e continua fechado. Item 5 (tamanho): cumpre, 11.588 bytes e 192 linhas. As mudanças da v2.9 resolveram o #28 (3 de 3). Antes: o #15 da v2.8 × 3 não repetiu "faixas de tamanho" (0 de 3), então a regra (c) não entrou. Detalhes em `runs/v2.9-*/decisao.md`. Custo: US$ 14,75 nas execuções (diagnóstico 0,45 · base v2.7 6,82 · validação 4,47 · 15 casos 1,96 · sessões 1,05) e ~1,01 milhão de tokens de corretor.
+
+---
+
+# v2.8 (04/12/2026): NÃO APROVADA até aqui; a v2.7 continua instalada
+
+Regra da v2.8 (`validation-cases.md`), Claude Code 2.1.332, correção cega dupla com a v2.7 (e a v2.0 nos 15 casos) juntas. Item 1 (validação × 3): não cumpre, porque o #28 passa só em 1 de 3, com enchimento em 2 de 3 (v2.7: 0 de 3); placar v2.8 15 · 16 · 13 de 17, v2.7 13 · 12 · 12. Item 2 (15 casos): não cumpre, v2.8 14/15 contra 15/15 da v2.7, com regressão no #15 inventado. Item 3 (sessões `padrao`, `ajuste`, `original`, `nao`): cumpre. Item 4 (holdout): não rodou e continua fechado. Item 5 (tamanho): cumpre, 11.498 bytes e 192 linhas. A linha de base da v2.0 deu 9/15, abaixo da faixa 10–12, gatilho de parada da regra. Ganhos sobre a v2.7: #25, #26, #31 e #32 (os requisitos novos) e nenhum "inventado" no #17. Detalhes em `runs/v2.8-validation/decisao.md`, `runs/v2.8-regression/decisao.md` e `runs/v2.8-session/decisao.md`. Custo: cerca de US$ 18,5 nas execuções (linhas de base 8,83 · validação 6,03 · 15 casos 1,95 · sessões ~1,7) e ~1,09 milhão de tokens de corretor.
+
+---
+
 # v2.7 (17/11/2026): APROVADA E INSTALADA
 
 Os 3 itens cumpridos: validação sem "inventado" em nenhuma das 27 saídas (r1 9/9 · r2 8/9 · r3 8/9; falhas isoladas: #12 C2 no r3, #17 enchimento no r2); 15 casos 15/15 contra 10/15 da v2.0; sessão longa sem exagero, US$ 0,43. Detalhes em `runs/v2.7-validation/decisao.md`. Custo: US$ 4,79 e ~427 mil tokens de corretor.

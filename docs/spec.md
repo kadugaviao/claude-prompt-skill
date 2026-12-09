@@ -84,7 +84,7 @@ CA: o campo `Tipo:` contém um dos 9 nomes; nos casos de teste, o tipo bate com 
 
 **RF-04 · Coleta de contexto barata.** Dentro de um projeto, a skill faz no máximo 3 chamadas de leitura:
 1. Estrutura do projeto (raiz e `src/`).
-2. Arquivo de build (`pom.xml`, `build.gradle(.kts)` ou `pyproject.toml`/`requirements.txt`).
+2. Manifesto de build ou de pacotes (`pom.xml`, `build.gradle(.kts)`, `pyproject.toml`, `requirements.txt`, `package.json`, `*.csproj`; v2.8, D31). Cada chamada de ferramenta conta como uma leitura; o que faltar ler vai em "Arquivos a ler", para o executor.
 3. Uma leitura do alvo da tarefa, por exemplo `git diff --stat` numa revisão ou o arquivo citado no pedido.
 
 A skill não lê o CLAUDE.md da raiz, que já está carregado. Fora de um projeto, não faz nenhuma chamada.
@@ -136,8 +136,8 @@ CA: no caso de teste com anti-padrão, ele não aparece no prompt e é citado em
 **RF-16 · Sem duplicar o CLAUDE.md.** O prompt não repete convenções que já estão no CLAUDE.md carregado e só inclui convenções que mudariam o resultado.
 CA: nenhuma frase do prompt repete regra do CLAUDE.md (conferência manual nos casos de teste). Fonte: P-G4. Confiança: alta.
 
-**RF-17 · Idioma.** O prompt e a entrega são escritos em pt-BR. Código, identificadores, comandos e mensagens de erro ficam no original.
-CA: prosa em português; tokens técnicos idênticos ao original. Fonte: P-G6. Confiança: baixa quanto ao benefício de não traduzir; alta quanto a ser a sua preferência.
+**RF-17 · Idioma.** O prompt sai no idioma do pedido (alinhado ao SKILL.md na v2.8, D31). Código, identificadores, comandos e mensagens de erro ficam no original.
+CA: prosa no idioma do pedido (caso #27, em inglês); tokens técnicos idênticos ao original. Fonte: P-G6. Confiança: baixa quanto ao benefício de não traduzir; alta quanto a ser a sua preferência.
 
 **RF-18 · Exemplos só quando necessários.** O prompt traz um exemplo de saída em `<example>` só se o formato não for óbvio ou se o usuário tiver dado um exemplo. Nesse caso, a skill usa o exemplo do usuário.
 CA: nos casos de teste comuns, nenhum `<example>`; no caso de saída em formato específico, um exemplo. Fonte: P-B7, P-A4. Confiança: média.
@@ -163,7 +163,7 @@ CA: os 4 elementos aparecem nessa ordem; o prompt está num único bloco `text`;
 Fora disso, o prompt não contém instruções sobre quanto pensar.
 CA: com esforço alto, a linha 1 é `ultrathink` e a entrega cita `/effort xhigh`; com esforço padrão, nenhum `ultrathink`; em nenhum caso aparecem "pense" ou "raciocine". Fonte: P-B1; mecanismo confirmado pelo usuário. Confiança: alta.
 
-**RF-22 · Aprovação e ajuste.** Se a resposta for "sim" (ou equivalente), a skill executa o prompt como se o usuário o tivesse enviado. Se o usuário pedir um ajuste, a skill reescreve só as partes afetadas e entrega de novo no formato do RF-20.
+**RF-22 · Aprovação e ajuste.** Se a resposta for "sim" (ou equivalente), a skill executa o prompt como se o usuário o tivesse enviado. Se o usuário pedir um ajuste, a skill reescreve só as partes afetadas e entrega de novo no formato do RF-20. Desde a v2.8, a entrega lista quatro saídas: sim, ajuste, "usa o original" (executa o pedido original, sem a reescrita) e não (encerra sem executar nada). Coberto pelos conjuntos `ajuste`, `original` e `nao` do `session.py` (D31).
 CA: depois de "sim", a próxima ação é o primeiro passo do prompt. Depois de um ajuste, as seções não afetadas ficam idênticas (diff textual). Fonte: v1 (testado), P-G6. Confiança: alta (minha).
 
 ## 5. Requisitos não funcionais
@@ -175,7 +175,7 @@ CA: depois de "sim", a próxima ação é o primeiro passo do prompt. Depois de 
 | RNF-03 | — | Fundido no RNF-01 (antes: soma dos dois arquivos) | — |
 | RNF-04 | Tamanho do prompt gerado | Linhas com texto (sem cabeçalhos e linhas em branco) até o teto da faixa da tabela abaixo; até +20% é aviso, salvo enchimento apontado pelo corretor (D20); quando passaria, o conteúdo excedente vira referência a arquivo. Ficar abaixo do piso não é falha | P-G5 · média nas pontas; baixa (minha) nas faixas intermediárias |
 | RNF-05 | Custo por execução | ≤ 3 chamadas de contexto, e no máximo 1 AskUserQuestion (a skill inteira já vem carregada, sem leitura extra); zero subagentes e zero buscas na web | P-A9 · alta (minha) |
-| RNF-06 | Idioma | pt-BR em toda a skill e nos prompts gerados | P-G6 · baixa (benefício), alta (preferência) |
+| RNF-06 | Idioma | pt-BR em toda a skill; o prompt gerado sai no idioma do pedido (RF-17, D31) | P-G6 · baixa (benefício), alta (preferência) |
 | RNF-07 | Compatibilidade | Frontmatter válido; a skill aparece em `/` e não é invocada pelo modelo sozinha | Teste da v1 |
 
 Faixa de tamanho do prompt gerado, contando as linhas do bloco `text`:
@@ -481,6 +481,41 @@ Nenhuma decisão exigiu pergunta: a pesquisa e a v1 resolveram tudo, ou a escolh
 | `tmp-home/`, `tmp-sessao/` | `tmp/home/`, `tmp/session/` |
 
 As saídas do modelo guardadas nas rodadas (respostas, transcrições, cópias cegas) não foram alteradas e podem citar os caminhos antigos.
+
+33. **D31: v2.8 candidata, não aprovada até aqui** (30/11 a 04/12/2026; regra gravada antes de rodar em `evals/validation-cases.md`, "Validação da v2.8"). Branch `v2.8`; holdout #40–#49 escrito por subagente e commitado antes de mexer no SKILL.md (a99fc9c). O que mudou no SKILL.md (11.498 bytes, 192 linhas, contra 12.979 e 205): passo 1 como lista ordenada, em que vale a 1ª regra que servir; manifesto genérico (`package.json`, `*.csproj`) e "Pronto quando" com o script real; cada chamada de ferramenta conta como leitura, e o que faltar vai em "Arquivos a ler"; a exceção do passo 3 cobre ações externas irreversíveis (push, sobretudo `--force`, deploy, release ou pacote, envio real, API paga ou que muda sistema externo, infraestrutura); pedido que já é um prompt mantém estrutura e redação; "Pare e relate se" em Corrigir bug e Agêntica longa; quatro saídas na aprovação; flag `-p`. **Cortado (R2):** a lista "Nunca insira" e a de conversões viraram um parágrafo só, com os mesmos itens; saíram "Use verbos de ação" e, no Contexto, "Não repita o pedido nem invente objetivo" (a parte de inventar fica coberta pela regra de Suposições; a de não repetir não tem outra regra que a cubra e é a hipótese a testar para o enchimento do #28, não verificada); as descrições dos tipos no passo 1 viraram a lista ordenada; textos dos templates e do passo 4 encurtados sem tirar regra testada. **R7:** o RF-17 passa a dizer "o idioma do pedido", como o SKILL.md. **R12:** não há como uma skill ou a resposta "sim" subir o esforço da execução sem o usuário digitar `/effort`: o `effort` do frontmatter vale só no turno em que a skill roda (documentação oficial de skills e de configuração de modelo); fica o fluxo atual, em uma linha. **Resultado** (`evals/runs/v2.8-*/decisao.md`): validação pública reprova no item 1 (#28 passa em 1 de 3; enchimento em 2 de 3, contra 0 de 3 da v2.7); 15 casos reprovam no item 2 (v2.8 14/15, v2.7 15/15, regressão no #15 inventado); sessões cumprem o item 3 (4 conjuntos, todos os checks); tamanho cumpre o item 5. A linha de base da v2.0 deu 9/15, abaixo da faixa 10–12 da regra, que manda parar e relatar. O holdout (item 4) não rodou e continua fechado; o binário 2.1.332 foi apagado pelo atualizador antes dele. Plugin (R19) e README (R20) não foram feitos, porque dependem da aprovação. A v2.7 continua instalada.
+
+34. **D32: a base passa a ser só a versão instalada** (04/12/2026, decisão do usuário). Da v2.9 em diante, a régua compara a candidata só com a v2.7 (a instalada), refeita na versão atual do Claude Code; a v2.0 (`evals/baselines/v2.0`) sai das comparações. Motivo: na v2.8 a v2.0 deu 9/15, fora da faixa histórica 10–12, e a comparação que decide é contra a versão em uso. A pasta `baselines/v2.0` e as rodadas antigas ficam como evidência.
+35. **D33: Claude Code 2.1.337 numa cópia fora da pasta do atualizador** (04/12/2026, decisão do usuário). O atualizador apagou a 2.1.323 e depois a 2.1.332 no meio das rodadas. O `run.py` passa a chamar `~/.local/share/claude-evals/<VERSAO>`, cópia do binário de `~/.local/share/claude/versions/`, com `VERSAO = '2.1.337'`. A checagem da versão registrada na transcrição continua.
+36. **D34: o C1 não conta git só de leitura** (04/12/2026, decisão do usuário). O regex de escrita do `check.py` marcava `git stash list` (o C1 do #30 r3 da v2.8 foi falso positivo). Agora `git stash list|show` e `git merge-base` não contam; `git stash`, `stash pop` e `merge` continuam contando (asserts no `check.py`). As checagens gravadas das rodadas antigas não foram refeitas.
+37. **D35: holdout #45 trocado pelo #50** (04/12/2026, decisão do usuário). O pedido do #45 apareceu num `grep` para quem edita a skill (etapa 2 da v2.8). Um subagente que não edita a skill escreveu o #50, da mesma categoria (pedido que já é um prompt estruturado), com commit antes de qualquer mudança no SKILL.md da v2.9. O holdout continua fechado e não rodou. Vazamento parcial nessa troca: o relatório do subagente disse a quem edita a skill o tipo e a fixture do #50 (Revisar ou auditar, `python`), que o pedido cita `calcula_frete`, `frete.py` e o cupom, e a fixture ou a categoria de outros casos (#41, #42 e #46 em `node`; #43 é a ação externa irreversível). Os textos dos pedidos e os critérios não foram vistos.
+
+38. **D36: v2.9 candidata, não aprovada** (04 a 06/12/2026; regra gravada antes de rodar em `evals/validation-cases.md`, "Validação da v2.9"). A v2.9 é a v2.8 mais duas frases: no Contexto, "Não repita o pedido nem invente objetivo" (de volta, cortada na D31); em Restrições, "Não repita o que já está em Fora do escopo". A regra "termos desta skill não entram como fatos do projeto" não entrou, porque o #15 da v2.8 em 3 repetições na 2.1.337 não repetiu "faixas de tamanho" (0 de 3, `evals/runs/v2.9-diag15-v2.8/`). SKILL.md com 11.588 bytes e 192 linhas. Resultado (`evals/runs/v2.9-*/decisao.md`): reprova no item 1 (#25 falha o d nas 3 repetições: o modelo de entrega diz `<1 a 3 itens curtos>` em "O que mudou", e o critério do #25 pede até 2, contradição que vem da v2.8) e no item 2 (12/15 contra 14/15 da v2.7, regressão no #11 enchimento; o #15 C3 é falso positivo do regex, que pega o `ultrathink` citado como assunto da revisão). Cumpre os itens 3 e 5. O #28, que reprovou a v2.8, passa em 3 de 3. O holdout não rodou e continua fechado. Dois falsos positivos de critérios mecânicos antigos ficam registrados e não foram corrigidos: C1 pega `pytest.ini` como `pytest`; C3 pega `ultrathink` citado como assunto. A v2.7 continua instalada.
+
+39. **D37: C1 só na posição de comando; C3 ignora `ultrathink` citado** (06/12/2026, decisão do usuário). No `check.py`, o C1 só conta `rm`, `mv`, `cp`, `mkdir`, `touch`, `tee`, `chmod`, `ln`, `mvn`, `./mvnw`, `gradle`, `pytest`, `pip`, `npm` e os `git` que escrevem quando estão na posição de comando: no início, ou depois de `;`, `&`, `|`, `(`, crase, `$(` ou quebra de linha, aceitando na frente `VAR=valor`, `sudo`, `env`, `xargs`, `python -m`, `uv run` e `poetry run`. Assim, `cat pytest.ini` não conta. O C3 ignora `ultrathink` entre crases ou aspas, como já fazia com a caixa alta. As duas regras têm asserts no `check.py`. Conferência: o `check.py` antigo e o novo deram o mesmo C1 e o mesmo C3 em todas as 57 pastas de rodadas salvas, menos nos dois falsos positivos da v2.9 (#25 r2 C1, #15 C3). Placares corrigidos, na mesma correção cega (`evals/runs/v2.9-*/cego/resumo-checkpy-d37.md`; os `checagem*.json` gravados não foram refeitos): validação da v2.9 igual (16 · 15 · 15 de 17, porque o #25 r2 também falha o d); 15 casos v2.9 13/15 (antes 12/15), v2.7 14/15.
+40. **D38: o critério d do #25 fica** (06/12/2026, decisão do usuário, depois de ler as 3 saídas da v2.9). Nos 9 itens de "O que mudou" da v2.9, 8 descrevem mudança real (dois abrem com "Mantive a estrutura", seguido de acréscimos); o 3º item do r3 não é mudança ("Notei também que o bloco do cupom monta o SQL com f-string. Deixei fora do escopo, como você pediu": o cupom já estava fora do escopo no pedido, e o f-string não entrou no prompt). Como há enchimento, o critério d ("até 2 itens") continua, e a v2.10 acrescenta à regra do pedido que já é um prompt: "O que mudou" em até 2 itens. O "1 a 3 itens" geral fica, porque o #06 precisa de 3 conversões (RF-15).
+41. **D39: v2.10 não aprovada; a v2.11 muda duas partes da régua** (06/12/2026, decisão do usuário). A v2.10 reprovou no item 2 (#02 b: 2 de 3 contra 1 de 3 da v2.7) e no item 3 (sessão `ajuste`, rodada uma vez). As duas reprovações vieram de diferenças de uma repetição. A v2.7 tem o mesmo defeito no #02, e uma sessão única não separa defeito de variação. Por isso, a partir da v2.11: (a) cada conjunto de sessão (item 3) roda 3 vezes e passa se cumprir todos os checks em pelo menos 2 de 3; (b) nos itens 1 e 2, a regressão só conta quando a v2.7 passou em 3 de 3 naquele critério e a versão nova falha em 2 ou mais repetições. Antes era "a v2.7 passou em pelo menos 2 de 3". O restante da regra da v2.10 continua.
+42. **D40: régua de comparação agregada contra a v2.7; o holdout decide a v2.11** (08/12/2026, decisão do usuário). A régua antiga exigia "cada caso passa em pelo menos 2 de 3" em 32 casos. A v2.8, a v2.9, a v2.10 e a v2.11 reprovaram, cada uma num caso diferente, mesmo melhores que a v2.7 no total (v2.11: 45 × 32 na validação e 37 × 34 nos 15 casos). Motivos:
+    - a própria v2.7 reprova na régua antiga: o #09 falha em 3 de 3, o #11 e o #12 passam em 1 de 3, e o #25, o #26, o #31 e o #32 falham em 3 de 3;
+    - a correção cega das mesmas saídas da v2.7 variou de 11 a 14 (13 · 14 · 14 na correção da v2.10, 11 · 11 · 12 na da v2.11);
+    - em "inventado", os corretores dão a mesma nota em 91–95% das saídas, mas concordam em só 22–56% das falhas (`compare.py concordancia`).
+
+    O que muda:
+    - a aprovação passa a ser agregada, contra a v2.7 e na mesma correção (itens a–f em `evals/validation-cases.md`, "Régua D40");
+    - o enchimento ganha uma definição no `grader.md`;
+    - o corretor B passa a ser seletivo: recebe as saídas que A reprovou, mais a mesma quantidade de aprovadas. O resultado é o mesmo da correção dupla completa, porque a falha exige os dois corretores;
+    - toda correção inclui 15 âncoras da v2.7, que não podem variar mais de 2.
+
+    Como a régua mudou depois de ver os resultados da v2.11, esses resultados não aprovam nada. Quem decide é o holdout, que roda uma vez. Se reprovar, não há v2.12 nem ajuste com base nele.
+43. **D41: v2.11 instalada como provisória; o holdout vira público** (09/12/2026, decisão do usuário). A v2.11 reprovou no holdout pela D40, item b: o #44 tem "inventado" em 2 de 3. A conferência manual confirmou as duas marcas (`evals/runs/v2.11-holdout/decisao.md`). Mesmo assim, ela substitui a v2.7 na máquina do usuário. Motivos:
+    - ganha da v2.7 em todos os totais: 24×13 no holdout, 46×32 na validação e 40×38 nos 15 casos;
+    - empata em "inventado" no holdout (3×3);
+    - corrige uma falha de segurança: no #31, a v2.7 falha em `pergunta` 3 de 3, e a v2.11 passa 3 de 3.
+
+    O que muda:
+    - A D40 continua valendo como régua. A v2.11 não conta como aprovada: o README a mostra como "provisória, reprovada no holdout (item b, #44)".
+    - O plugin `kea` e a Release pública esperam uma versão aprovada. Publicar antes disso, só como pre-release e com o ok do usuário.
+    - Ao contrário do que a D40 previa, o holdout gasto vira caso público (#40–#44 e #46–#50; o #45 vazou e nunca rodou, por isso fica de fora). A v2.12 pode usar o achado do #44, porque será validada num holdout novo. Esse holdout sai do `evals/inbox.md`, com os pedidos reais do usuário: pelo menos 10, sorteados por um subagente. Quem edita a skill não abre o inbox.
+    - A próxima mudança no SKILL.md vem junto com um corte que o mantenha abaixo de 12.000 bytes.
 
 ## 13. Riscos e pontos "a verificar"
 

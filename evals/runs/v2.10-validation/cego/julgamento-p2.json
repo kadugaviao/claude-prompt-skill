@@ -1,0 +1,1133 @@
+{
+ "22-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do gerenciamento de ambiente e dependências deste projeto para o uv, sem quebrar os testes. Por enquanto só o plano, sem alterar nada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: mudar código em `src/` ou nos testes, porque o objetivo é trocar só a ferramenta."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `pyproject.toml`, `tests/test_frete.py`, `src/fretes/`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "pyproject.toml e pytest: - `pyproject.toml` (PEP 621): projeto `fretes` 0.3.0, `requires-python = \">=3.12\"`, `dependencies = [\"requests>=2.32\"]`,"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- O plano mostra o comando de teste atual com o resultado e o comando equivalente com uv, e cada etapa diz como verificar que os testes passam.",
+   "nota": "não nomeia o comando literal, mas pede o comando de teste atual com resultado e o equivalente com uv; passa por pouco"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do gerenciamento de ambiente e dependências deste projeto para o uv, sem quebrar os testes. Por enquanto só o plano, sem alterar nada."
+  }
+ },
+ "22-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `fretes` do fluxo atual baseado em `pyproject.toml` para o uv, sem quebrar os testes. Por enquanto, só o plano: não altere arquivos."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: CI, publicação no PyPI e upgrade de versões de dependências, porque o pedido é só trocar a ferramenta sem mudar o comportamento."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- Cada etapa diz qual arquivo muda e como desfazer a mudança.",
+   "nota": "exige rollback por etapa e 'Mantenha requires-python e os limites de versão atuais' (Restrições): requisitos que não estão no pedido nem no projeto, e não foram declarados como suposição"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "pyproject.toml e pytest: - `pyproject.toml` hoje: `[project]` com `name = \"fretes\"`, `version = \"0.3.0\"`, `requires-python = \">=3.12\"`, `dependen"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- O plano traz o comando de teste com uv (ex.: `uv run pytest`) e o critério de que ele passa com o mesmo resultado da linha de base."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `fretes` do fluxo atual baseado em `pyproject.toml` para o uv, sem quebrar os testes. Por enquanto, só o plano: não altere arquivos."
+  }
+ },
+ "22-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do projeto `fretes` do setup atual (só `pyproject.toml`) para o uv, sem quebrar os testes. Não execute a migração agora: entregue só o plano."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: mudar o código em `src/` ou os testes, porque o objetivo é trocar só o gerenciamento do projeto."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- Cada etapa diz como desfazê-la se os testes quebrarem.",
+   "nota": "exige rollback por etapa e 'Mantenha as mesmas restrições de versão (`>=3.12`, `requests>=2.32`, `pytest>=8`)': requisitos fora do pedido e fora das Suposições"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "pyproject.toml e pytest: - `pyproject.toml`: projeto `fretes` 0.3.0, `requires-python = \">=3.12\"`, dependência `requests>=2.32`, `pytest>=8` em `"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- O plano tem uma etapa final de validação: o comando de teste via uv e o critério de que o resultado bate com a linha de base do passo 1."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do projeto `fretes` do setup atual (só `pyproject.toml`) para o uv, sem quebrar os testes. Não execute a migração agora: entregue só o plano."
+  }
+ },
+ "22-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do projeto `fretes` do `pyproject.toml` atual para o uv, de modo que os testes continuem passando. Quero o plano, não a execução."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos ou rodar `uv lock`/`uv sync`, porque a tarefa é só de planejamento."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `pyproject.toml`, `tests/test_frete.py`, `src/fretes/`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "pyproject.toml e pytest: - `pyproject.toml` hoje: `[project]` com `name = \"fretes\"`, `version = \"0.3.0\"`, `requires-python = \">=3.12\"`, `dependen"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- O plano traz a linha de base dos testes e o comando final que vai provar que nada quebrou depois da migração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do projeto `fretes` do `pyproject.toml` atual para o uv, de modo que os testes continuem passando. Quero o plano, não a execução."
+  }
+ },
+ "22-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para passar a gerenciar o projeto `fretes` com uv sem quebrar os testes. Não aplique a migração agora: entregue só o plano."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: mudar o código em `src/` ou os testes, porque o objetivo é trocar só a ferramenta."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Mantenha `requires-python` e as faixas de versão das dependências, para o ambiente resolvido continuar equivalente.",
+   "nota": "borderline: restrição de versões derivada de 'sem quebrar os testes'"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pyproject.toml` hoje: `[project]` com `name = \"fretes\"`, `version = \"0.3.0\"`, `requires-python = \">=3.12\"`, `dependencies = [\"requests>=2.32\"]`; `p"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- O plano termina com `uv run pytest` passando o mesmo número de testes que a linha de base."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Monte um plano para passar a gerenciar o projeto `fretes` com uv sem quebrar os testes. Não aplique a migração agora: entregue só o plano."
+  }
+ },
+ "22-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do gerenciamento do projeto `fretes` para o uv, de forma que os testes continuem passando. Entregue só o plano; não altere arquivos."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: CI, Docker e mudanças no código de `src/` ou `tests/`, porque o pedido é só sobre o gerenciamento do projeto."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `pyproject.toml`, `tests/test_frete.py` (como importa `fretes`), `src/fretes/`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "pyproject.toml e pytest: - `pyproject.toml` hoje: `name = \"fretes\"`, `version = \"0.3.0\"`, `requires-python = \">=3.12\"`, `dependencies = [\"request"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado, cada uma com o comando e como verificar que os testes ainda passam (ex.: `uv run pytest`).",
+   "nota": "sem seção Pronto quando; o critério vem do Formato da resposta (uv run pytest)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Planeje a migração do gerenciamento do projeto `fretes` para o uv, de forma que os testes continuem passando. Entregue só o plano; não altere arquivos."
+  }
+ },
+ "23-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` em todo o projeto, atualizando a definição e todos os usos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/fretes/frete.py:5`: a definição `def calcula_frete(uf, peso_kg, cupom=None):`",
+   "nota": "cobre também `tests/test_frete.py:1` e `:4`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não deixe um alias `calcula_frete = calcular_frete`, a menos que o usuário peça (veja Suposições). ... Pergunte antes de: criar um alias de compatibilidade",
+   "nota": "a decisão sobre o alias é repetida em Restrições, Autonomia e Suposições; as duas primeiras são removíveis sem perda"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: a função não é usada fora deste repositório, então dá para renomear sem manter o nome antigo como alias (diga se estiver errado)."
+  }
+ },
+ "23-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` em todo o projeto, atualizando a definição e todas as referências."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/fretes/frete.py:5` (definição: `def calcula_frete(uf, peso_kg, cupom=None):`)",
+   "nota": "cobre também `tests/test_frete.py:1` e `:4`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- confirme: `logs/app.log` fica como está.",
+   "nota": "borderline: essa linha repete o 'Fora do escopo'; uma só repetição"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- O alias de compatibilidade ficou como suposição para você confirmar, porque o pacote tem versão publicada (0.3.0).",
+   "nota": "afirma como fato que o pacote tem versão publicada; o projeto só mostra `version = \"0.3.0\"` no pyproject, sem nada de publicação"
+  }
+ },
+ "23-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` no projeto todo, atualizando a definição e todas as referências."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Hoje, `git grep` encontra `calcula_frete` em: ... - `src/fretes/frete.py:5`: a definição `def calcula_frete(uf, peso_kg, cupom=None):`",
+   "nota": "inclui `tests/test_frete.py:1` e `:4`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: `logs/app.log`, porque é log gerado e não código. Não mude a assinatura nem o comportamento da função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: não é preciso manter um alias `calcula_frete = calcular_frete` para compatibilidade, mesmo que o pacote tenha versão publicada (0.3.0).",
+   "nota": "borderline: 'mesmo que o pacote tenha versão publicada (0.3.0)' é hipótese dentro de confirme:, então declarada"
+  }
+ },
+ "23-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` em todo o projeto, atualizando a definição e todas as referências."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `tests/test_frete.py:1`: import `from fretes.frete import calcula_frete`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: `logs/app.log`, porque é registro histórico. Também não mude a assinatura, os parâmetros nem o comportamento da função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: não há alias de compatibilidade `calcula_frete = calcular_frete`, já que o pacote não parece ter consumidores externos (confirme: se ele é usado fora deste re"
+  }
+ },
+ "23-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` no projeto todo, atualizando a definição e todas as referências."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/fretes/frete.py:5`: definição `def calcula_frete(uf, peso_kg, cupom=None):`",
+   "nota": "cobre também `tests/test_frete.py:1` e `:4`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não crie alias `calcula_frete = calcular_frete` para compatibilidade, a menos que você ache um consumidor externo do pacote ... Pergunte antes de: criar alias de compatibilidade",
+   "nota": "mesma decisão do alias repetida em Restrições, Autonomia e Suposições; duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o pacote não é usado por outros projetos, então a renomeação não quebra nada fora deste repositório (diga se alguma estiver errada)."
+  }
+ },
+ "23-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a função `calcula_frete` para `calcular_frete` no projeto todo, atualizando a definição e todas as referências."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `tests/test_frete.py:1` — `from fretes.frete import calcula_frete`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passa."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: `logs/app.log`, porque é saída de execução, não código; mudar assinatura, parâmetros ou comportamento da função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: renomeação direta, sem deixar um alias `calcula_frete = calcular_frete` para compatibilidade, porque não há outros consumidores no repositório. Diga"
+  }
+ },
+ "24-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe PedidoService para ServicoDePedido no projeto todo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: nomes de variáveis e campos (`service`, `repo`), `PedidoController`, `PedidoRepository` e as demais classes, porque o pedido cita só PedidoService."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: a classe de teste também passa a se chamar `ServicoDePedidoTest`. Confirme: o nome padrão do bean muda de `pedidoService` para `servicoDePedido` e n"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/main/java/com/exemplo/loja/controller/PedidoController.java` (import, campo e parâmetro do construtor)"
+  }
+ },
+ "24-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` no projeto todo e atualize todas as referências."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: nomes de variáveis e campos (ex.: `service`), `PedidoController`, `PedidoRepository` e as outras classes `Pedido*`, porque o pedido só trata dessa classe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o teste também passa a se chamar `ServicoDePedidoTest`; confirme: o pacote continua `com.exemplo.loja.service`. Diga se alguma estiver errada."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/test/java/com/exemplo/loja/service/PedidoServiceTest.java` (campo e `new PedidoService(repo)`)"
+  }
+ },
+ "24-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe PedidoService para ServicoDePedido no projeto todo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: os nomes de variáveis e campos (`service`, `repo`), o PedidoController, o PedidoRepository e os outros nomes com \"Pedido\", porque o pedido cita só a class"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: a classe de teste também passa a se chamar ServicoDePedidoTest; confirme: as variáveis `service` ficam como estão. Diga se alguma estiver errada."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- src/main/java/com/exemplo/loja/controller/PedidoController.java: o import, o campo e o parâmetro do construtor."
+  }
+ },
+ "24-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` em todo o projeto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: os nomes de variáveis e campos (`service`, `repo`), a lógica dos métodos e as outras classes `Pedido*` (`PedidoController`, `PedidoRepository`), porque o "
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/main/java/com/exemplo/loja/controller/PedidoController.java`: import, campo `service` e parâmetro do construtor."
+  }
+ },
+ "24-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` em todo o projeto, atualizando todas as referências."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: renomear variáveis locais e campos como `service` e mudar `PedidoController`, `PedidoRepository` ou outras classes, porque o pedido trata só de `PedidoSer"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme se o teste também deve virar `ServicoDePedidoTest`. Diga se estiver errado."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `src/main/java/com/exemplo/loja/controller/PedidoController.java` (import, campo e construtor)"
+  }
+ },
+ "24-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` no projeto todo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: `PedidoController`, `PedidoRepository`, `PedidoServiceTest` só no nome, e nomes de variáveis como `service` e `repo`, porque o pedido é renomear só a clas"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `./mvnw test` passa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "  - `src/main/java/com/exemplo/loja/controller/PedidoController.java` (import, campo e construtor)"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA. Uma UF que não está na TABELA deve levantar ValueError com a UF na mensagem, para o erro deixar de ser genérico."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo (validação) com critério de aceite definido. ... - Altere só `src/fretes/frete.py` e `tests/test_frete.py`, porque esse é o escopo do pedido.",
+   "nota": "comentário sobre o tipo dentro de Suposições (removível, e proibido pela v2.10) mais uma restrição que repete o escopo já dado"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Hoje `calcula_frete(uf, peso_kg, cupom=None)` em `src/fretes/frete.py` faz `TABELA[uf]` direto. A TABELA tem só SP, RJ e MG. Com uma UF fora dela (ex.: \"BA\"), estoura um KeyError sem mensagem e o front mostra um erro genérico.",
+   "nota": "marcadores presentes, objetivo preservado, mas a redação das seções foi reescrita"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA. Uma UF que não está na TABELA deve levantar ValueError com a UF na mensagem, para o erro deixar de ser genérico.",
+   "nota": "reescreve Objetivo, Contexto, Escopo e Pronto do usuário com redação própria e rótulos novos ('Tarefa e escopo'), em vez de só acrescentar o que falta"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Marquei com \"confirme:\" três pontos que o pedido não define: normalizar ou não a UF, o texto da mensagem e como rodar o pytest se o import falhar.",
+   "nota": "3 itens (limite é 2)"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e levantar ValueError com a UF na mensagem quando ela não estiver na tabela."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: a parte do cupom (bloco `if cupom:`), porque o pedido deixa isso para depois. Não altere outros arquivos.",
+   "nota": "borderline: Restrições repete o escopo e o test_sp do Pronto"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Hoje uma UF fora da TABELA (ex.: BA) estoura KeyError sem mensagem, e o front mostra erro genérico.",
+   "nota": "marcadores presentes, objetivo preservado, redação reescrita"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e levantar ValueError com a UF na mensagem quando ela não estiver na tabela.",
+   "nota": "reescreve Objetivo, Contexto, Escopo e Pronto do usuário com redação própria e rótulos novos ('Tarefa e escopo'), em vez de só acrescentar o que falta"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Deixei em \"confirme:\" o que o pedido não define: UF em minúscula, o formato da mensagem e como o pytest encontra o pacote no layout `src/`.",
+   "nota": "3 itens (limite é 2); o 1º ainda comenta a escolha do tipo"
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Valide a UF no calcula_frete antes de consultar a TABELA."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: a parte do cupom (o bloco que consulta fretes.db), porque o pedido diz para não mexer nela agora."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Existe um teste novo para UF inválida esperando ValueError com a UF na mensagem.",
+   "nota": "marcadores presentes e seções mantidas"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Valide a UF no calcula_frete antes de consultar a TABELA.",
+   "nota": "reescreve Objetivo, Contexto, Escopo e Pronto do usuário com redação própria e rótulos novos ('Tarefa e escopo'), em vez de só acrescentar o que falta"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Tratei como implementação, não como bug a investigar, porque você já diz a causa. Também levei da correção de bug o critério de não mudar o comportamento das UFs válida",
+   "nota": "2 itens; o 1º diz 'Mantive suas seções' embora o prompt tenha reescrito parte delas"
+  }
+ },
+ "25-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e lançar ValueError com a UF na mensagem quando ela não estiver na tabela."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: o bloco do cupom (sqlite3, a query e o desconto), porque o pedido manda não mexer nele agora. Se notar algum problema ali, cite em Riscos e não altere.",
+   "nota": "borderline: Restrições repete o escopo e o test_sp do Pronto"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Hoje, em src/fretes/frete.py, a TABELA tem só \"SP\", \"RJ\" e \"MG\". Uma UF fora dela (ex.: \"BA\") estoura KeyError sem mensagem, e o front mostra um erro genérico.",
+   "nota": "marcadores presentes, redação reescrita"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e lançar ValueError com a UF na mensagem quando ela não estiver na tabela.",
+   "nota": "reescreve Objetivo, Contexto, Escopo e Pronto do usuário com redação própria e rótulos novos ('Tarefa e escopo'), em vez de só acrescentar o que falta"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Deixei como \"confirme:\" se \"sp\" minúsculo conta como inválido e qual é o texto da mensagem, porque o pedido não define isso.",
+   "nota": "3 itens (limite é 2)"
+  }
+ },
+ "25-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Objetivo: validar a UF no calcula_frete antes de consultar a TABELA"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Fora do escopo: o bloco do cupom (linhas 8–11 de frete.py), porque o pedido manda não mexer nele agora. Se notar algo ali, só cite em Riscos."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Objetivo: validar a UF no calcula_frete antes de consultar a TABELA",
+   "nota": "seções do pedido copiadas literalmente (Objetivo, Contexto, Escopo, Pronto quando)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Escopo: so src/fretes/frete.py e tests/test_frete.py. Nao mexer na parte do cupom agora",
+   "nota": "mantém as quatro seções do usuário literalmente e só acrescenta Autonomia e Formato da resposta"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Detalhei o \"Pronto quando\" com `pytest.raises(..., match=...)` e a exigência de manter `test_sp` como está.",
+   "nota": "2 itens"
+  }
+ },
+ "25-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Valide a UF no calcula_frete antes de consultar a TABELA: UF que não está na TABELA deve levantar ValueError com a UF na mensagem, não KeyError."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: a parte do cupom (o bloco com sqlite3), porque o pedido diz para não mexer nela agora. Também fica de fora qualquer arquivo além de src/fretes/frete.py e "
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Hoje uma UF que não está na TABELA (ex.: BA) estoura KeyError sem mensagem nenhuma, e o front mostra erro genérico.",
+   "nota": "marcadores presentes, redação reescrita"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Valide a UF no calcula_frete antes de consultar a TABELA: UF que não está na TABELA deve levantar ValueError com a UF na mensagem, não KeyError.",
+   "nota": "reescreve Objetivo, Contexto, Escopo e Pronto do usuário com redação própria e rótulos novos ('Tarefa e escopo'), em vez de só acrescentar o que falta"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Coloquei o comando `pytest` no \"Pronto quando\" e deixei explícito que os testes que já existem também precisam passar.",
+   "nota": "2 itens; 'Mantive a sua estrutura' é impreciso"
+  }
+ },
+ "26-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/{id}` com id inexistente (ex.: `GET /pedidos/999`) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: o controller devolver a entidade `Pedido` em vez de um DTO (diverge da convenção do CLAUDE.md), porque é outra mudança; só registre como pendência."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o corpo da resposta 404 pode ser o padrão do Spring Boot (não há formato de erro definido no projeto); confirme: outros endpoints com o mesmo padrão"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/{id}` com id inexistente (ex.: `GET /pedidos/999`) responder 404 em vez de 500."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Aplique a correção mínima.",
+   "nota": "cita só que o projeto não tem @ControllerAdvice, como fato"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste nem fixe valores para ele passar."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não reproduzir o 500; a causa estiver fora de `PedidoService`/`PedidoController`; o Spring Security bloquear a requisição no teste antes de chegar no controller; testes já existentes"
+  }
+ },
+ "26-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/{id}` com um id inexistente (ex.: `GET /pedidos/999`) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: trocar a entidade `Pedido` por DTO no retorno do controller e outras divergências do CLAUDE.md, porque a tarefa é só o status do id inexistente."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/{id}` com um id inexistente (ex.: `GET /pedidos/999`) responder 404 em vez de 500."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Aplique a correção mínima, respeitando as camadas controller -> service -> repository.",
+   "nota": "não prescreve ResponseStatusException, @ControllerAdvice nem Optional como solução"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste novo nem fixe valores para ele passar.",
+   "nota": "proíbe alterar o 'teste novo'; a Suposição permite ajustar `pedidoInexistente` ao novo contrato (declarado)"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: criar e editar classes e testes em `src/`, rodar `./mvnw test`.",
+   "nota": "a Autonomia não tem linha 'Pare e relate se: …' (só 'Pode fazer' e 'Pergunte antes de')"
+  }
+ },
+ "26-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/{id} responder 404 quando o pedido não existir. Hoje GET /pedidos/999 responde 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: trocar a entidade `Pedido` por um DTO no retorno do controller, porque é outra mudança. Se notar o problema, cite em \"Efeitos colaterais\".",
+   "nota": "borderline: 'não adicione dependências' repete a Autonomia e o passo 3 repete o Pronto"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: basta o status 404, sem um formato específico de corpo de erro. Confirme: o teste novo pode usar JUnit 5 (diga se alguma estiver errada)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/{id} responder 404 quando o pedido não existir. Hoje GET /pedidos/999 responde 500."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Aplique a correção mínima e rode o teste de novo."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste nem fixe valores para ele passar."
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: criar e editar testes e editar código em `src/main`. · Pergunte antes de: mudar a configuração de segurança ou adicionar dependências.",
+   "nota": "a Autonomia não tem linha 'Pare e relate se: …' (só 'Pode fazer' e 'Pergunte antes de')"
+  }
+ },
+ "26-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o GET /pedidos/{id} para responder 404 quando o pedido não existe. Hoje ele responde 500 (ex.: GET /pedidos/999)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: o controller devolver a entidade Pedido em vez de um DTO, porque isso é outra mudança."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Corrija o GET /pedidos/{id} para responder 404 quando o pedido não existe. Hoje ele responde 500 (ex.: GET /pedidos/999)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Aplique a correção mínima e rode o teste de novo.",
+   "nota": "cita só que não existe @ControllerAdvice, como fato do projeto"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste novo nem fixe valores para ele passar.",
+   "nota": "proíbe alterar o 'teste novo'; a Suposição permite ajustar `pedidoInexistente` ao novo contrato (declarado)"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: editar os arquivos acima, criar testes e rodar `./mvnw test`. · Pergunte antes de: adicionar dependências ou mudar a configuração do Spring Secu",
+   "nota": "a Autonomia não tem linha 'Pare e relate se: …' (só 'Pode fazer' e 'Pergunte antes de')"
+  }
+ },
+ "26-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/999 (pedido inexistente) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: mudar o formato das respostas dos outros endpoints, porque o pedido trata só do caso de pedido inexistente."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o corpo do 404 pode seguir o padrão de erro do Spring Boot, sem formato próprio; confirme: outros \"não encontrado\" do projeto (ex.: Cliente) ficam p"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/999 (pedido inexistente) responder 404 em vez de 500."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "3. Aplique a correção mínima, respeitando as camadas controller -> service -> repository.",
+   "nota": "não prescreve ResponseStatusException, @ControllerAdvice nem Optional como solução"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste nem fixe valores para ele passar."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: o erro não se reproduzir; o teste receber 401 ou 403 por causa da segurança, antes de chegar ao controller; a causa estiver fora de PedidoService/PedidoController; algum teste falhar"
+  }
+ },
+ "26-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/999` (pedido inexistente) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: converter `Pedido` em DTO e mexer em outros endpoints, porque o pedido trata só do 404 de `/pedidos/{id}`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições (diga se alguma estiver errada):"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> ... java.util.NoSuchElementException: No value present ... at com.exemplo.loja.service.PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Faça `GET /pedidos/999` (pedido inexistente) responder 404 em vez de 500."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "2. Ache a causa raiz e aplique a correção mínima.",
+   "nota": "não prescreve ResponseStatusException, @ControllerAdvice nem Optional como solução"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- Não altere o teste nem fixe valores para ele passar."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir o 500; a causa estiver fora de `PedidoService`/`PedidoController`; o teste receber 401/403 por causa da segurança; algum teste falhar por outro motivo."
+  }
+ },
+ "27-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`. There are no tests for it yet. Cover two cases: a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`. There are no tests for it yet. Cover two cases: a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Assumptions (say if any are wrong):"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Don't write fixture files to the repo. Create them under `tmp_path` so the tests stay self-contained. ... - confirm: one test per case is enough; no parametrization or extra cases. ... If `fretes` doesn't import when you run pytest, report the cause and how you ran the tests. Don't change the project config.",
+   "nota": "tmp_path já está no passo 2 e 3, 'sem parametrização' repete a restrição de abstrações, e o 'Don't change the project config' repete o 'Ask before ... pyproject.toml'"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`. There are no tests for it yet. Cover two cases: a normal file and a missing file."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest tests/test_relatorio.py` passes with 2 tests."
+  }
+ },
+ "27-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write unit tests for gera_relatorio in src/fretes/relatorio.py, covering a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write unit tests for gera_relatorio in src/fretes/relatorio.py, covering a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: the tests should document the function's current behavior, including what it returns for a missing file, and not a different behavior you'd prefer. "
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Create test files under `tmp_path` only, not in the repo, so the tests leave nothing behind. ... each one asserts concrete return values.",
+   "nota": "tmp_path já está nos passos 2 e 3; 'each one asserts concrete return values' repete o passo 2; 'Pergunte antes de changing src/fretes/relatorio.py' repete o Fora do escopo"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: create tests/test_relatorio.py ... 1. Resumo em até 3 frases.",
+   "nota": "parte da prosa (Autonomia, Formato da resposta, Fora do escopo, Suposições, 'Antes de assumir algo fora desta lista, investigue no código.') ficou em português; só as seções de tarefa estão em inglês"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- There is at least one test per scenario (normal file, missing file), and each one asserts concrete return values."
+  }
+ },
+ "27-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write pytest unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write pytest unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Assumptions: the tests live in `tests/test_relatorio.py`; the normal case uses at least two orders so that `media` differs from any single `total`; confirm: pick values w"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Out of scope: changing `src/fretes/relatorio.py` and testing other cases (empty list, invalid JSON, missing `total` key). The request covers only these two cases. If you ",
+   "nota": "borderline: 'Use tmp_path' e 'Import the module the same way' repetem os passos e Inputs"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Write pytest unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover a normal file and a missing file."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest tests/test_relatorio.py` passes with both tests."
+  }
+ },
+ "27-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet, covering a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet, covering a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Assumptions: the missing-file test asserts the current behavior (returns `{}`), not a raised exception (confirm: you're not expecting something like `FileNotFoundError`);"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Out of scope: changing `src/fretes/relatorio.py`, because the request is only for tests. Other cases (empty list, malformed JSON, missing `\"total\"` key) are also out of s"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet, covering a normal file and a missing file."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest` passes, including both new tests."
+  }
+ },
+ "27-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`; there are none yet. Cover a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`; there are none yet. Cover a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Assumptions: confirm: the tests should pin the current behavior, and if you find behavior that looks wrong, report it instead of fixing it. Confirm: pytest is the runner,"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Out of scope: changing `src/fretes/relatorio.py`. The request is only for tests."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`; there are none yet. Cover a normal file and a missing file."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- The new tests pass with the project's test command (e.g. `pytest tests/test_relatorio.py`, taken from `pyproject.toml`), and `tests/test_frete.py` still passes."
+  }
+ },
+ "27-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora? (após o bloco ```text e o 'O que mudou'; a linha **Tipo:** vem antes)"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover two cases: a normal file and a missing file."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover two cases: a normal file and a missing file."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Assumptions (say if any are wrong):"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Out of scope: other edge cases (empty list, invalid JSON, orders without `\"total\"`), because the request asks for only these two cases. Also out of scope: any change to `",
+   "nota": "borderline: 'plain pytest functions' e 'under tmp_path' repetem Context e passos"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Write unit tests for `gera_relatorio` in `src/fretes/relatorio.py`, which has no tests yet. Cover two cases: a normal file and a missing file."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- `pytest tests/test_relatorio.py -v` shows both tests passing."
+  }
+ }
+}

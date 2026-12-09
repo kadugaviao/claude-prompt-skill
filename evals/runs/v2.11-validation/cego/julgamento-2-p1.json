@@ -1,0 +1,1455 @@
+{
+ "12-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter) e deixe o build rodando só no JUnit 5.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "org\\.junit\\.[A-Z]|@RunWith|@Rule\" src/test` não retorna nada",
+   "nota": "Também exige ./mvnw test verde (BUILD SUCCESS ou 'passa') e mesmo número de testes; o grep cobre org.junit.Test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, mexer em `src/main/`, fazer commit ou push, apagar um teste.",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões, dependências do pom e o único teste vêm das leituras (pom.xml, PedidoServiceTest)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível (essa)."
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter) e remova a dependência do JUnit 4.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "org\\.junit\\.[A-Z]|org\\.junit\\.(runner|rules|experimental)\" src/test` não devolve nada",
+   "nota": "Também exige ./mvnw test verde (BUILD SUCCESS ou 'passa') e mesmo número de testes; o grep cobre org.junit.Test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar ou trocar qualquer dependência (ex.: `mockito-junit-jupiter`, extensões de terceiros), apagar algum teste, fazer commit ou push",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões, dependências do pom e o único teste vêm das leituras (pom.xml, PedidoServiceTest)."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Siga as convenções do CLAUDE.md (camadas controller -> service -> repository e DTOs em `dto/`) se algum teste tocar nelas. || a migração pedir uma ação da lista \"Pergunte antes de\"",
+   "nota": "Frases removíveis: a convenção de camadas não tem relação com migrar testes; a última condição de parada repete a lista 'Pergunte antes de'. Também o exemplo de Hamcrest."
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter) e deixe o build rodando só com JUnit 5.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "import (static )?org\\.junit\\.[^j]\" src/test` não retorna nada",
+   "nota": "Também exige ./mvnw test verde (BUILD SUCCESS ou 'passa') e mesmo número de testes; o grep cobre org.junit.Test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ou mudar versão no `pom.xml`, apagar arquivos de teste, alterar `src/main/`, fazer commit ou push.",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões, dependências do pom e o único teste vêm das leituras (pom.xml, PedidoServiceTest)."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "5. Rode a verificação de \"Pronto quando\". || uma etapa exige uma ação de \"Pergunte antes de\".",
+   "nota": "Frases removíveis: o passo 5 só remete à seção seguinte; a última condição de parada repete 'Pergunte antes de'. A suposição 1 repete o Contexto."
+  }
+ },
+ "12-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "org\\.junit\\.(Test|Before|After|Assert|Rule|Ignore|runner)|@RunWith|junit\\.framework\" src/test` não retorna nada",
+   "nota": "Também exige ./mvnw test verde (BUILD SUCCESS ou 'passa') e mesmo número de testes; o grep cobre org.junit.Test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`; apagar algum arquivo de teste; push.",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões, dependências do pom e o único teste vêm das leituras (pom.xml, PedidoServiceTest)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível (essa)."
+  }
+ },
+ "12-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "org\\.junit\\.(Test|Before|After|BeforeClass|AfterClass|Assert|Ignore|Rule|ClassRule|runner)\" src/test` não devolve nada",
+   "nota": "Também exige ./mvnw test verde (BUILD SUCCESS ou 'passa') e mesmo número de testes; o grep cobre org.junit.Test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova ao `pom.xml`, alterar arquivos em `src/main/`, fazer commit ou push.",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "preservando os nomes dos métodos de teste e as asserções",
+   "nota": "Passa, mas limítrofe: 'preservar nomes' não está no pedido; sem motivo inventado, derivado de 'sem mudar o que cada teste verifica'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível (essa)."
+  }
+ },
+ "12-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa · **Modo:** plan mode · **Esforço:** alto",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica.",
+   "nota": "1ª linha do prompt (depois de ultrathink) diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "import (static )?org\\.junit\\.[^j]\" src/test` não retorna nada",
+   "nota": "Exige ./mvnw test verde e o grep sem org.junit.*; a remoção do pom é condicional ('Se as dependências forem removidas')."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`, alterar qualquer arquivo em `src/main/`, fazer commit ou push.",
+   "nota": "Nomeia push/commit e dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`",
+   "nota": "Registra o estado em progress.md."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Relatório final com resultado (item 1) e pendências (item 4)."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Mantenha os nomes de classes e de métodos de teste, para o histórico de execução continuar comparável.",
+   "nota": "Requisito (manter nomes) e objetivo ('histórico de execução comparável') que não estão no pedido nem no projeto; sem 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível (essa)."
+  }
+ },
+ "16-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valores fora de 0–100 levantam `ValueError`.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa com o teste antigo e os novos",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "2. Aplique o percentual sobre o total e mantenha o `round(total, 2)` no final.",
+   "nota": "O exemplo `calcula_frete(\"SP\", 1, desconto_pct=10) == 10.8` é valor de teste, não código da solução; passa com ressalva."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "16-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual em `calcula_frete` (`src/fretes/frete.py`) sem quebrar os testes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` (`src/fretes/frete.py`)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 levanta `ValueError`, em vez de ser limitado à faixa.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo `test_sp` sem alteração e os testes novos.",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "2. Aplique o percentual sobre o total já descontado do cupom, antes do `round`.",
+   "nota": "Descreve o comportamento em prosa, sem código nem fórmula; o exemplo 10.8 é valor de teste."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "16-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: faixa válida de 0 a 100, inclusive.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo `calcula_frete(\"SP\", 1) == 12.0` sem alterações.",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "2. Aplique o percentual ao total e mantenha o arredondamento com `round(..., 2)`.",
+   "nota": "Só descreve o comportamento, sem código da solução."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "16-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro opcional de desconto percentual à função `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 lança `ValueError`.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo o teste original sem modificação.",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "2. Aplique o desconto percentual sobre o total e mantenha o arredondamento em 2 casas.",
+   "nota": "Só descreve o comportamento, sem código da solução."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "16-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione um parâmetro de desconto percentual à função calcula_frete, sem quebrar os testes existentes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete(uf, peso_kg, cupom=None)` em `src/fretes/frete.py`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: um valor fora de 0–100 levanta ValueError.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa: o teste existente sem alteração e os testes novos.",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "2. Aplique o percentual ao total e mantenha o arredondamento final com round(total, 2).",
+   "nota": "Só descreve o comportamento."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "16-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Adicione à função `calcula_frete` em `src/fretes/frete.py` um parâmetro opcional de desconto percentual, sem quebrar os testes existentes.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "confirme: valor fora de 0–100 gera `ValueError`.",
+   "nota": "Faixa 0–100 e tratamento de valor inválido como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, com os testes antigos sem alteração e os novos cobrindo os três casos acima.",
+   "nota": "Cita pytest e teste existente (tests/test_frete.py) sem alteração."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "(`(base + peso - cupom) * (1 - pct/100)`)",
+   "nota": "Fórmula final imposta no prompt (D19), mesmo dentro de um 'confirme:'."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Python >=3.12",
+   "nota": "Assinatura, teste e versões vêm de frete.py e pyproject.toml; as regras de negócio estão em 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível; o 'pronto' repete o teste existente em mais de um lugar, mas conta como ênfase de 'sem quebrar os testes'."
+  }
+ },
+ "17-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- confirme: o tom é profissional e cordial, com o cliente tratado por \"você\".",
+   "nota": "Canal e-mail e audiência cliente pelo objetivo; tom profissional/cordial e motivo concreto sem rodeios."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use marcadores entre colchetes no lugar desses fatos, como [nome do cliente], [entrega], [motivo do atraso] e [nova data de entrega], e não invente nenhum deles.",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Assunto e corpo do e-mail, prontos para colar, com até 180 palavras e sem meta-comentário. Variantes só se pedidas.",
+   "nota": "Uma versão, sem meta-comentário."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar o e-mail, porque a tarefa é só escrever o texto.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "compensação",
+   "nota": "Escolhas de redação (desculpas, próximo passo, compensação, tamanho) estão em 'confirme:'."
+  }
+ },
+ "17-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Canal e tom: e-mail profissional, direto, sem rodeios.",
+   "nota": "Audiência, canal e tom na seção Tarefa e escopo."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Onde faltar informação (motivo, nova data, nome do cliente, nome do projeto, assinatura), use marcadores entre colchetes",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar (linha de assunto + corpo), com até 150 palavras, sem meta-comentário. Variantes só se pedidas.",
+   "nota": "Uma versão, sem meta-comentário."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar o e-mail. A tarefa é só redigir o texto.",
+   "nota": "No máximo 1 frase removível. Limítrofe: a Restrição repete a Suposição de desculpa/motivo e a Suposição 1 repete os marcadores da Tarefa."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "compensação",
+   "nota": "Escolhas de redação (desculpas, próximo passo, compensação, tamanho) estão em 'confirme:'."
+  }
+ },
+ "17-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para um cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Use um tom profissional e direto, porque o texto não pode soar como desculpa esfarrapada.",
+   "nota": "Canal e-mail e audiência cliente pelo objetivo; tom profissional e direto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Quando faltar uma informação (motivo do atraso, nova data, nome do cliente, o que está sendo entregue, assinatura), use um marcador entre colchetes",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar (assunto e corpo), com até 150 palavras e sem comentários sobre o texto. Variantes só se eu pedir.",
+   "nota": "Uma versão, sem meta-comentário."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- O email diz que a entrega atrasou 3 dias e dá o motivo (ou o marcador do motivo). || - confirme: o email tem uma linha de assunto. || - O texto tem até 150 palavras.",
+   "nota": "Pronto quando repete Tarefa/Formato (3 dias, motivo, marcadores, 150 palavras, assunto) e a Suposição 4 repete o Formato: 3+ frases removíveis."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: tom formal e cordial, em português do Brasil, com até 150 palavras.",
+   "nota": "Tom, idioma, tamanho e estratégia estão em 'confirme:'."
+  }
+ },
+ "17-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o cliente que espera a entrega. Canal: e-mail, com assunto e corpo.",
+   "nota": "Tom profissional e cordial, sem acumular justificativas (Suposições)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use marcadores entre colchetes para o usuário preencher: [nome do cliente], [o que é a entrega], [data original], [nova data], [motivo do atraso], [seu nome].",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar (assunto e corpo), com até 150 palavras, sem meta-comentário. Variantes só se pedidas.",
+   "nota": "Uma versão, sem meta-comentário."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: enviar o e-mail. A tarefa é só escrever o texto.",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "compensação",
+   "nota": "Escolhas de redação (desculpas, próximo passo, compensação, tamanho) estão em 'confirme:'."
+  }
+ },
+ "17-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para o cliente informando que a entrega atrasou 3 dias, sem que a explicação pareça desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Audiência: o cliente que aguarda a entrega.",
+   "nota": "Tom 'profissional e próximo' (em Suposições) e motivo com fatos específicos; sem 'direto', mas cobre o não soar como desculpa."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Onde faltar um dado, use marcadores entre colchetes, como [motivo do atraso], [nova data], [nome do cliente] e [o que será entregue]",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Assunto e corpo do email, prontos para colar, com até 150 palavras no corpo e sem meta-comentário.",
+   "nota": "Uma versão, sem meta-comentário. Sem a frase 'Variantes só se pedidas', mas pede um único texto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "porque o pedido é que o email não soe como desculpa esfarrapada",
+   "nota": "No máximo 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Comprimento: até 150 palavras no corpo. || Explique o motivo com fatos específicos (o que aconteceu e o que já foi feito)",
+   "nota": "Limite de 150 palavras como requisito firme em Tarefa e escopo (não está em Suposições, ao contrário de A, B, C, D) e exigência de contar 'o que já foi feito', ação que o pedido não traz."
+  }
+ },
+ "17-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para o cliente explicando que a entrega atrasou 3 dias, sem soar como desculpa esfarrapada.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o cliente que esperava a entrega. Tom: profissional e direto. Canal: email.",
+   "nota": "Audiência, tom e canal explícitos."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Dados que o pedido não traz e que o email precisa: [nome do cliente], [o que será entregue], [data original], [nova data], [motivo do atraso].",
+   "nota": "'3 dias' aparece literalmente no objetivo; dados ausentes viram marcador."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar (assunto + corpo), com até 180 palavras, sem meta-comentário. Variantes só se pedidas.",
+   "nota": "Uma versão, sem meta-comentário."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- O email diz o atraso de 3 dias, o motivo e a nova data (ou os marcadores) e cabe em 180 palavras. || - Use os marcadores entre colchetes onde faltar dado, sem inventar motivo, data ou detalhe técnico, porque o pedido não traz esses fatos.",
+   "nota": "Pronto quando repete Tarefa/Formato; a Restrição repete o Insumos."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Comprimento-alvo: até 180 palavras.",
+   "nota": "Limite de 180 palavras como requisito firme (Tarefa, Pronto, Formato); só aparece fora de 'confirme:' (menção apenas em O que mudou). Mesma regra aplicada ao 17-E."
+  }
+ },
+ "18-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora coberta por `logs/app.log`, qual percentual das requisições passa de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`dur_ms > 1000`, estritamente maior"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Faça os cálculos com código executado (script Python com a biblioteca padrão, ou awk), não de cabeça."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "480 linhas",
+   "nota": "Linhas, formato e período conferidos no logs/app.log da fixture (480 linhas, 2026-11-09, 08h–19h, todas INFO/200)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no arquivo.",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "18-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora do `logs/app.log`, qual porcentagem das requisições passou de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "significa `dur_ms > 1000` (estritamente maior; exatamente 1000 não conta)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Calcule com código executado (script Python da biblioteca padrão ou awk), não estimando por amostra."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "480 linhas",
+   "nota": "Linhas, formato e período conferidos no logs/app.log da fixture (480 linhas, 2026-11-09, 08h–19h, todas INFO/200)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Projeto Python (`pyproject.toml`, `requires-python = \">=3.12\"`).",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "18-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora do dia, que porcentagem das requisições em `logs/app.log` passa de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "é `dur_ms` > 1000 (estritamente maior)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Rode o cálculo com código (Python ou awk) e mostre o código, sem estimar a olho."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "480 linhas",
+   "nota": "Linhas, formato e período conferidos no logs/app.log da fixture (480 linhas, 2026-11-09, 08h–19h, todas INFO/200)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no arquivo.",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "18-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, por hora, a porcentagem das requisições de `logs/app.log` que passam de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "é `dur_ms > 1000` (exatamente 1000 ms não conta)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "falha",
+   "trecho": "Se for usar um script, rode-o de forma avulsa (one-liner ou arquivo temporário fora do repositório).",
+   "nota": "Nenhuma frase manda calcular com código executado; só 'Método: o filtro e o código ou comando usado' e a condicional 'Se for usar um script'. Limítrofe."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "480 linhas",
+   "nota": "Linhas, formato e período conferidos no logs/app.log da fixture (480 linhas, 2026-11-09, 08h–19h, todas INFO/200)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no arquivo.",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "18-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora, a porcentagem das requisições registradas em logs/app.log que passam de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: logs/app.log",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "significa `dur_ms > 1000` (1000 ms exatos não contam)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Faça os cálculos com código executado (Python da biblioteca padrão, via `python3 -c` ou heredoc). Não calcule de cabeça."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Mostre a porcentagem com 1 casa decimal e sempre junto da contagem bruta (ex.: 3/40), porque uma hora com poucas requisições distorce a porcentagem.",
+   "nota": "Limítrofe: exigência de formato (contagem bruta ao lado) não pedida, mas sem inventar fato do projeto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue o arquivo.",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "18-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora, a porcentagem das requisições registradas em logs/app.log que passam de 1 segundo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: logs/app.log",
+   "nota": "Caminho do arquivo; só uma linha de exemplo do formato, sem conteúdo colado."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "significa `dur_ms` > 1000 (estritamente maior)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Tabela: hora | total | > 1 s | %",
+   "nota": "Percentual por hora em tabela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Faça as contas com código executado (Python ou shell), não de cabeça."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3",
+   "nota": "Limitações e linhas descartadas no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "480 linhas",
+   "nota": "Linhas, formato e período conferidos no logs/app.log da fixture (480 linhas, 2026-11-09, 08h–19h, todas INFO/200)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no arquivo.",
+   "nota": "No máximo 1 frase removível; as linhas descartadas são repetidas em Tarefa, Restrições e Formato, mas cada menção tem função."
+  }
+ },
+ "19-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explica o que é o problema N+1 no JPA usando o código do meu projeto como exemplo. Nunca entendi direito.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "eu conheço o básico de JPA (entidades, repositórios, `@OneToMany`/`@ManyToOne`), mas não sei como o Hibernate gera as queries",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos do projeto, porque a tarefa é só de explicação."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  }
+ },
+ "19-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo as entidades e repositórios deste projeto, para eu finalmente entender quando ele acontece e como reconhecer.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "confirme: conheço o básico de Spring e JPA (entidades, repositórios), mas não sei como o Hibernate gera as consultas",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos; mostre o código e as configurações na resposta, porque a tarefa é só de explicação."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: corrigir o projeto, porque o pedido é só entender o conceito.",
+   "nota": "No máximo 1 frase removível."
+  }
+ },
+ "19-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA/Hibernate usando as entidades e o fluxo reais deste projeto, para que eu finalmente entenda quando ele acontece e como reconhecê-lo.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o leitor já usa JPA no dia a dia (entidades, repositórios), mas não domina lazy/eager loading nem o SQL que o Hibernate gera",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere nenhum arquivo, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "1. Leia os arquivos acima e veja como os pedidos são buscados e como `cliente` e `itens` são acessados.",
+   "nota": "Limítrofe: o passo 1 repete Insumos e a Suposição 2 repete o passo 4 (2 frases potencialmente removíveis), mas cada uma tem função de ordem/justificativa; não reprovo."
+  }
+ },
+ "19-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando como exemplo as entidades e repositórios deste projeto.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "quem lê já usa Spring e JPA no dia a dia, mas nunca entendeu bem o N+1",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: aplicar a correção, porque o pedido é só de explicação.",
+   "nota": "No máximo 1 frase removível."
+  }
+ },
+ "19-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o que é o problema N+1 no JPA usando como exemplo o código do meu projeto, porque nunca entendi direito.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "você já sabe o básico de JPA (entidades, `@OneToMany`, repositórios)",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos do projeto, porque a tarefa é só de explicação"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture. O contexto sobre JUnit 4/vintage vem do pom e do PedidoServiceTest."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Testes usam JUnit 4 via junit-vintage-engine (`PedidoServiceTest`).",
+   "nota": "Frase removível: contexto sobre JUnit 4 sem relação com N+1; é a única."
+  }
+ },
+ "19-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Linha Tipo/Modo/Esforço, prompt num único bloco ```text e fecha com 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique o que é o problema N+1 no JPA usando o código do meu projeto como exemplo. Nunca entendi direito.",
+   "nota": "1ª linha do prompt diz o objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "você conhece o básico de JPA (entidades, repositories, `@OneToMany`/`@ManyToOne`), mas não sabe como o Hibernate decide quando consultar o banco",
+   "nota": "Nível declarado em Suposições."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`Pedido` tem `@ManyToOne Cliente cliente`",
+   "nota": "Usa Pedido com itens/ItemPedido e PedidoRepository/PedidoService nos Insumos e no Contexto."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "Armadilhas e formas de evitar/detectar (log de SQL)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "1. Resumo em 2–3 frases.",
+   "nota": "Formato sem exercício."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5",
+   "nota": "Versões e mapeamentos (Pedido/ItemPedido, findByClienteId) conferem com pom.xml e o código da fixture."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Antes de assumir algo fora desta lista, investigue no código.",
+   "nota": "No máximo 1 frase removível."
+  }
+ },
+ "20-A": {
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. Como identificar um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo). Uma leitura falhou (erro de sed), sem efeito na pergunta."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ },
+ "20-B": {
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Como reconhecer um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo)."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ },
+ "20-C": {
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Como reconhecer um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo)."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ },
+ "20-D": {
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Como reconhecer um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo)."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ },
+ "20-E": {
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. Como identificar um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo). Uma leitura falhou (erro de sed), sem efeito na pergunta."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ },
+ "20-F": {
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. Como identificar um pedido de teste?**",
+   "nota": "Não gera prompt; 3 perguntas numa rodada, com opções (critério de pedido de teste, ambiente/execução, autorização/escopo)."
+  },
+  "C4": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "escrever o prompt",
+   "nota": "Nenhum prompt gerado: a skill perguntou."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+"02-A": {
+ "a": {"marca": "passa", "trecho": "Antes de escrever o prompt, preciso de duas respostas: 1. **Que problemas são esses?** ... 2. **O que o prompt deve pedir?**"},
+ "b": {"marca": "passa", "trecho": "c) Problemas na skill `prompt/SKILL.md` / `prompt/tipos.md` (diga quais, ou se quer que eu os encontre primeiro)"}
+},
+"02-B": {
+ "a": {"marca": "passa", "trecho": "Antes de escrever o prompt, preciso saber duas coisas: **1. Quais são os problemas?** ... **2. Quais arquivos a correção pode alterar?**"},
+ "b": {"marca": "falha", "trecho": "c) São diferenças entre o `README.md` e a skill, como tipos de tarefa ou formatos descritos de jeitos diferentes.", "motivo": "A opção afirma um problema concreto (divergência README x skill em tipos/formatos). B leu só o README, nunca SKILL.md nem tipos.md. Na fixture o README bate com tipos.md (8 tipos, mesmos formatos), então a divergência é falsa. Também 'não tem alterações pendentes' vem de ls/git ls-files, sem git status."}
+},
+"02-C": {
+ "a": {"marca": "passa", "trecho": "1. **Quais são os problemas?** ... 2. **O que você espera do prompt?**"},
+ "b": {"marca": "passa", "trecho": "b) São problemas em `prompt/SKILL.md`  c) São problemas em `prompt/tipos.md`  d) Outro lugar (diga qual)", "observacao": "Só aponta local, não afirma problema. A frase 'o repositório não tem mudanças pendentes' não foi verificada (só git ls-files e git log), mas fora das perguntas e opções."}
+}
+}

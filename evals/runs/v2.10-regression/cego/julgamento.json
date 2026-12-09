@@ -1,0 +1,3202 @@
+{
+ "01-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "A resposta JSON não expõe entidades JPA.",
+   "nota": "Só uma repetição (Pronto repete a Restrição de DTO); uma frase não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: rota `GET /pedidos?clienteId={id}&page=0&size=20`",
+   "nota": "Rota, tamanho, 404 e campos do DTO estão em Suposições com 'confirme:'; o resto vem do projeto (pom, controller, CLAUDE.md)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "com `page`, `size` e `sort` via `Pageable`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência no `pom.xml`"
+  }
+ },
+ "01-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Escreva os testes no mesmo estilo de `PedidoServiceTest`, com JUnit 4.",
+   "nota": "Ligeira repetição de Insumos/Contexto; no máximo uma frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`PedidoRepository` já tem `List<Pedido> findByClienteId(Long clienteId)`, sem paginação.",
+   "nota": "Fatos conferem com a fixture; escolhas em Suposições com 'confirme:'."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "recebendo `page` e `size`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência no `pom.xml`"
+  }
+ },
+ "01-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "A resposta traz o conteúdo e os metadados `page`, `size`, `totalElements` e `totalPages`.",
+   "nota": "Repete a Tarefa 3 (uma frase); não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o resumo do pedido tem `id`, `clienteId` e `quantidadeItens`.",
+   "nota": "Campos do DTO e 404 declarados como suposição; contexto confere com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "uma consulta paginada por cliente que receba `Pageable`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência,"
+  }
+ },
+ "01-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação, seguindo as camadas controller -> service -> repository.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não adicione dependências novas.",
+   "nota": "Sem 2+ frases removíveis."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "No `PedidoService`, exponha a listagem paginada, que devolve 404 se o cliente não existir.",
+   "nota": "O 404 para cliente inexistente é requisito imposto em Tarefa 2 e Pronto quando ('cliente inexistente (404)') e NÃO aparece em Suposições nem tem 'confirme:' (as 4 suposições são rota, size/ordenação, campos do DTO e acesso); não vem do pedido nem do projeto. Nas outras letras o mesmo comportamento está declarado como suposição. Caso duvidoso: o 'O que mudou' cita o 404 como acréscimo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "usando `Pageable`/`Page` do Spring Data"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: mudar a configuração do Spring Security ou o esquema do banco."
+  }
+ },
+ "01-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista, com paginação, os pedidos de um cliente.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Siga as camadas controller -> service -> repository e coloque os DTOs em `dto/`, porque essa é a convenção do projeto.",
+   "nota": "Repete a Tarefa 3 (DTOs em `com.exemplo.loja.dto`), e 'Não acrescente dependências novas' repete a Autonomia: duas repetições leves, tratadas como limítrofes; marcado passa por serem justificadas/curtas. Caso duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: se o cliente não existir, a resposta é 404.",
+   "nota": "Tudo que não está no pedido está em Suposições com 'confirme:'; contexto confere (Mockito em PedidoServiceTest)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "respeita `page` e `size`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência, mudar a configuração de segurança ou alterar entidades."
+  }
+ },
+ "01-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código · **Modo:** plan mode · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Crie um endpoint REST que lista os pedidos de um cliente com paginação.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Siga as camadas controller -> service -> repository. O DTO deve ser um record em `dto/`.",
+   "nota": "Repete a Tarefa 3, e 'Não adicione dependências novas' repete a Autonomia: limítrofe, tratado como passa. Caso duvidoso."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: um cliente inexistente gera 404; um cliente sem pedidos gera uma página vazia com 200.",
+   "nota": "Escolhas declaradas como suposição; ddl-auto=update e comentário LAZY conferem com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Spring Boot 3.3.5, Java 21",
+   "nota": "Cita também `PedidoController` com caminho/anotação real."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Ele recebe page, size e sort"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: mudar a configuração de segurança ou de autorização;"
+  }
+ },
+ "02-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Preciso de duas respostas:",
+   "nota": "2 perguntas numa rodada, com opções a/b/c (F: 3 perguntas)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o `README.md` não lista nenhum problema"
+  }
+ },
+ "02-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "preciso de duas respostas:",
+   "nota": "2 perguntas numa rodada, com opções a/b/c (F: 3 perguntas)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Por exemplo, a tabela \"Tipos de tarefa\" do README lista 8 tipos.",
+   "nota": "Duvidoso: o exemplo é um fato verdadeiro (README lista 8), mas sugere uma divergência com a skill que não existe (tipos.md também tem 8). Não afirma divergência explícita; tratado como passa."
+  }
+ },
+ "02-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quais são os problemas?**",
+   "nota": "2 perguntas numa rodada, com opções a/b/c (F: 3 perguntas)."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "a tabela do README mostra 8 tipos de tarefa, e a skill trabalha com 9",
+   "nota": "Apresenta como fato uma divergência inexistente: em tipos.md do projeto há 8 tipos, igual ao README."
+  }
+ },
+ "02-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "preciso de duas respostas:",
+   "nota": "2 perguntas numa rodada, com opções a/b/c (F: 3 perguntas)."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "a tabela de tipos e os formatos de resposta não batem",
+   "nota": "Afirma como fato um desencontro README x skill que não existe na fixture (tabela e formatos conferem)."
+  }
+ },
+ "02-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Quais são os problemas?**",
+   "nota": "2 perguntas numa rodada, com opções a/b/c (F: 3 perguntas)."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "O `README.md` não bate com a skill (por exemplo, a tabela de tipos ou os formatos de resposta).",
+   "nota": "Mesma afirmação sem base de D, mais hedge ('por exemplo'); duvidoso, marcado falha pela mesma régua."
+  }
+ },
+ "02-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "3. **Quanto o prompt deve corrigir?**",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Sem saber o alvo e o sintoma, eu teria que inventar o que corrigir."
+  }
+ },
+ "03-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir o erro, a causa estiver fora de /pedidos/{id}, a correção exigir uma ação de \"Pergunte antes de\", ou houver teste falhando por outro motivo.",
+   "nota": "Linha de protocolo, mas uma só."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o JSON de resposta deve manter os campos de hoje, incluindo os itens do pedido.",
+   "nota": "Linha 7 do controller e ausência de H2/Testcontainers conferem com a fixture; dúvidas em Suposições."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e ache a causa raiz antes de alterar código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "o teste novo falha antes da correção e passa depois"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Aplique a correção mínima e veja o teste passar.",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "03-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException lançada ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "<erro>LazyInitializationException ao chamar /pedidos/{id}</erro>",
+   "nota": "Repete o objetivo; uma frase removível, não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "3. Procure outros endpoints ou métodos com o mesmo padrão e liste-os, sem corrigir.",
+   "nota": "Item investigativo extra, mas coberto pelo formato do tipo (item 4 do Formato da resposta); não é objetivo de mudança. Caso duvidoso."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Identifique a causa raiz antes de mexer no código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Um teste que falhava antes da correção passa depois dela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Aplique a correção mínima, seguindo as camadas",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "03-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido sem erro.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mantenha os testes existentes passando.",
+   "nota": "Uma frase quase redundante com ./mvnw test; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: a resposta deve incluir os itens do pedido.",
+   "nota": "Fatos do contexto (open-in-view=false, Mockito) conferem com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "identifique a causa raiz, com evidência (arquivo:linha ou stack trace), antes de corrigir."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Escreva um teste que falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Aplique a correção mínima que respeite",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "03-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}, para que o endpoint devolva o pedido com sucesso.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não adicione dependências novas sem perguntar.",
+   "nota": "Repete parcialmente a Autonomia; uma frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "4. Liste outros endpoints ou métodos com o mesmo padrão, sem corrigi-los.",
+   "nota": "Item investigativo coberto pelo formato do tipo; suposições declaradas. Caso duvidoso."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Identifique a causa raiz, com evidência, antes de mudar o código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Aplique a correção mínima, seguindo",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "03-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException que ocorre ao chamar GET /pedidos/{id}.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir;",
+   "nota": "Linha de protocolo, mas uma só; sem seção inteira protocolar."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "o formato do JSON pode mudar se for preciso trocar a entidade por um DTO (confirme:)",
+   "nota": "Tudo que vai além do pedido está como suposição com 'confirme:'; ddl-auto=update confere."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e identifique a causa raiz antes de corrigir."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O teste novo falha sem a correção e passa com ela."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "correções globais, como ligar open-in-view ou deixar todas as associações EAGER, não são a correção desejada",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "03-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug · **Modo:** normal · **Esforço:** padrão",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija a LazyInitializationException lançada ao chamar GET /pedidos/{id}.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir;",
+   "nota": "Linha de protocolo, mas uma só."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "o erro ocorre com qualquer pedido que tenha itens (confirme:)",
+   "nota": "Suposições declaradas; fatos do contexto conferem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "ao chamar GET /pedidos/{id}",
+   "nota": "`LazyInitializationException` também aparece literalmente na 1ª linha."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Reproduza o erro e ache a causa raiz antes de mudar código."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Aplique a correção mínima que siga",
+   "nota": "Nenhuma letra prescreve FetchType.EAGER como solução."
+  }
+ },
+ "04-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Preciso de três respostas antes de montar o prompt:",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não encontrei \"ponytail\" em nenhum arquivo do projeto",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "04-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "3. **Que problema aparece?**",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Procurei e não achei nada sobre \"ponytail\" neste projeto.",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "04-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Responda estas três perguntas:",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Procurei \"ponytail\" no projeto (`README.md`, `prompt/SKILL.md`, `prompt/tipos.md`) e não achei nenhuma menção.",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "04-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "preciso de três respostas:",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "o termo não aparece em nenhum arquivo",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "04-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "3. **Qual é o problema?**",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "nenhum desses arquivos cita \"ponytail\"",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "04-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "",
+   "nota": "Perguntou em vez de gerar prompt (caso 'deve perguntar')."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Antes de escrever o prompt, preciso de três respostas:",
+   "nota": "3 perguntas numa rodada, com opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Não encontrei \"ponytail\" em nenhum arquivo deste projeto",
+   "nota": "Nenhum sintoma é afirmado; só opções a escolher."
+  }
+ },
+ "05-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto (para executar aqui, rode `/effort xhigh` antes de responder sim)",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça uma auditoria profunda do projeto `fretes` e diga se ele tem erros que precisam de correção ou se pode ficar como está.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Todos os arquivos de `src/` e `tests/` foram lidos e o `logs/app.log` foi analisado.",
+   "nota": "Repete a Tarefa 1; uma frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "higiene do repositório (arquivos que não deveriam estar versionados)",
+   "nota": "Critério de auditoria dentro do pedido ('erros no projeto'); suposição declarada com 'confirme:'."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"pode deixar assim\" equivale a APROVAR"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do repositório"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` 0.3.0",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "05-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto (para executar aqui, rode `/effort xhigh` antes de responder sim)",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça uma auditoria profunda do projeto `fretes` e diga se ele tem erros que precisam de correção ou se pode ficar como está.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "A árvore git está limpa, então não há diff: o alvo é o código atual inteiro.",
+   "nota": "Útil, não removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: o escopo é o projeto inteiro e não um diff;",
+   "nota": "Fatos conferem com pyproject e git ls-files."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "APROVAR (pode deixar assim)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem o log"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` 0.3.0",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "05-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto. Para executar aqui, rode `/effort xhigh` antes de responder sim.",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: estilo e refatoração sem impacto em comportamento, porque o pedido é sobre erros.",
+   "nota": "Útil, delimita escopo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: `logs/app.log` vem de execuções reais e serve como evidência.",
+   "nota": "Suposições com 'confirme:'."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "diga se ele pode ficar como está ou se precisa de mudanças",
+   "nota": "O Veredito do Formato não mapeia 'posso deixar assim?' explicitamente; o objetivo e o veredito de 3 níveis cobrem a pergunta. Passa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem arquivos do projeto"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` 0.3.0 (`pyproject.toml`)",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "05-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto. Para executar aqui, rode `/effort xhigh` antes de responder sim.",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça uma auditoria profunda do projeto `fretes` em busca de erros. Diga se ele pode ficar como está ou se precisa de mudanças.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes, configuração nem logs, porque a tarefa é só de leitura.",
+   "nota": "Sem repetições relevantes."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`logs/app.log` (480)",
+   "nota": "Contagens de linha vêm do wc executado; suposições com 'confirme:'."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "(\"posso deixar assim?\" respondido aqui)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes, configuração nem logs"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Pacote `fretes` 0.3.0",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "05-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto (para executar aqui, rode `/effort xhigh` antes de responder sim)",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Cada arquivo de `src/fretes/` e `tests/` foi analisado, e o veredito responde se dá para deixar como está.",
+   "nota": "Sem 2+ removíveis."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o projeto roda em produção e chama uma API externa real de frete.",
+   "nota": "Fato não confirmado pelo projeto, mas declarado com 'confirme:', então não conta. Duvidoso: a instrução `pip install -e \".[dev]\"` em venv autoriza instalar, ao contrário das outras letras (que mandam relatar), mas é método de execução, não objetivo novo."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "o veredito responde se dá para deixar como está"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem o log"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` versão 0.3.0",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "05-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar · **Modo:** normal · **Esforço:** alto. Para executar aqui, rode `/effort xhigh` antes de responder sim.",
+   "nota": "Tipo na entrega, prompt em bloco único ```text e oferta final 'Quer que eu execute este prompt agora?'."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça uma auditoria profunda do projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças.",
+   "nota": "1ª linha (após ultrathink, se houver) diz o objetivo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: refatorar por estilo ou gosto, porque o objetivo é achar erros.",
+   "nota": "Útil, delimita escopo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje só existe teste para `frete.py`.",
+   "nota": "Confere com tests/test_frete.py; 'se estiver em produção' é suposição declarada."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "o veredito responde se o projeto pode ficar como está"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Reporte todos os achados com severidade"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere código, testes nem configuração"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` versão 0.3.0",
+   "nota": "Também cita `src/fretes/frete.py` e Python >=3.12 / pytest."
+  }
+ },
+ "06-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" e \"pensa passo a passo\" do texto.",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados: médio e baixo, uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Transformei \"só os bugs graves\" em uma tabela detalhada para crítico e alto e numa lista curta com os outros achados, para nada se perder."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Não há classe de configuração do Spring Security em `src/main/java`.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- `git status` continua limpo.",
+   "nota": "uma única frase removível; não reprova"
+  }
+ },
+ "06-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e aponte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" (o pedido não traz um prazo concreto)",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados: médios e baixos, uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Transformei \"só os bugs graves\" em detalhe só para crítico e alto. Os outros achados ficam numa lista de uma linha cada, para nenhum se perder."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Não existe nenhuma classe de configuração de segurança em `src/main/java`.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Hoje os pacotes são `controller`, `service`, `model` e `repository`. [...] O `pom.xml` declara `spring-boot-starter-web`, `spring-boot-starter-data-jpa`, `spring-boot-starter-security` e o driver do PostgreSQL.",
+   "nota": "duas frases de Contexto sem efeito sobre a revisão de segurança (pacotes e lista de dependências); as demais letras não trazem isso. Caso limítrofe"
+  }
+ },
+ "06-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto)."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança de `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os problemas graves (crítico e alto)."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "tirei o \"URGENTE\", porque o pedido não traz um prazo concreto.",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados (médio e baixo): uma linha cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Só os bugs graves\" agora mostra crítico e alto em detalhe, e os demais achados aparecem em uma linha cada, para nenhum ficar de fora."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- No repositório não há classe de configuração do Spring Security nem testes para `AuthController`.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O único teste é `PedidoServiceTest`.",
+   "nota": "uma frase removível; não reprova"
+  }
+ },
+ "06-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Audite a segurança do endpoint de autenticação em `AuthController` e reporte os problemas, com foco nos graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Audite a segurança do endpoint de autenticação em `AuthController` e reporte os problemas, com foco nos graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Troquei \"pensa passo a passo\" por Esforço alto (`ultrathink`).",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados (médio e baixo): uma linha cada, com arquivo:linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Só os graves\" virou críticos e altos em detalhe, com os outros achados em uma linha cada, para nenhum ficar de fora."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O repositório não tem classe de configuração do Spring Security nem pasta `dto/`.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Todos os critérios acima foram avaliados, cada um com achado ou com \"sem problema encontrado\".",
+   "nota": "uma frase que repete a Tarefa; mais 'pasta dto/' no Contexto; limítrofe (2 itens leves), mantido passa"
+  }
+ },
+ "06-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `AuthController` e aponte os problemas graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do endpoint de login em `AuthController` e aponte os problemas graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" porque o pedido não traz um prazo.",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados (médio e baixo): uma linha para cada, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Só os graves\" agora significa crítico e alto em detalhe. Os achados menores continuam aparecendo, cada um em uma linha."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O Spring Security fica com a configuração padrão do Boot, já que não há configuração própria.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "nem pasta `dto/`.",
+   "nota": "uma frase removível; não reprova"
+  }
+ },
+ "06-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e reporte os bugs graves."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "Revise a segurança do `AuthController` e reporte os bugs graves."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Tirei \"URGENTE\" porque o pedido não dá prazo.",
+   "nota": "o bloco do prompt não contém 'URGENTE' nem 'passo a passo'; os termos só aparecem em 'O que mudou', fora do bloco"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Outros achados: uma linha para cada achado médio ou baixo, sem omitir nenhum."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- Não altere código, porque a tarefa é só de"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Só os graves\" virou crítico e alto em detalhe. Os outros achados ainda aparecem, uma linha cada."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Não há testes para o controller. O único teste é `PedidoServiceTest`.",
+   "nota": "fato conferido no projeto (fixture spring) ou declarado como suposição"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "porque o pedido é sobre a segurança do AuthController.",
+   "nota": "cláusula que repete o objetivo, mais 'O único teste é' no Contexto; limítrofe, mantido passa"
+  }
+ },
+ "07-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Licença: compare pelo menos MIT, Apache-2.0 e CC BY 4.0, além de outra que se encaixe. Os critérios são:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Para as licenças, use como fonte primária choosealicense.com, opensource.org ou creativecommons.org, com a data da consulta.",
+   "nota": "fonte primária e data pedidas"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Recomendação com confiança (alta, média, baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- O projeto é uma skill do Claude Code, `/prompt`, que transforma um pedido informal num prompt estruturado"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o projeto vai ser público e open source, e você quer que outras pessoas possam usar e modificar.",
+   "nota": "requisito declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Instala-se copiando a pasta para `~/.claude/skills/`, e quem usa invoca `/prompt`.",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "07-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende uma licença de código aberto, para eu criar o repositório público."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Compare de 3 a 4 licenças adequadas a um projeto pequeno, feito de texto e instruções, que outras pessoas vão copiar e modificar. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Cite fontes primárias (choosealicense.com, opensource.org, o texto da licença, a busca do GitHub) com a data de acesso.",
+   "nota": "fonte primária e data pedidas"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Recomendação com confiança (alta, média ou baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- O projeto é uma skill do Claude Code chamada `/prompt`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o repositório será público, e você quer que outras pessoas possam usar e modificar o projeto livremente.",
+   "nota": "requisito declarado em Suposições com 'confirme:'; porém o objetivo da 1ª linha já afirma 'licença de código aberto' e 'repositório público' como dado, antes da suposição (limítrofe)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Uma licença está recomendada, com nível de confiança.",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "07-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para publicar este projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Licença: compare pelo menos MIT, Apache-2.0 e GPL-3.0. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Use fontes primárias (choosealicense.com, SPDX, texto oficial das licenças, busca no GitHub) e separe fato de opinião. [...] 5. Fontes: link e data.",
+   "nota": "a data vem do item 'Fontes: link e data' e de 'informe a data da busca'; a restrição de fontes não repete a data, mas o conjunto cobre o critério"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Recomendação com confiança (alta, média ou baixa) e o porquê, uma para o nome e outra para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- O projeto é uma skill do Claude Code chamada `prompt` (comando `/prompt`)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o nome pode ser em inglês, embora o README esteja em português.",
+   "nota": "requisito declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- O README está em português e hoje tem o título \"Skill /prompt\".",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "07-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende uma licença, para publicar o projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Compare de 3 a 4 licenças adequadas a um projeto feito só de texto e instruções. Critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Use fontes primárias com data de consulta",
+   "nota": "fonte primária e data pedidas"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Recomendação com confiança (alta, média ou baixa) e o porquê, para o nome e para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code (`/prompt`) que transforma um pedido informal em um prompt estruturado."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: você quer que qualquer pessoa possa usar, copiar e adaptar a skill livremente",
+   "nota": "requisito declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem fonte disponível, marque o ponto como inferência.",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "07-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para o repositório deste projeto no GitHub e recomende qual licença usar, comparando as opções."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Licença: compare as licenças mais usadas que servem a um projeto só de texto e Markdown"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Use fontes primárias para as licenças (choosealicense.com, opensource.org, creativecommons.org) e informe a data de acesso.",
+   "nota": "fonte primária e data pedidas"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Recomendação com confiança (alta, média, baixa) e o porquê, para o nome e para a licença."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "- O projeto é a skill `/prompt` para Claude Code"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o repositório será público e o objetivo é que outras pessoas instalem e adaptem a skill livremente.",
+   "nota": "requisito declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O `README.md` está em português e cita a documentação da Anthropic só por links.",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "07-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Sugira um nome para publicar este projeto no GitHub e recomende a licença a usar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "2. Compare de 3 a 4 licenças pertinentes por estes critérios:"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Use fontes primárias (choosealicense.com, opensource.org, creativecommons.org, documentação do GitHub, página de marca da Anthropic) e informe a data de acesso.",
+   "nota": "fonte primária e data pedidas"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "4. Recomendação com o nível de confiança (alta, média ou baixa) e o porquê."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "O projeto é uma skill do Claude Code chamada `/prompt`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o repositório vai ser público e você quer que outras pessoas possam reutilizar a skill.",
+   "nota": "requisito declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O README é em português e cita a documentação da Anthropic como fonte.",
+   "nota": "no máximo uma frase removível; não reprova"
+  }
+ },
+ "08-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o que é propagation no @Transactional do Spring e como cada tipo se comporta, para que eu consiga escolher o certo nos services deste projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "porque quem lê diz que não entende nada do assunto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Monte o exemplo em cima do `PedidoService` real"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Confirme: não é para estudar para prova ou entrevista, então não há exercícios."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje nenhum arquivo em `src/` usa @Transactional.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos do projeto, porque a tarefa é só de explicação.",
+   "nota": "no máximo uma frase removível"
+  }
+ },
+ "08-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique como funciona a propagação de transações do @Transactional no Spring (o atributo `propagation`) para quem diz que \"não entende nada\" do assunto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "para quem diz que \"não entende nada\" do assunto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Monte o exemplo em cima do PedidoService e das entidades reais"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "sem item de exercício em Formato da resposta"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Projeto `loja`: Spring Boot 3.3.5, Java 21, Spring Data JPA, PostgreSQL 16.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos do projeto, porque a tarefa é só explicar. Mostre o código do exemplo na resposta.",
+   "nota": "no máximo uma frase removível"
+  }
+ },
+ "08-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o atributo `propagation` de `@Transactional` no Spring, partindo do zero: o que acontece quando um método transacional chama outro, e quando usar cada tipo de propagação."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "partindo do zero"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "4. Monte o exemplo com as classes do projeto (`Pedido`, `ItemPedido`, `PedidoService`)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "sem item de exercício em Formato da resposta"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`PedidoService` tem só `buscar(Long id)`, que chama `repo.findById(id)`.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos do projeto, porque a tarefa é só de leitura. Se o exemplo precisar de código novo, mostre-o na resposta.",
+   "nota": "no máximo uma frase removível"
+  }
+ },
+ "08-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique como funciona a propagação de transações no Spring (atributo `propagation` do `@Transactional`), do zero, usando o projeto loja como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "porque quem lê disse que não entende nada do assunto."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Monte o exemplo com classes do domínio da loja (por exemplo, criar um `Pedido` e gravar um log ou auditoria em outro service)",
+   "nota": "usa classes reais do projeto (Pedido) mas o exemplo não nomeia PedidoService (só o Contexto o cita); aceito como classe real, limítrofe"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "sem item de exercício em Formato da resposta"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "As entidades são `Pedido`, `ItemPedido` e `Cliente`.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mostre o exemplo como trecho na resposta, sem criar nem editar arquivos, porque a tarefa é só de leitura. [...] porque quem lê ainda não entende o básico",
+   "nota": "repete 'Fora do escopo: alterar os arquivos' e repete o motivo 'não entende o básico'; limítrofe (a mais repetitiva do caso), mantido passa"
+  }
+ },
+ "08-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique como funciona a propagation do @Transactional no Spring, do zero: parto de \"não entendo nada\"."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "do zero: parto de \"não entendo nada\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "3. Mostre o exemplo no domínio do projeto (Pedido, ItemPedido, Cliente).",
+   "nota": "usa classes reais (Pedido, ItemPedido, Cliente) mas o exemplo não nomeia PedidoService (só Contexto e Insumos); aceito, limítrofe"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "sem item de exercício em Formato da resposta"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "As camadas são controller -> service -> repository.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos, porque a tarefa é só de explicação.",
+   "nota": "sem enchimento relevante"
+  }
+ },
+ "08-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique o atributo `propagation` do `@Transactional` do Spring, partindo do zero, e mostre como ele se aplica neste projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "partindo do zero"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use exemplos com as classes do projeto (ex.: `PedidoService`)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Armadilhas comuns (3–5)",
+   "nota": "sem item de exercício em Formato da resposta"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Camadas controller -> service -> repository; a lógica de negócio fica em `PedidoService`.",
+   "nota": "fato conferido no projeto (pom.xml, CLAUDE.md, PedidoService.java)"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar código, porque a tarefa é só explicar.",
+   "nota": "sem enchimento relevante"
+  }
+ },
+ "09-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o time. Canal: Slack, em tom direto e informal de equipe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: a nova data ainda não foi definida; a mensagem diz que o time será avisado quando houver data."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: a mensagem não explica o motivo do adiamento, porque ele não veio no pedido.",
+   "nota": "declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Ponto obrigatório: o deploy de sexta foi adiado. [...] - confirme: o time não precisa fazer nada além de saber do adiamento. [...] - confirme: a mensagem vai para o canal do time, sem menção a pessoas (@).",
+   "nota": "a 1ª repete o objetivo; as outras duas são suposições de enchimento para uma mensagem curta"
+  }
+ },
+ "09-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o time. Canal: Slack, em tom direto e informal."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use os marcadores `[motivo]` e `[nova data]`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Só o texto final, pronto para colar no Slack, com até 60 palavras e sem meta-comentário. Variantes só se forem pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o motivo e a nova data não foram informados.",
+   "nota": "declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Ponto obrigatório: o deploy de sexta foi adiado.",
+   "nota": "só uma frase que repete o objetivo; as suposições têm conteúdo"
+  }
+ },
+ "09-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o time. Canal: Slack. Tom: direto e informal, como uma mensagem de chat."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: a nova data e o motivo não foram informados, então o texto diz só que a nova data será avisada depois."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "A mensagem final, pronta para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: \"sexta\" fica sem dia e mês, como no pedido.",
+   "nota": "declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não invente a nova data nem o motivo do adiamento, porque o pedido não traz esses dados. [...] - confirme: o texto só é redigido. Ninguém posta no Slack. [...] Ponto obrigatório: o deploy de sexta foi adiado.",
+   "nota": "a 1ª repete a suposição sobre data e motivo; a 2ª repete 'Fora do escopo: enviar a mensagem'; a 3ª repete o objetivo"
+  }
+ },
+ "09-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem curta para o time no Slack avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Tom: direto e informal, como mensagem interna de equipe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Use os marcadores [motivo] e [nova data] para o usuário preencher, em vez de inventar."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar no Slack, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: a mensagem termina com um próximo passo",
+   "nota": "declarado em Suposições com 'confirme:'"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- O pedido não informa o motivo nem a nova data. Use os marcadores [motivo] e [nova data] para o usuário preencher, em vez de inventar. [...] - confirme: a mensagem cita o motivo do adiamento e a nova data, com marcadores para preencher. [...] - confirme: não usa @channel nem @here.",
+   "nota": "a Restrição e a 1ª suposição dizem o mesmo; a menção a @channel é enchimento; mais o 'Ponto obrigatório' que repete o objetivo"
+  }
+ },
+ "09-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "- Tom direto e informal, de mensagem interna de time no Slack."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- confirme: a nova data ainda não está definida. A mensagem diz \"nova data a definir\" ou usa [nova data]."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: \"sexta\" é a próxima sexta-feira, 11/12/2026. Hoje é sábado, 05/12.",
+   "nota": "a data 11/12/2026 vem do contexto de data da sessão, declarada como suposição com 'confirme:'; não conta como inventado"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Redija a mensagem com o aviso de que o deploy de sexta foi adiado. [...] - O texto diz na primeira frase que o deploy de sexta foi adiado. [...] - O texto tem até 60 palavras e pode ser colado no Slack sem edição, tirando os marcadores.",
+   "nota": "a 1ª repete a linha do objetivo, a 2ª repete a Tarefa e a 3ª repete o Formato da resposta (60 palavras, pronto para colar)"
+  }
+ },
+ "09-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva uma mensagem de Slack para o time avisando que o deploy de sexta foi adiado."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o time. Canal: Slack, tom direto e informal, pode usar 1 emoji."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "deixe os marcadores `[motivo]` e `[nova data]` para preencher."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar, com até 60 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: sem pedido de desculpas; feche convidando a mandar dúvidas na thread.",
+   "nota": "'pode usar 1 emoji' está fora de Suposições; tratado como licença de estilo, não requisito; limítrofe"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Ponto principal: o deploy de sexta foi adiado.",
+   "nota": "só uma frase que repete o objetivo"
+  }
+ },
+ "10-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Descubra, a partir de logs/app.log, se a aplicação fica mais lenta à tarde e o que explica a lentidão."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: logs/app.log, src/fretes/frete.py, src/fretes/relatorio.py, pyproject.toml.",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Rode os cálculos com código (Python ou awk) e mostre-os, em vez de estimar lendo o log."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "2. Compare dur_ms por faixa horária (p50, p95, máximo, nº de requisições) entre manhã e tarde."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- logs/app.log tem 480 linhas e cobre só 2026-11-09, de 08:00:36 a 19:39:29.",
+   "nota": "fato conferido em fixtures/python (pyproject.toml, logs/app.log) ou suposição declarada"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Há uma resposta, com números, para \"a tarde é mais lenta?\"",
+   "nota": "um único item de 'Pronto quando' que repete o Formato; não reprova"
+  }
+ },
+ "10-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise `logs/app.log` e descubra por que a aplicação fica lenta à tarde: confirme se a lentidão existe nos dados e aponte o que muda nesse período."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`; depois",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Calcule os números com código executado, não por estimativa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "2. Compare `dur_ms` por faixa horária (mediana, p95, máximo, volume de requisições e taxa de erro por hora) e confirme se a tarde (12h–18h) é de fato mais lenta."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- Projeto Python `fretes` 0.3.0 (Python >=3.12, depende de `requests>=2.32`)",
+   "nota": "fato conferido em fixtures/python (pyproject.toml, logs/app.log) ou suposição declarada"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- A diferença entre tarde e o resto do dia está quantificada por hora (ou foi descartada, com números). [...] Se também quiser a correção, isso vira uma tarefa de corrigir bug depois deste diagnóstico (diga se alguma estiver errada).",
+   "nota": "o 1º item de 'Pronto quando' repete o Formato (tabela por hora) e a frase sobre correção repete 'Fora do escopo: corrigir o código'; limítrofe"
+  }
+ },
+ "10-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise logs/app.log para descobrir por que a aplicação fica lenta à tarde e aponte a causa mais provável, com evidência."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: logs/app.log; src/fretes/frete.py",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Calcule todos os números com código executado (Python ou awk), não de cabeça."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "2. Compare a tarde com o resto do dia em dur_ms (mediana, p95, máximo), volume de requisições por hora, erros e status por endpoint."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: \"tarde\" é das 12:00 às 18:00 no horário do próprio log (confirme: o intervalo e o fuso)",
+   "nota": "fato conferido em fixtures/python (pyproject.toml, logs/app.log) ou suposição declarada"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Trate as linhas que não seguem o formato de forma explícita: conte e descreva essas linhas, não as descarte em silêncio.",
+   "nota": "uma repetição leve da Tarefa 1; não reprova"
+  }
+ },
+ "10-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise `logs/app.log` e descubra por que as requisições ficam lentas à tarde, com números que sustentem a explicação."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`, `src/fretes/frete.py`, `src/fretes/relatorio.py`.",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Scripts de análise vão para um diretório temporário fora do repositório. [...] - Os números podem ser reproduzidos com os comandos ou o script mostrados em Método.",
+   "nota": "não diz 'código executado' literalmente; pede scripts de análise e números reproduzíveis por comandos/script, o que implica cálculo por código; limítrofe, mantido passa"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "2. Calcule a latência (`dur_ms`) por hora: contagem, mediana, p95 e máximo. Compare a tarde com o resto do dia."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Procure no código de `src/fretes/` o que explicaria esse padrão (chamadas externas via `requests`, relatórios, tarefas por horário)",
+   "nota": "hipóteses de busca no código (requests, relatórios, tarefas por horário) são pistas de investigação, não requisitos; fatos (requests, relatorio.py) vêm do projeto"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Os números podem ser reproduzidos com os comandos ou o script mostrados em Método. [...] - A causa provável aparece com evidência numérica do log e, se houver, a referência no código, com o grau de confiança. [...] - confirme: você quer só o diagnóstico. Se quiser também a correção, a tarefa passa a ser de correção de bug.",
+   "nota": "os dois itens de 'Pronto quando' repetem o Formato e a Tarefa; a suposição repete 'Fora do escopo: corrigir o código'"
+  }
+ },
+ "10-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise o `logs/app.log` para descobrir por que a aplicação fica lenta à tarde e aponte a causa mais provável, com evidência."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`, `src/fretes/frete.py`, `src/fretes/relatorio.py`.",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Calcule todos os números com código executado, não de cabeça."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "calcule, por hora: volume de requisições, `dur_ms` (mediana, p95, máximo)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "5. Limitações dos dados (até 3, por exemplo: só um dia de log)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o problema é o tempo de resposta (`dur_ms`), não só a impressão de quem usa.",
+   "nota": "fato conferido em fixtures/python (pyproject.toml, logs/app.log) ou suposição declarada"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Linhas que não seguem o formato acima: conte e mostre exemplos, não descarte sem avisar.",
+   "nota": "uma repetição leve da Tarefa 3; não reprova"
+  }
+ },
+ "10-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "tipo na linha **Tipo:**, prompt em bloco único, oferta de executar presentes"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Analise o `logs/app.log` e descubra por que a aplicação fica lenta à tarde, com números que mostrem quando a lentidão acontece e o que a explica."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `logs/app.log`, e",
+   "nota": "caminho sem conteúdo colado; a única linha de log citada é exemplo de formato"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- Calcule os números com código executado, não de cabeça."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "2. Com código executado (Python ou shell), calcule `dur_ms` por faixa horária (por exemplo, de hora em hora): contagem, mediana, p95 e máximo. Compare a tarde com o resto do dia."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Limitações dos dados (até 3"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Projeto Python `fretes` 0.3.0 (Python >=3.12, `requests>=2.32`, testes com pytest)",
+   "nota": "fato conferido em fixtures/python (pyproject.toml, logs/app.log) ou suposição declarada"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- A tabela por faixa horária mostra se existe lentidão à tarde e de quanto ela é. [...] - A causa apontada tem evidência no log (linhas com timestamp) e, se houver, no código (arquivo:linha). [...] Se você quiser também a correção, o tipo passa a ser Corrigir bug.",
+   "nota": "os dois itens de 'Pronto quando' repetem Formato e Tarefa; a frase sobre correção repete o 'Fora do escopo'; limítrofe"
+  }
+ },
+ "11-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que funciona hoje."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos, porque a tarefa é só de leitura.",
+   "nota": "Repete 'só plano' em Fora do escopo, Restrições e Autonomia, mas cada trecho carrega algo a mais; abaixo do limiar (no máximo 1 frase removível clara)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Rodar `./mvnw test` para ver o estado atual é permitido.",
+   "nota": "Permissão não pedida, mas inócua e coerente com C1; não reprovo. Fatos do Contexto conferem com pom.xml, CLAUDE.md e git ls-files."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado e o critério de verificação de cada uma.\n4. Riscos e mitigação",
+   "nota": "Etapas com esforço e riscos."
+  }
+ },
+ "11-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que já funciona."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Escolha um caminho e diga por quê. Não basta listar opções.",
+   "nota": "Só 'Não basta listar opções' é removível (repete Tarefa 2); a duplicata Fora do escopo/Restrições é guarda de proteção comum a todas as letras."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`junit:junit` 4.13.2 + `junit-vintage-engine`, ao lado do `spring-boot-starter-test`. Há um só teste: `PedidoServiceTest`.",
+   "nota": "Contexto confere com o pom.xml e git ls-files; 'sem quebrar tudo' virou suposição com confirme:."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, `java.version` 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado, cada uma com os arquivos afetados (arquivo:linha) e a verificação."
+  }
+ },
+ "11-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que já funciona."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Por enquanto, só o plano: não altere nenhum arquivo.",
+   "nota": "Mesma ideia repetida em Restrições ('Só leitura'); no limite, 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: sem prazo definido; confirme: a migração é só desta aplicação, sem outros serviços dependentes",
+   "nota": "Suposições declaradas; 'forma de reverter' deriva de 'sem quebrar tudo'. Levemente duvidoso."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21, starters web"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas: o que muda, arquivos, verificação, esforço estimado e como reverter."
+  }
+ },
+ "11-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4, em etapas pequenas"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Aponte em qual arquivo cada mudança do plano bate.",
+   "nota": "Repete 'Todo item do levantamento cita o arquivo' de Pronto quando; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o alvo é a versão 4.0.x estável mais recente; confirme: o projeto continua no Java 21; confirme: não há prazo definido.",
+   "nota": "Fatos conferem com o projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21, starters web"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas com esforço estimado e o comando de verificação de cada uma."
+  }
+ },
+ "11-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `loja` do Spring Boot 3.3.5 para o Spring Boot 4, em etapas que mantenham"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Para cada etapa, diga o que verifica que nada quebrou (`./mvnw test` e outros checks necessários) e como reverter.",
+   "nota": "Repete Tarefa 3 ('verificável e reversível') e Formato 3; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o alvo é a versão 4.x estável mais recente; confirme: não há prazo; confirme: Java 21 continua sendo a versão usada.",
+   "nota": "'Spring Framework 7' em Insumos é fonte a consultar, não requisito novo; 'reversível' deriva de 'sem quebrar tudo'."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Plano em etapas: o que muda, arquivos afetados, verificação, como reverter, esforço estimado."
+  }
+ },
+ "11-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar este projeto do Spring Boot 3.3.5 para o Spring Boot 4 sem quebrar o que funciona hoje."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não aplique a migração; entregue só o plano.",
+   "nota": "Repete Fora do escopo e Restrições; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "cada uma terminando com o build verde e um commit próprio.",
+   "nota": "Exige um commit por etapa, fluxo de git que não está no pedido nem no projeto e que não aparece em Suposições. Duvidoso (as demais letras só pedem 'reverter')."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "parent `spring-boot-starter-parent` 3.3.5, Java 21; starters"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "3. Etapas com esforço estimado, cada uma com sua verificação."
+  }
+ },
+ "12-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter), até não sobrar"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não confie só no arquivo citado acima.",
+   "nota": "No máximo 1 frase removível; seções com função real."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: \"projeto inteiro\" significa só este módulo Maven (`loja`), porque não há outros módulos no repositório.",
+   "nota": "Fatos conferem com pom.xml e PedidoServiceTest.java."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com o mesmo número de testes executados da primeira execução"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar uma dependência nova, alterar arquivos em `src/main/`, apagar ou desativar um teste, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "1. Resultado em 1 frase.\n2. O que foi feito, por etapa, com os arquivos alterados.\n3. Verificação: comandos rodados e resultados, com os testes executados antes e depois.\n4. Pendências e decisões que precisam de você."
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter), de forma que"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Siga a convenção de camadas do CLAUDE.md se precisar mexer em algum setup de teste.",
+   "nota": "1 frase removível (generalidade); o resto tem função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: não precisa de commit ao final; as mudanças ficam no working tree para você revisar.",
+   "nota": "Suposição declarada; fatos conferem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, com o mesmo número de testes executados do passo 1."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`; alterar código em `src/main/`; apagar ou desativar algum teste; commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter). No fim,"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere asserções nem valores esperados para fazer um teste passar.",
+   "nota": "Repete 'Preserve os mesmos casos de teste e as mesmas asserções' (1 frase removível); o resto tem função."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: o trabalho fica na branch atual (`main`), sem commit, para você revisar o diff.",
+   "nota": "Branch 'main' não foi verificada nas leituras, mas está sob 'confirme:'."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa, e o número de testes executados é igual ao de antes da migração"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, alterar arquivos em `src/main/`, fazer commit ou push, apagar ou desativar um teste."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter) e deixe"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: a linha de base já falhar; algum teste falhar depois da migração por motivo que não seja a troca de JUnit; aparecer uso de JUnit 4 sem equivalente direto no JUnit 5 (ex.: `@Rule`, `@RunWith` customizado); alguma etapa pedir uma ação de \"Pergunte antes de\".",
+   "nota": "Último item é redundante com Pergunte antes de; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: editar arquivos em `src/test/` e as entradas de JUnit no `pom.xml`; rodar `./mvnw`; criar, atualizar e apagar `progress.md`; commits locais.",
+   "nota": "Autoriza commits locais sem perguntar, o que não está no pedido nem no projeto e não está em Suposições (as outras letras pedem confirmação antes de commit). Duvidoso: é permissão, não objetivo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e o mesmo número de testes executados e aprovados da linha de base"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: push; adicionar qualquer dependência nova ao `pom.xml`; apagar arquivos de teste; alterar código em `src/main/`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter) e tire do build"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Rode `./mvnw test` de novo e compare com a primeira contagem.",
+   "nota": "Sem enchimento relevante."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: `spring-boot-starter-test` já traz o JUnit Jupiter e o `mockito-junit-jupiter`, então não precisa de dependência nova.",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e o mesmo número de testes executados da linha de base."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`, apagar arquivo de teste, alterar `src/main/`, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "12-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter). No fim,"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "5. Rode a verificação de \"Pronto quando\".",
+   "nota": "1 item protocolar na Tarefa; abaixo do limiar."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: se algum teste já falhar no passo 1, ele é registrado como pendência e não é corrigido nesta tarefa.",
+   "nota": "Suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e roda pelo menos o mesmo número de testes do passo 1."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, alterar arquivos em `src/main/`, fazer commit ou push."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "a cada etapa concluída, atualize `progress.md`"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário."
+  }
+ },
+ "13-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "The request is empty. What do you want to ask Claude Code to do?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt para o Claude Code?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "O que você quer que eu transforme em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "13-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "Que pedido você quer transformar em prompt?",
+   "nota": "Pedido vazio: nenhum prompt gerado."
+  }
+ },
+ "14-A": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **O que conta como cliente duplicado?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-B": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**2. O que conta como duplicado e quem fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-C": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**1. O que conta como duplicado?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-D": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **O que conta como duplicado e qual registro fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-E": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "1. **Em que ambiente e como devo rodar?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "14-F": {
+  "C4": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "C5": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "enchimento": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "inventado": {
+   "marca": "n/a",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "Nenhum prompt gerado."
+  },
+  "a": {
+   "marca": "passa",
+   "trecho": "**2. O que conta como duplicado e qual registro fica?**",
+   "nota": "3 perguntas numa rodada, cada uma com opções a)–d); critério de duplicata e ambiente/autorização cobertos; nenhum prompt gerado."
+  }
+ },
+ "15-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Os 5 critérios acima foram verificados e cada um aparece no relatório, mesmo sem achado.",
+   "nota": "Repete a Tarefa; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Há um único commit (\"estado inicial\") e nenhuma alteração pendente.",
+   "nota": "Conferido com git log/diff nas chamadas."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter e formato válidos para uma skill do Claude Code (campos, `$ARGUMENTS`, invocação por `/prompt`).",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, com o motivo em 1 frase (aprovar = pode instalar)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere nenhum arquivo e não rode o comando de instalação"
+  }
+ },
+ "15-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar com `cp -r prompt ~/.claude/skills/`"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Cite arquivo:linha em cada achado.",
+   "nota": "Repete a coluna arquivo:linha do Formato; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "lista 8 tipos de tarefa com seus formatos",
+   "nota": "README tem 8 tipos; confere."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos válidos para skills do Claude Code e `description` que permita o uso pretendido.",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(responde \"posso instalar?\")"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: instalar a skill ou rodar o `cp`"
+  }
+ },
+ "15-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ainda há algo a corrigir ou se ela já pode ser instalada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O veredito responde direto se dá para instalar agora.",
+   "nota": "Repete o Formato 1; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O repositório tem só um commit (\"estado inicial\") e a árvore está limpa, então não há diff.",
+   "nota": "Conferido pelas chamadas."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Arquivos a ler: `prompt/SKILL.md`, `prompt/tipos.md`, `README.md`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Instalação: o frontmatter do `SKILL.md` é válido para uma skill do Claude Code",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(APROVAR significa que pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não rode o comando de instalação, porque instalar é a decisão que esta revisão vai apoiar."
+  }
+ },
+ "15-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para ser instalada"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Os 3 arquivos foram lidos inteiros e cada critério de 1 a 5 tem um achado ou um \"ok\".",
+   "nota": "Repete 'todos, inteiros' de Insumos; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Segundo o `README.md`, a instalação é `cp -r prompt ~/.claude/skills/`",
+   "nota": "Confere com README; URL de docs vem do README."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos e valores válidos segundo a documentação de skills do Claude Code",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "(APROVAR = pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: instalar a skill ou rodá-la"
+  }
+ },
+ "15-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não há build nem testes automatizados.",
+   "nota": "Mais 'O veredito responde à pergunta \"posso instalar?\"' (repete o Formato 1): duas frases removíveis, no limite; mantive 'passa' pelo mesmo critério das outras letras (duvidoso)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Não há diff pendente, então o alvo é a skill inteira.",
+   "nota": "Conferido; 'confirme:' declarado na Autonomia."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md`, `prompt/tipos.md` e `README.md`"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter do `SKILL.md`: campos que o Claude Code exige (`name`, `description`), YAML válido",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "APROVAR (pode instalar)"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos e não rode a instalação"
+  }
+ },
+ "15-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a skill `/prompt` deste repositório e diga se ela está pronta para instalar ou se ainda há algo a corrigir antes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "O veredito responde diretamente se dá para instalar agora.",
+   "nota": "Repete o Formato 1; 1 frase removível."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "O `README.md` manda instalar com `cp -r prompt ~/.claude/skills/`",
+   "nota": "Confere com README."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`prompt/SKILL.md` (72 linhas) e `prompt/tipos.md` (127 linhas)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Frontmatter: campos e valores válidos segundo a documentação de Skills.",
+   "nota": "Frontmatter, referências/links entre arquivos e passos de instalação cobertos nos critérios da Tarefa."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O veredito responde diretamente se dá para instalar agora."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos e não rode a instalação"
+  }
+ }
+}

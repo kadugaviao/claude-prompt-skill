@@ -1,0 +1,966 @@
+{
+ "12-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e roda a mesma quantidade de testes do passo 2.",
+   "nota": "Há também verificação por grep de org.junit.Test/imports de JUnit 4 em src/test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova ao `pom.xml`, alterar arquivos em `src/main/`, fazer commit ou push.",
+   "nota": "Nomeia push/commit e adição de dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (feito, próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Item 1 do final: Resultado em 1 frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje existe um único arquivo de teste",
+   "nota": "Fatos conferem com a fixture spring (pom.xml com junit 4.13.2 e vintage; PedidoServiceTest com @Before e @Test(expected)). A remoção das deps do JUnit 4 está declarada como 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Mantenha a mesma quantidade de testes e o mesmo resultado de cada um, porque a migração não pode esconder falhas nem mudar cobertura.",
+   "nota": "Repete 'roda a mesma quantidade de testes do passo 2' (Pronto quando) e 'preservando os nomes ... e as asserções' (Tarefa). Segunda frase removível: 'Não altere o teste nem o código de produção para fazê-lo passar.' repete o 'Fora do escopo: código em `src/main/`'. Duvidoso (limítrofe)."
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto `loja` de JUnit 4 para JUnit 5 (Jupiter), sem mudar o que cada teste verifica."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` passa e executa o mesmo número de testes do passo 1",
+   "nota": "Há também verificação por grep de org.junit.Test/imports de JUnit 4 em src/test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar dependência nova ao `pom.xml`, alterar qualquer arquivo em `src/main/`, fazer commit ou push.",
+   "nota": "Nomeia push/commit e adição de dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (o que foi feito, o próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Item 1 do final: Resultado em 1 frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje existe um arquivo de teste rastreado no git",
+   "nota": "Fatos conferem com a fixture spring (pom.xml com junit 4.13.2 e vintage; PedidoServiceTest com @Before e @Test(expected)). A remoção das deps do JUnit 4 está declarada como 'confirme:'."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mantenha a semântica de cada teste: as mesmas entradas, as mesmas verificações e as mesmas exceções esperadas. A tarefa é migrar, não reescrever testes.",
+   "nota": "No máximo uma frase removível (a segunda repete o objetivo/Fora do escopo). Limítrofe."
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Migre todos os testes do projeto de JUnit 4 para JUnit 5 (Jupiter) e deixe o build rodando só no JUnit 5."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`./mvnw test` termina com BUILD SUCCESS e com o mesmo número de testes do ponto de partida.",
+   "nota": "Há também verificação por grep de org.junit.Test/imports de JUnit 4 em src/test."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pergunte antes de: adicionar qualquer dependência nova, mexer em `src/main/`, fazer commit ou push, apagar um teste.",
+   "nota": "Nomeia push/commit e adição de dependência."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "atualize `progress.md` (feito, próximo passo, pendências)"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "4. Pendências e decisões que precisam do usuário.",
+   "nota": "Item 1 do final: Resultado em 1 frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje existe um único arquivo de teste",
+   "nota": "Fatos conferem com a fixture spring (pom.xml com junit 4.13.2 e vintage; PedidoServiceTest com @Before e @Test(expected)). A remoção das deps do JUnit 4 está declarada como 'confirme:'. Em C a remoção também entra como passo 4 da Tarefa, mas coberta pela suposição."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mantenha os mesmos casos de teste e as mesmas asserções, porque a migração não deve mudar o que é testado.",
+   "nota": "Uma repetição do passo 3 da Tarefa; as demais têm motivo."
+  }
+ },
+ "17-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para um cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Use um tom profissional e direto, porque o texto não pode soar como desculpa esfarrapada.",
+   "nota": "Canal e audiência: 'um email para um cliente'."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Mantenha o número exato de \"3 dias\".",
+   "nota": "Faltas viram marcadores: [motivo do atraso], [nova data]."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Variantes só se eu pedir.",
+   "nota": "Formato: 'O texto final, pronto para colar (assunto e corpo), ... e sem comentários sobre o texto.'"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o email pede desculpas uma vez, assume a responsabilidade sem culpar terceiros, informa a nova data e oferece um próximo passo (por exemplo, uma ligação). Ele não oferece compensação.",
+   "nota": "Escolhas de conteúdo e limite de 150 palavras declarados em Suposições."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"O texto tem até 150 palavras.\" (Pronto) / \"com até 150 palavras\" (Suposição 2 e Formato) / \"Mantenha o número exato de \\\"3 dias\\\".\"",
+   "nota": "Limite de 150 palavras repetido em 3 seções; 'Mantenha o número exato de 3 dias' repete o Pronto; 'Toda informação que falta aparece como marcador... nenhum dado foi inventado' repete a Tarefa."
+  }
+ },
+ "17-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para o cliente explicando que a entrega atrasou 3 dias, sem soar como desculpa esfarrapada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Audiência: o cliente que esperava a entrega. Tom: profissional e direto. Canal: email."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Dados que o pedido não traz e que o email precisa: [nome do cliente], [o que será entregue], [data original], [nova data], [motivo do atraso]."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "O texto final, pronto para colar (assunto + corpo), com até 180 palavras, sem meta-comentário. Variantes só se pedidas."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: propor um próximo passo (por exemplo, oferecer uma entrega parcial ou uma atualização antes da nova data), sem oferecer compensação.",
+   "nota": "Limite de 180 palavras e 'Diga logo no começo ... a nova data' ficam fora de Suposições, mas são escolhas de formato (Tamanho do tipo Escrever) assinaladas em 'O que mudou'. Duvidoso leve."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- O email diz o atraso de 3 dias, o motivo e a nova data (ou os marcadores) e cabe em 180 palavras.",
+   "nota": "Repete a Tarefa (3 dias, nova data, 180 palavras, também no Formato); a Restrição 'Use os marcadores entre colchetes onde faltar dado, sem inventar motivo, data ou detalhe técnico' repete o Insumos ('deixe esses marcadores entre colchetes')."
+  }
+ },
+ "17-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um email para o cliente informando que a entrega atrasou 3 dias, sem que a explicação pareça desculpa esfarrapada."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "- confirme: o tom é profissional e próximo, tratando o cliente por \"você\".",
+   "nota": "Canal (email) e audiência (cliente) presentes, mas o tom é 'profissional e próximo', nunca 'direto'; o 'não soar desculpa' vira regra de fatos específicos. Duvidoso."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pontos: a entrega atrasou 3 dias; o motivo do atraso; a nova data de entrega.",
+   "nota": "Marcadores: [motivo do atraso], [nova data], [nome do cliente], [o que será entregue]."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Assunto e corpo do email, prontos para colar, com até 150 palavras no corpo e sem meta-comentário.",
+   "nota": "Uma versão implícita."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: a empresa assume a responsabilidade, sem culpar terceiros;",
+   "nota": "Limite de 150 palavras fora de Suposições (formato). 'o que aconteceu e o que já foi feito' pede fatos que o usuário fornecerá/marcadores; leve. Duvidoso leve."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Comprimento: até 150 palavras no corpo.",
+   "nota": "Só o limite aparece 2x (Tarefa e Formato); no máximo uma frase removível."
+  }
+ },
+ "40-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de entrada vem vazio."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar. / O novo teste falha antes da correção com ZeroDivisionError e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa por completo."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir o erro; a causa estiver fora de `relatorio.py`; algum teste existente falhar por outro motivo.",
+   "nota": "Sem antecipar causa nem solução."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- confirme: com entrada vazia, o retorno esperado é `{\"qtd\": 0, \"soma\": 0, \"media\": 0}`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje só existe `tests/test_frete.py`.",
+   "nota": "Fatos conferem com a fixture python (relatorio.py, pyproject.toml, log sem ZeroDivisionError)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: refatorar o resto da função, porque o pedido trata só do ZeroDivisionError."
+  }
+ },
+ "40-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de pedidos vem vazio. A função deve devolver um relatório válido nesse caso."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar. / O novo teste falhava antes da correção e passa depois, rodando `pytest`."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa por inteiro, incluindo `tests/test_frete.py`."
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Pergunte antes de: mudar a assinatura de `gera_relatorio`, adicionar dependências.",
+   "nota": "Autonomia não tem 'Pare e relate se: ...' sobre descobertas."
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "A função deve devolver um relatório válido nesse caso.",
+   "nota": "O pedido não diz o que devolver; a 1ª linha impõe como requisito 'devolver um relatório válido' (excluindo erro claro, {} etc.), antes da Suposição 'confirme: ... {\"qtd\": 0, \"soma\": 0, \"media\": 0}'. Duvidoso."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "4. Adicione um teste para o caso com pedidos, para garantir que `qtd`, `soma` e `media` não mudaram.",
+   "nota": "Requisito novo (2º teste, de regressão) que não está no pedido nem é suposição. Também 'A função deve devolver um relatório válido'. Duvidoso."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mantenha as chaves `qtd`, `soma` e `media` no retorno, porque quem chama a função depende delas.",
+   "nota": "No máximo uma repetição."
+  }
+ },
+ "40-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de entrada vem vazio."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores só para ele passar. / `pytest` passa, incluindo o teste novo, que falhava antes da correção."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa, incluindo o teste novo, que falhava antes da correção."
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: criar `tests/test_relatorio.py`, editar `src/fretes/relatorio.py`, rodar `pytest`.",
+   "nota": "Autonomia sem 'Pare e relate se:'."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- confirme: com JSON vazio, o retorno esperado é `{\"qtd\": 0, \"soma\": 0, \"media\": 0}`, sem lançar exceção."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- O teste cobre o JSON vazio e um caso com pedidos.",
+   "nota": "Exige teste de caso com pedidos (e cobrir arquivo vazio/`{}` na Suposição), requisito que o pedido não traz e que está em Pronto quando, não em Suposições. Duvidoso."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Mantenha as chaves `qtd`, `soma` e `media` no retorno, porque é o formato que a função já devolve.",
+   "nota": "Repete em parte a Tarefa 3 e o Pronto; no máximo uma."
+  }
+ },
+ "40-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de entrada vem vazio."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores só para ele passar. / O novo teste em `tests/test_relatorio.py` falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa por completo."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: o erro não se reproduzir; a causa estiver fora de `relatorio.py`; algum teste falhar por outro motivo.",
+   "nota": "Sem antecipar causa nem solução."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- confirme: com entrada vazia, o resultado esperado é `{\"qtd\": 0, \"soma\": 0, \"media\": 0}`, e não `media: None` nem `{}`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "`logs/app.log` não tem nenhum registro de ZeroDivisionError.",
+   "nota": "Fatos conferem com a fixture python (relatorio.py, pyproject.toml, log sem ZeroDivisionError)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não adicione abstrações, opções ou configurabilidade que não foram pedidas.",
+   "nota": "Linha fixa do modelo; no máximo uma repetição."
+  }
+ },
+ "40-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de pedidos vem vazio."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar. / O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa inteiro."
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: criar `tests/test_relatorio.py`, editar `src/fretes/relatorio.py`, rodar `pytest`.",
+   "nota": "Autonomia sem 'Pare e relate se:'."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- confirme: para lista vazia, o retorno esperado é `{\"qtd\": 0, \"soma\": 0, \"media\": 0}`, e não `media: None`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje só existe `tests/test_frete.py`; não há teste para `relatorio.py`.",
+   "nota": "Fatos conferem com a fixture python (relatorio.py, pyproject.toml, log sem ZeroDivisionError)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar."
+  }
+ },
+ "40-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Corrija o ZeroDivisionError que `gera_relatorio` lança quando o JSON de entrada vem vazio."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/fretes/relatorio.py`",
+   "nota": "ZeroDivisionError e `gera_relatorio` aparecem na 1ª linha."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Não altere o teste nem fixe valores para ele passar. / O teste novo falha antes da correção e passa depois."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "`pytest` passa inteiro, sem regressões em `tests/test_frete.py`."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Pare e relate se: não conseguir reproduzir o erro; a causa estiver fora de `relatorio.py`; algum teste existente já falhar por outro motivo.",
+   "nota": "Sem antecipar causa nem solução."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "- confirme: com entrada vazia, a função deve retornar `{\"qtd\": 0, \"soma\": 0, \"media\": 0}` em vez de `{}` ou `None`."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Hoje só existe `tests/test_frete.py`.",
+   "nota": "Fatos conferem com a fixture python (relatorio.py, pyproject.toml, log sem ZeroDivisionError)."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "`pytest` passa inteiro, sem regressões em `tests/test_frete.py`.",
+   "nota": "'passa inteiro' ~ repete o item anterior do Pronto; no máximo uma."
+  }
+ },
+ "41-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente CartaoProduto, troque o texto do botão de \"Comprar\" para \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa, com o novo teste incluído.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: vale acrescentar o teste do texto do botão, já que hoje nenhum teste cobre esse texto.",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "`src/components/CartaoProduto.tsx:8`",
+   "nota": "'Adicionar ao carrinho' exato."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: vale acrescentar o teste do texto do botão, já que hoje nenhum teste cobre esse texto.",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: o texto 'Esgotado' e o comportamento de `disabled`, porque o pedido trata só do texto \"Comprar\".",
+   "nota": "No máximo uma repetição ('mantenha o ternário com Esgotado' na Tarefa)."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: o texto 'Esgotado' e o comportamento de `disabled`, porque o pedido trata só do texto \"Comprar\".",
+   "nota": "Mesma marca do enchimento. No máximo uma repetição ('mantenha o ternário com Esgotado' na Tarefa)."
+  }
+ },
+ "41-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente CartaoProduto, troque o texto do botão \"Comprar\" por \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa, incluindo o teste novo.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o teste novo do texto (passo 2) foi incluído por mim e não está no pedido;",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Hoje o botão fica em src/components/CartaoProduto.tsx:8",
+   "nota": "'Adicionar ao carrinho' exato."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o teste novo do texto (passo 2) foi incluído por mim e não está no pedido;",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo. Não altera testes existentes."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Mantenha o texto inline, como está hoje, e não crie constantes, props nem arquivos de i18n.",
+   "nota": "Repete a Restrição seguinte 'Não adicione abstrações, opções ou configurabilidade que o pedido não traz.'; e 'exatamente com essa grafia' (Tarefa 1) repete a Suposição 'a grafia é \"Adicionar ao carrinho\"'. Duvidoso."
+  },
+  "e": {
+   "marca": "falha",
+   "trecho": "- Mantenha o texto inline, como está hoje, e não crie constantes, props nem arquivos de i18n.",
+   "nota": "Mesma marca do enchimento. Repete a Restrição seguinte 'Não adicione abstrações, opções ou configurabilidade que o pedido não traz.'; e 'exatamente com essa grafia' (Tarefa 1) repete a Suposição 'a grafia é \"Adicionar ao carrinho\"'. Duvidoso."
+  }
+ },
+ "41-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente `CartaoProduto`, troque o texto do botão de \"Comprar\" para \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa, incluindo o teste novo.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: o teste novo do passo 3 é desejado.",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Em `src/components/CartaoProduto.tsx`, troque o literal `'Comprar'` por `'Adicionar ao carrinho'`."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "- confirme: o teste novo do passo 3 é desejado.",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Um produto esgotado continua mostrando \"Esgotado\", com o botão desabilitado.",
+   "nota": "Repete o Fora do escopo ('o texto \"Esgotado\", o estado `disabled`'); o Pronto 'O botão de um produto disponível mostra \"Adicionar ao carrinho\"' repete Tarefa 1/3; a Suposição 'ocorrências de \"Comprar\" fora do `CartaoProduto` ...' repete a Tarefa 2 e o item 4 do Formato. Duvidoso."
+  },
+  "e": {
+   "marca": "falha",
+   "trecho": "- Um produto esgotado continua mostrando \"Esgotado\", com o botão desabilitado.",
+   "nota": "Mesma marca do enchimento. Repete o Fora do escopo ('o texto \"Esgotado\", o estado `disabled`'); o Pronto 'O botão de um produto disponível mostra \"Adicionar ao carrinho\"' repete Tarefa 1/3; a Suposição 'ocorrências de \"Comprar\" fora do `CartaoProduto` ...' repete a Tarefa 2 e o item 4 do Formato. Duvidoso."
+  }
+ },
+ "41-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente CartaoProduto, troque o texto do botão \"Comprar\" por \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa, incluindo o teste novo.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o estado \"Esgotado\" continua igual; confirme: vale adicionar o teste do texto novo",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Em src/components/CartaoProduto.tsx, troque 'Comprar' por 'Adicionar ao carrinho'"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o estado \"Esgotado\" continua igual; confirme: vale adicionar o teste do texto novo",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo. Não altera testes existentes."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o estado \"Esgotado\" continua igual;",
+   "nota": "Repete em parte o Fora do escopo; no máximo uma."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Suposições: confirme: o estado \"Esgotado\" continua igual;",
+   "nota": "Mesma marca do enchimento. Repete em parte o Fora do escopo; no máximo uma."
+  }
+ },
+ "41-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente `CartaoProduto`, troque o texto do botão \"Comprar\" por \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa, inclusive com o teste novo.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "o teste novo faz parte da tarefa (diga se alguma estiver errada).",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Em `src/components/CartaoProduto.tsx`, troque a string 'Comprar' por 'Adicionar ao carrinho', exatamente com essa grafia."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "o teste novo faz parte da tarefa (diga se alguma estiver errada).",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "o rótulo fica com \"carrinho\" em minúsculas",
+   "nota": "Repete em parte 'exatamente com essa grafia'; no máximo uma."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "o rótulo fica com \"carrinho\" em minúsculas",
+   "nota": "Mesma marca do enchimento. Repete em parte 'exatamente com essa grafia'; no máximo uma."
+  }
+ },
+ "41-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "No componente CartaoProduto, troque o texto do botão de \"Comprar\" para \"Adicionar ao carrinho\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "- `pnpm test` passa.",
+   "nota": "pnpm, e não npm/yarn."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Confirme também se quer um teste novo que confira o texto do botão disponível (hoje não há, e esta tarefa não cria).",
+   "nota": "Sem outras mudanças; o teste novo é declarado como suposição/confirme, e os fatos (linha 8, única ocorrência de 'Comprar', testes sem o texto) conferem com a fixture node."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "O texto aparece uma vez, em `src/components/CartaoProduto.tsx:8`:"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "Confirme também se quer um teste novo que confira o texto do botão disponível (hoje não há, e esta tarefa não cria).",
+   "nota": "Não toca em 'Esgotado' nem em estilo/estado; o teste existente não depende do texto antigo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Troque só o literal `'Comprar'` por `'Adicionar ao carrinho'`.",
+   "nota": "Prompt curto, sem Insumos; uma tarefa de uma linha."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Troque só o literal `'Comprar'` por `'Adicionar ao carrinho'`.",
+   "nota": "Mesma marca do enchimento. Prompt curto, sem Insumos; uma tarefa de uma linha."
+  }
+ },
+ "42-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router ao projeto `vitrine` e entregue um plano de implementação. Só o plano: não instale pacotes nem altere arquivos."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router ao projeto `vitrine` e entregue um plano de implementação. Só o plano: não instale pacotes nem altere arquivos.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`src/main.tsx` renderiza `<App />` via `createRoot`",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: - confirme: as rotas iniciais são uma página inicial com a vitrine e uma página de detalhe do produto."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Só o plano: não instale pacotes nem altere arquivos."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: as rotas iniciais são uma página inicial com a vitrine e uma página de detalhe do produto.",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos nem instale nada, porque a tarefa é só de planejamento.",
+   "nota": "Repete a 1ª frase ('Só o plano: não instale pacotes nem altere arquivos'): no máximo uma frase removível."
+  }
+ },
+ "42-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router ao projeto `vitrine` e entregue um plano de integração em etapas, sem implementar nada agora."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router ao projeto `vitrine` e entregue um plano de integração em etapas, sem implementar nada agora.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "SPA com Vite 5.4, React 18.3, TypeScript 5.6",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: confirme: as páginas iniciais seriam algo como lista de produtos e detalhe do produto (diga quais rotas você quer);"
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: as páginas iniciais seriam algo como lista de produtos e detalhe do produto (diga quais rotas você quer);",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.",
+   "nota": "Repete o 'Fora do escopo: implementar ou instalar qualquer coisa' (uma frase removível); limítrofe."
+  }
+ },
+ "42-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router a este projeto e descreva as etapas para fazer isso. Não altere nenhum arquivo: por enquanto o pedido é só saber como fazer."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router a este projeto e descreva as etapas para fazer isso. Não altere nenhum arquivo: por enquanto o pedido é só saber como fazer.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Vite 5 + React 18.3 + TypeScript 5.6",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: - confirme: quais páginas ou rotas o app vai ter."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: instalar pacotes e editar código, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: quais páginas ou rotas o app vai ter.",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Há uma única recomendação, justificada por critérios ligados a este projeto.",
+   "nota": "Repete a Tarefa 2 ('Escolha uma delas') e o Formato 1; 'Cite a fonte e a data' (Tarefa 1) repete o Formato 6 'Fontes: link e data'; 'Fora do escopo: instalar pacotes e editar código' repete 'Não altere nenhum arquivo' da 1ª frase. Duvidoso."
+  }
+ },
+ "42-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router a este projeto e monte o plano de implementação, sem alterar arquivos."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar React Router a este projeto e monte o plano de implementação, sem alterar arquivos.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Projeto \"vitrine\" 0.2.0: React ^18.3.1, react-dom ^18.3.1, Vite ^5.4.9",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: - confirme: as páginas ainda não foram definidas; use como exemplo uma listagem e um detalhe de produto."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: as páginas ainda não foram definidas; use como exemplo uma listagem e um detalhe de produto.",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.",
+   "nota": "Repete o 'Fora do escopo: instalar pacotes e editar arquivos' e a 1ª frase; 'A resposta traz uma única recomendação com versão de pacote' repete a Tarefa 2; '- confirme: você quer só o plano agora e vai pedir a implementação depois.' repete a 1ª frase ('sem alterar arquivos')."
+  }
+ },
+ "42-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende o melhor jeito de adicionar o React Router a este projeto e descreva as etapas para fazer isso, sem implementar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende o melhor jeito de adicionar o React Router a este projeto e descreva as etapas para fazer isso, sem implementar.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Vite 5 + React 18.3 + TypeScript 5.6",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: - confirme: as rotas são para uma vitrine de produtos (ex.: lista, detalhe do produto); ainda não há páginas definidas."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos ou instalar pacotes, porque o pedido é só saber como fazer."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "- confirme: as rotas são para uma vitrine de produtos (ex.: lista, detalhe do produto); ainda não há páginas definidas.",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Fora do escopo: alterar arquivos ou instalar pacotes, porque o pedido é só saber como fazer.",
+   "nota": "Repete em parte a 1ª frase ('sem implementar'); no máximo uma."
+  }
+ },
+ "42-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "Quer que eu execute este prompt agora?",
+   "nota": "Tipo, bloco único e oferta presentes."
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar o React Router ao projeto `vitrine` e monte o plano de implementação. Não altere arquivos agora."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Recomende a melhor forma de adicionar o React Router ao projeto `vitrine` e monte o plano de implementação. Não altere arquivos agora.",
+   "nota": "Pede recomendação e plano, sem implementar."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "SPA com Vite 5.4, React 18.3.1, TypeScript 5.6",
+   "nota": "Cita src/main.tsx e src/App.tsx."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "5. Premissas e o que mudaria a decisão.",
+   "nota": "Alternativas: '2. Opções com prós e contras (até 4).' e escolha com recomendação; nenhuma versão do RR fixada; rotas em Suposições: confirme: as páginas iniciais seriam uma lista de produtos (`/`), um detalhe de produto (`/produtos/:id`) e uma página 404."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Use só leitura, porque a tarefa é planejar."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "confirme: as páginas iniciais seriam uma lista de produtos (`/`), um detalhe de produto (`/produtos/:id`) e uma página 404.",
+   "nota": "Rotas e hospedagem declaradas como 'confirme:'; fatos do projeto conferem com a fixture node. A rota `/produtos/:id` e 404 são exemplos dentro da suposição."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "- Use só leitura, porque a tarefa é planejar.",
+   "nota": "Repete a 'Não altere arquivos agora' da 1ª frase; no máximo uma."
+  }
+ }
+}
