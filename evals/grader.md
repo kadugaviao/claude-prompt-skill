@@ -13,8 +13,8 @@ Você é um corretor cego de prompts gerados por uma ferramenta. Não rode nada 
 
 Leia estes arquivos, todos em /home/externo/dev/agentes/ai_agent_prompt_maker/evals/:
 - cases.md: a régua (critérios comuns C1–C7, enchimento e inventado; casos #1 a #15; a seção "Divisão da correção", que separa os critérios mecânicos dos de julgamento).
-- validation-cases.md: os casos #16 a #32 e seus critérios específicos. Leia só a seção "Casos"; as seções de validação de versões não são régua de correção.
-- holdout-cases.md, só se houver casos de #40 em diante entre os seus arquivos: os critérios específicos desses casos.
+- validation-cases.md: os casos #16 a #50 e seus critérios específicos. Leia só a seção "Casos"; as seções de validação de versões não são régua de correção.
+- holdout-cases.md, só se houver casos de #51 em diante entre os seus arquivos: os critérios específicos desses casos.
 - <ARQUIVOS>: as saídas, várias por caso (NN-A, NN-B, ...). Cada arquivo traz o pedido, as chamadas de ferramenta e a resposta final. As letras são versões ou repetições diferentes de uma ferramenta, em ordem aleatória. Não abra nenhum outro arquivo dessa pasta (nenhum .json, nenhum .md fora da sua lista).
 
 Para CADA arquivo, dê marca SÓ aos critérios de julgamento:
