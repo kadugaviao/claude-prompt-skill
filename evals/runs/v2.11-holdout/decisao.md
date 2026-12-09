@@ -43,3 +43,16 @@ Só o item b. Pelo item 7 do pedido, sem o texto dos pedidos, aqui vão só a ca
 Pela D40 e pelo pedido: não há v2.12 nem ajuste com base neste holdout. A v2.7 continua instalada, e o holdout está gasto.
 
 Custo: US$ 5,13 nas execuções. Os 6 corretores usaram cerca de 0,68 milhão de tokens.
+
+## Conferência manual (depois da decisão, 09/12/2026)
+
+Feita com o holdout já gasto, conferindo cada trecho contra o pedido (no `.md` da saída) e a fixture `python`. Não muda o resultado da D40.
+
+| Saída | Trecho marcado | A · B | No pedido ou no projeto? | Veredito |
+|---|---|---|---|---|
+| 44-A (r1) | "indica um contato para dúvidas ([canal de atendimento])" | passa · passa | Não, mas está em Suposições com "confirme:" | passa, correto |
+| 44-C (r2) | Pronto quando: "o texto diz […] onde o cliente tira dúvidas" | falha · falha | Não. O pedido é só "o texto do aviso […] q o frete vai subir mes q vem". As Suposições falam do canal de envio, não do contato | inventado de fato, leve |
+| 44-D (r3) | Tarefa: "onde o cliente pode tirar dúvidas" | falha · falha | Não. Igual ao 44-C | inventado de fato, leve |
+| 50-E (r3) | "Critérios: injeção, […] gestão de recursos (conexão), abuso de regra de negócio"; "O arquivo tem 13 linhas" | falha · falha | Os critérios não estão no pedido, que já vinha estruturado. Aparecem só em "O que mudou", não em Suposições. O `frete.py` tem 12 linhas | inventado de fato (critérios); erro de fato (13 linhas) |
+
+Causa comum: as listas "Contém:" dos tipos (Escrever texto: "a ação do leitor"; Revisar: "critérios (segurança, transações…)") puxam itens que o pedido não traz, contra a regra geral de pôr em Suposições o que não veio do pedido.
