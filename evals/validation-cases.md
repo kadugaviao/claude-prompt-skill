@@ -416,3 +416,14 @@ Os itens a–d saem do `compare.py d40 <pasta-cego> <nova> v27 <referência das 
 **Holdout da v2.11** (#40–#44 e #46–#50): roda uma vez, com a v2.11 (`../skills/prompt`) e a v2.7 (`tmp/skill-v2.7`) em 3 repetições cada, mais as âncoras. Primeiro roda o `check.py --tsv holdout-cases.tsv`, e a correção só começa depois que todas as execuções terminam. Ninguém além do `run.py`, do `check.py` e dos corretores lê os pedidos (`holdout-cases.*` e os `.md` das saídas).
 
 **Paradas:** pare se a concordância nas falhas de "inventado", depois do `grader.md` novo, ficar abaixo de 8/18 (44%), o valor da v2.11 medido na etapa 1. Pare também se o holdout reprovar: nesse caso, não há v2.12 nem ajuste com base nele.
+
+## v2.12, iteração 1 (informativa; escrita em 09/12/2026, antes de rodar)
+
+Mudança única: as listas dos tipos passam de "Contém:" para "Considere:", e uma regra geral diz que o dado da tarefa que o pedido e as leituras não trazem vai em Suposições. Saem os remendos específicos: a frase de estratégia do Escrever texto, o `<N> palavras` do modelo dele e a linha "só os graves" do Revisar, que serviu de corte (D41). 12 casos × 3 repetições: Escrever (#09, #17, #44), Revisar (#05, #06, #50) e um caso de cada outro tipo (#16, #26, #47, #18, #42, #46). A base é a v2.11, com as saídas já rodadas na 2.1.337. A correção é cega e dupla, na mesma pasta para as duas versões.
+
+O que se olha:
+- os itens a–d da D40, contra a v2.11;
+- o "inventado" no Escrever e no Revisar;
+- a revisão humana no visualizador do skill-creator.
+
+Não aprova nada: a aprovação exige o holdout do inbox (D41).

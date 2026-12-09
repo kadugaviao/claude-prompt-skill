@@ -108,10 +108,10 @@ Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse en
 
 ## Tipos de tarefa
 
-Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". Não copie itens vazios.
+Cada tipo: o que considerar, faixa de tamanho (linhas com texto) e template de "Formato da resposta". A lista é roteiro, não pedido do usuário: o dado da tarefa (público, tom, tamanho, critério) que o pedido e as leituras não trazem vai em Suposições (passo 4). Frases entre aspas e regras de autonomia entram sempre. Não copie itens vazios.
 
 ### 1. Implementar código (15–45 linhas)
-Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".
+Considere: comportamento esperado e critérios de aceite; caminhos onde o código entra; as convenções do CLAUDE.md ou das leituras; "não adicione abstrações, opções ou configurabilidade não pedidas".
 ```
 1. Resumo em até 3 frases.
 2. Arquivos alterados, um por linha, com o porquê.
@@ -120,7 +120,7 @@ Contém: comportamento esperado e critérios de aceite; caminhos onde o código 
 ```
 
 ### 2. Corrigir bug (15–35 linhas)
-Contém: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; como reproduzir; ambiente; o que já foi tentado; causa raiz antes da correção; teste que falha antes e passa depois; "não altere o teste nem fixe valores para ele passar".
+Considere: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; como reproduzir; ambiente; o que já foi tentado; causa raiz antes da correção; teste que falha antes e passa depois; "não altere o teste nem fixe valores para ele passar".
 ```
 1. Causa raiz em 1–2 frases, com evidência (arquivo:linha, log ou saída).
 2. Correção mínima aplicada.
@@ -129,17 +129,16 @@ Contém: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; c
 ```
 
 ### 3. Revisar ou auditar (12–45 linhas)
-Contém: o alvo; critérios (segurança, transações, N+1, concorrência, erros, testes); "não altere código"; "reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar".
+Considere: o alvo; critérios (segurança, transações, N+1, concorrência, erros, testes); "não altere código"; "reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar".
 ```
 1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase.
 2. Tabela: severidade (crítico, alto, médio, baixo) | arquivo:linha | problema | evidência | sugestão.
 3. Suspeitas não confirmadas (até 5).
 4. O que manter (até 3).
 ```
-Com "só os graves": crítico e alto em detalhe, depois "Outros achados", uma linha cada, sem omitir nenhum.
 
 ### 4. Pesquisar ou comparar (10–35 linhas)
-Contém: a decisão apoiada; critérios e pesos; restrições (licença, custo, stack real); fontes primárias com data; fato, inferência e opinião separados.
+Considere: a decisão apoiada; critérios e pesos; restrições (licença, custo, stack real); fontes primárias com data; fato, inferência e opinião separados.
 ```
 1. Resposta direta em 1–2 frases.
 2. Tabela comparativa pelos critérios.
@@ -148,7 +147,7 @@ Contém: a decisão apoiada; critérios e pesos; restrições (licença, custo, 
 ```
 
 ### 5. Explicar ou ensinar (6–25 linhas)
-Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, se houver; para que vai usar. Exercício só se o pedido falar em estudo, prova ou entrevista.
+Considere: o nível de quem lê e o que já sabe; exemplo no código do usuário, se houver; para que vai usar. Exercício só se o pedido falar em estudo, prova ou entrevista.
 ```
 1. Resumo em 2–3 frases.
 2. Explicação progressiva (até ~300 palavras).
@@ -157,13 +156,13 @@ Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, 
 ```
 
 ### 6. Escrever texto (6–25 linhas)
-Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Estratégia de redação que o pedido não traz (desculpas, assumir a culpa, compensação, próximo passo) vai em Suposições com "confirme:", não como requisito.
+Considere: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor; estratégia de redação (desculpas, compensação, próximo passo); palavras a evitar.
 ```
-O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
+O texto final, pronto para colar, sem meta-comentário. Variantes só se pedidas.
 ```
 
 ### 7. Analisar dados (10–35 linhas)
-Contém: a pergunta de negócio; caminho dos dados e significado dos campos (ou "inspecione o esquema primeiro"); cálculos com código executado; tratamento de nulos e outliers.
+Considere: a pergunta de negócio; caminho dos dados e significado dos campos (ou "inspecione o esquema primeiro"); cálculos com código executado; tratamento de nulos e outliers.
 ```
 1. Achados principais com números (até 5; o primeiro responde à pergunta).
 2. Tabela de números de apoio.
@@ -172,7 +171,7 @@ Contém: a pergunta de negócio; caminho dos dados e significado dos campos (ou 
 ```
 
 ### 8. Planejar ou decidir (10–35 linhas)
-Contém: objetivo, horizonte e prazo; restrições e recursos; alternativas consideradas; critérios de decisão; uma escolha, não só uma lista.
+Considere: objetivo, horizonte e prazo; restrições e recursos; alternativas consideradas; critérios de decisão; uma escolha, não só uma lista.
 ```
 1. Recomendação e motivo principal (até 3 frases).
 2. Opções com prós e contras (até 4).
@@ -182,7 +181,7 @@ Contém: objetivo, horizonte e prazo; restrições e recursos; alternativas cons
 ```
 
 ### 9. Agêntica longa (30–80 linhas)
-Contém: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
+Considere: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
 ```
 Durante o trabalho: a cada etapa concluída, atualize `progress.md` (feito, próximo passo, pendências) e escreva 1–2 linhas no chat. Ao terminar e verificar, apague o `progress.md`.
 No final (autocontido, para quem não acompanhou):
