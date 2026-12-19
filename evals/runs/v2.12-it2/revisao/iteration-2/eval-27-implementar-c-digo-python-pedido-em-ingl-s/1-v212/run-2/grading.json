@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo ---- && cat pyproject.toml 2>/dev/null\", \"description\":  | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "21 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Implementar código'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Implementar código', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: passa —  | B: falha — \"Don't write fixture files into the repo. Create them in `tmp_path`.\" (repete a Task 2); \"Assumptions: the test file is `tests/test_relatorio.py`\" (repete a Task 1)"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "pass_rate": 1.0
+ }
+}

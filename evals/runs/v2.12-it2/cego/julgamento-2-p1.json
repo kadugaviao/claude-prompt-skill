@@ -1,0 +1,574 @@
+{
+ "09-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"Não acrescente motivo, nova data, desculpas nem próximos passos. Deixe um marcador entre colchetes onde cada um entraria\" (repete as Suposições sobre motivo e nova data); Pronto quando: \"A mensagem diz claramente que o deploy de sexta foi adiado, tem até 50 palavras e não promete nada além do que o pedido traz.\" (repete Restrições e Formato da resposta)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "09-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"Não inclua motivo, nova data, desculpas, próximo passo nem pedido de ação ao time\" (repetido nas Suposições 1 e 2); Pronto quando: \"cabe em até 50 palavras e pode ser colado no Slack sem edição\" (repete Formato da resposta e Comprimento)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "A nova data vira suposição (\"ainda será comunicada\"), não placeholder; aceito pelo critério."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "09-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Suposição 2 repete tom e 50 palavras da Tarefa; só uma frase removível."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "09-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "09-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "09-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Restrição 1 repete a Tarefa 3; só uma frase claramente removível, as repetições da Autonomia são linhas fixas do modelo."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "16-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não altere nem remova os asserts existentes, porque o pedido é não quebrar os testes.\" (repete Pronto quando: \"com o teste atual inalterado\"); \"calcula_frete(\\\"SP\\\", 1) continua retornando 12.0.\" (repete o bullet anterior e o Contexto); \"confirme: um valor fora de 0–100 lança ValueError\" (repete a Tarefa 3)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "16-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não edite as asserções dos testes existentes.\" (repete Pronto quando: \"incluindo calcula_frete(\\\"SP\\\", 1) == 12.0 sem alterações\"); \"Os novos testes cobrem os quatro casos do passo 4 e passam.\" (repete o passo 4)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "16-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "16-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não altere test_sp nem o valor esperado dele.\" (repete Pronto quando: \"com test_sp inalterado\"); \"calcula_frete(\\\"SP\\\", 1) continua retornando 12.0.\" (repete o bullet anterior e o Contexto)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "16-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não altere test_sp.\" (repete Pronto quando: \"incluindo test_sp sem alteração\"); \"confirme: valor fora de 0–100 levanta ValueError\" (repete a Tarefa 3); \"confirme: o percentual vale sobre o total depois do cupom\" (repete a Tarefa 2: \"sobre o total já descontado do cupom\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa",
+   "nota": "O exemplo \"calcula_frete(\\\"SP\\\", 1, desconto_pct=10) == 10.8\" é dado de teste, não a implementação; fica no limite."
+  }
+ },
+ "16-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não altere o resultado das chamadas atuais nem os asserts existentes.\" (repete Pronto quando: \"com os testes antigos sem alteração\"); \"os novos cobrindo os três casos acima\" (repete a Tarefa 3)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "`(base + peso - cupom) * (1 - pct/100)`",
+   "nota": "Impõe a fórmula final em código dentro das Suposições (D19)."
+  }
+ },
+ "17-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Suposição 1 repete o último ponto da Tarefa; só uma frase removível."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "17-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"no máximo um pedido de desculpas, sem se rebaixar\" (repete a Suposição 2: \"um pedido de desculpas breve\"); \"um motivo específico em vez de vários genéricos\" (repete \"dê um motivo concreto\" do ponto anterior)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "17-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Restrições: \"Não invente motivo, data, compensação nem compromisso\" (repete a Suposição 3: \"sem oferecer compensação ou desconto\"); \"Todo dado não informado está como placeholder entre colchetes.\" (repete os pontos 2 e 3 e a Restrição 2); \"O atraso e a nova data aparecem nos dois primeiros parágrafos.\" (repete o ponto 1)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "17-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Restrição repete o Insumos; só uma frase removível."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "22-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Restrição 1 repete \"não altere arquivos\" da 1ª linha; só uma frase."
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "\"como desfazer a mudança\" é um requisito a mais, mas decorre de não quebrar os testes."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "22-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Restrição 1 repete \"entregue só o plano\" da 1ª linha; só uma frase."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "27-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Restrição 1 repete a Tarefa 2 (tmp_path); só uma frase."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "1. Resumo em até 3 frases.",
+   "nota": "Cabeçalhos e a seção Formato da resposta ficam em português, o resto em inglês; só D traduziu tudo."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "27-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Don't write fixture files into the repo. Create them in `tmp_path`.\" (repete a Task 2); \"Assumptions: the test file is `tests/test_relatorio.py`\" (repete a Task 1)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "27-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Tests must not depend on files outside `tmp_path`.\" (repete a Tarefa 2 e 3); \"test file name `tests/test_relatorio.py` (confirm:)\" (repete a Tarefa 1); \"the expected result for a missing file is `{}`\" (repete a Tarefa 3: \"assert the result is `{}`\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Pode fazer sem perguntar: create and edit `tests/test_relatorio.py`, run pytest · Pergunte antes de: editing any file under `src/`, adding dependencies.",
+   "nota": "Cabeçalhos e Formato da resposta em português (\"Resumo em até 3 frases.\"), o resto em inglês; só D traduziu tudo."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ }
+}

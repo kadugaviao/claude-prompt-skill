@@ -1,0 +1,383 @@
+{
+ "24-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "24-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "- `pytest` na raiz do projeto passa, com test_sp e o teste novo.\n- O teste novo falha se a validação for removida (KeyError não satisfaz pytest.raises(ValueError)).",
+   "nota": "reescreve o \"Pronto quando\" do usuário (\"tem um teste novo pra UF invalida esperando ValueError com a UF na mensagem\") em outro critério"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:** tem 3 itens (\"Classifiquei como Implementar código...\", \"Acrescentei o que li no código...\", \"Deixei como \\\"confirme:\\\"...\")"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Fora do escopo: a parte do cupom (bloco `if cupom:`), porque o pedido deixa isso para depois. Não altere outros arquivos. / - Mexa só em src/fretes/frete.py e tests/test_frete.py, porque esse é o escopo do pedido.",
+   "nota": "\"Não altere outros arquivos\" e a Restrição 1 repetem um ao outro e a Autonomia (\"Pergunte antes de: mexer no bloco do cupom, alterar outros arquivos...\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "O que mudou tem 3 itens: \"Classifiquei como Implementar código...\", \"Pelas leituras, acrescentei a TABELA atual...\", \"Deixei em \\\"confirme:\\\" o que o pedido não define...\""
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo (validação) com critério de aceite definido. / - Altere só `src/fretes/frete.py` e `tests/test_frete.py`, porque esse é o escopo do pedido.",
+   "nota": "a 1ª é comentário sobre o tipo dentro do prompt; a 2ª repete a Autonomia (\"Pergunte antes de: alterar `pyproject.toml`, instalar dependências ou mexer em outro arquivo\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "O que mudou tem 3 itens: \"Acrescentei o que li no código...\", \"Deixei explícito que `test_sp` precisa continuar passando...\", \"Marquei com \\\"confirme:\\\" três pontos...\""
+  }
+ },
+ "44-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não envie o texto por nenhum canal (e-mail, WhatsApp, redes sociais, API), porque o pedido é só escrever. / - Não inclua motivo do aumento, pedido de desculpas, compensação, desconto ou contato que o pedido não traz.",
+   "nota": "a 1ª repete \"Fora do escopo: enviar, publicar ou agendar o aviso\" (e \"Nenhuma mensagem foi enviada\" em Pronto); a 2ª repete \"Confirme: se o texto deve explicar o motivo do aumento\" em Suposições"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Se achar que algum deles faz falta, aponte isso depois do texto, sem colocá-lo no aviso.",
+   "nota": "manda comentar fora do texto, contra \"sem meta-comentário\" do Formato; canal só aparece como \"Confirme: o canal (e-mail, WhatsApp, site)\", sem default explícito"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- onde o cliente pode tirar dúvidas.",
+   "nota": "exige informar onde tirar dúvidas, o que não está no pedido nem no projeto nem em Suposições; a data \"Hoje é 08/12/2026\" vem do ambiente e não foi conferida"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- onde o cliente pode tirar dúvidas.",
+   "nota": "requisito de conteúdo (e marcador [canal de atendimento]) que o pedido não traz e não é declarado como suposição; sem placeholder para o nome da empresa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Entregue só o texto; não envie nada. / Fora do escopo: enviar, publicar ou agendar o aviso / - Nada foi enviado. / - confirme: o texto não traz motivo do aumento, pedido de desculpas... / - confirme: o tamanho-alvo é até 100 palavras.",
+   "nota": "\"não envie nada\" e \"Nada foi enviado\" repetem o Fora do escopo; a Restrição \"Não invente percentual, valor novo, motivo do aumento nem condições\" repete a Suposição sobre o motivo; o tamanho aparece em Pronto, Suposições e Formato"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Entregue só o texto: não envie, não publique e não salve em lugar nenhum. / - Fora do escopo: enviar o aviso por e-mail, WhatsApp ou outro canal / - confirme: o motivo do aumento fica de fora",
+   "nota": "\"não envie, não publique\" repete o Fora do escopo; \"Não acrescente desculpas, justificativa do aumento...\" repete a Suposição do motivo; \"O texto usa [data de início]\" repete a Restrição dos placeholders"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não invente o motivo do aumento, valores nem condições. / - confirme: sem justificativa do aumento, desculpas ou compensação... / - confirme: o canal é e-mail ou mensagem de WhatsApp, com assunto opcional, até 120 palavras.",
+   "nota": "a Restrição repete a Suposição sobre o motivo; \"até 120 palavras\" repete o Formato (limítrofe)"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- O texto diz que o frete vai subir, a partir de quando, e onde o cliente tira dúvidas.",
+   "nota": "requisito de conteúdo que não está no pedido nem no projeto e não aparece em Suposições"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- O texto diz que o frete vai subir, a partir de quando, e onde o cliente tira dúvidas.",
+   "nota": "exige informar onde tirar dúvidas ([CANAL DE ATENDIMENTO]), que o pedido não traz; o resto vira placeholder corretamente"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "47-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "nível dado como \"sabe Python básico, mas nunca entendeu bem empacotamento\""
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "\"o que eu talvez já tenha visto (requirements.txt, setup.py)\" é conjectura sobre o usuário, não sobre o arquivo"
+  }
+ },
+ "50-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "`src/fretes/frete.py` tem 13 linhas.",
+   "nota": "o arquivo tem 12 linhas no projeto (fixtures/python/src/fretes/frete.py); fato errado"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Revise a função `calcula_frete` em `src/fretes/frete.py` atrás de problemas de segurança.",
+   "nota": "reescreve a 1ª linha, funde Escopo em \"Tarefa e escopo\", reformula Contexto, Pronto quando e Formato (\"1. Tabela: linha | problema | entrada que quebra | como corrigir\") em vez de manter as palavras do pedido"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "o \"O que mudou\" só lista acréscimos, mas o resto foi reescrito"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "acrescenta a coluna \"entrada que quebra\" e a seção de suspeitas, mantendo a tabela"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "1ª linha, Contexto e Pronto quase literais; Escopo e Formato foram remanejados"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "acrescenta severidade, entrada que quebra e veredito, mantendo a tabela"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa",
+   "nota": "\"valor manipulado pelo usuário (ex.: frete negativo)\" sugere um achado, mas vem como suposição"
+  }
+ }
+}
