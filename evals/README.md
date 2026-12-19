@@ -47,7 +47,9 @@ for r in r1 r2; do python3 -I run.py runs/$V-holdout/$r $N=../skills/prompt v27=
 python3 -I compare.py cegar-reps runs/$V-validation/cego $N=runs/$V-validation:$N v27=runs/$V-baseline-v2.7:v27
 python3 -I compare.py cegar-reps runs/$V-regression/cego $N=runs/$V-regression:$N v27=runs/$V-baseline-v2.7-regression:v27
 python3 -I compare.py cegar-reps runs/$V-holdout/cego $N=runs/$V-holdout:$N v27=runs/$V-holdout:v27
-# corretor A: subagente Sonnet com o texto de grader.md, corrige todas as saídas e grava julgamento.json.
+# corretor A: subagente Sonnet com o texto de grader.md, corrige todas as saídas e grava julgamento.json. Para cada lote
+# (até ~30 letras), gere antes a régua do lote: python3 -I compare.py regua <cego> p1 05,06,09 (D43: o corretor não lê as
+# réguas inteiras, e escreve trecho só na falha).
 # corretor B (D40, seletivo): python3 -I compare.py selecionar-b runs/$V-holdout/cego, e outro subagente corrige só as
 # letras de lista-b.txt (as reprovadas por A + a mesma quantidade de aprovadas, sorteadas, em ordem alfabética) e grava
 # julgamento-2.json. Só conta a falha marcada pelos dois; como B vê todas as reprovadas por A, o resultado é o mesmo da
@@ -56,6 +58,13 @@ python3 -I compare.py cegar-reps runs/$V-holdout/cego $N=runs/$V-holdout:$N v27=
 # corrigidas; a nota delas (saídas que passam, de 15) não pode variar mais de 2 em relação à correção de referência.
 # No holdout, não abra os .md das saídas (trazem os pedidos); compare.py titulos holdout-cases.md dá categoria e fixture.
 for d in validation regression holdout; do python3 -I compare.py consolidar-reps runs/$V-$d/cego; done
+python3 -I compare.py d40 runs/$V-holdout/cego $N v27 <referência das âncoras>
+# 7. Revisão humana no padrão do skill-creator (SC = pasta do skill-creator): workspace, benchmark e visualizador
+python3 -I compare.py revisao runs/$V-validation/cego runs/$V-validation/revisao/iteration-1
+EV=$PWD; (cd $SC && python3 -m scripts.aggregate_benchmark $EV/runs/$V-validation/revisao/iteration-1 --skill-name prompt)
+python3 $SC/eval-viewer/generate_review.py runs/$V-validation/revisao/iteration-1 --skill-name prompt \
+  --benchmark runs/$V-validation/revisao/iteration-1/benchmark.json --static runs/$V-validation/revisao/revisao.html
+# Iterações seguintes: --previous-workspace <iteração anterior>. O feedback.json baixado vai para a pasta do workspace.
 ```
 
 Para procurar falhas mecânicas, use `check.py ... | grep FALHA`. Um filtro que esconda as linhas com "ok" também esconde uma falha que esteja na mesma linha de um "ok".
