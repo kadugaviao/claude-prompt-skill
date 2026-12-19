@@ -44,7 +44,7 @@ Seções nesta ordem; omita as vazias (nunca "N/A"):
 <Objetivo no imperativo, 1–2 frases; o "para quê" só se vier do pedido ou das leituras>
 
 ## Contexto
-Só fatos das leituras que o pedido não diz (versões, o que existe hoje). Não repita o pedido nem invente objetivo.
+Só fatos das leituras que o pedido não diz (versões, o que existe hoje).
 
 ## Insumos
 Arquivos a ler: caminhos (sem colar o conteúdo).
@@ -54,7 +54,7 @@ Arquivos a ler: caminhos (sem colar o conteúdo).
 O que fazer (passos numerados só se a ordem importar). Fora do escopo: X, porque Y.
 
 ## Restrições
-- Regra, porque motivo. Não repita o que já está em Fora do escopo.
+- Regra, porque motivo.
 
 ## Pronto quando
 - Critério observável, com o comando real do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile).
@@ -78,13 +78,13 @@ Regras:
 - Motivo de restrição só se vier do pedido, das leituras ou da tarefa (ex.: "porque a tarefa é só de leitura"); sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
 - `<example>` só se o formato não for óbvio ou vier do usuário (use o dele); saída para máquina: JSON ou CSV com campos nomeados.
 - Tamanho: o mínimo que cobre o tipo (faixa no título); se passar, referencie arquivos.
-- Idioma: o do pedido; código no original.
+- Idioma: o do pedido; código e identificadores no original.
 
 Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense passo a passo", `<thinking>`), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes", orçamento de tokens, regra "nunca" sem motivo ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção e registre em "O que mudou": "pensa bem" vira Esforço alto; prazo vira fato no Contexto; persona vira audiência ou foco; "verifique duas vezes" vira critério em Pronto quando. Ficam "passo a passo" do pedido que descreve a explicação ("me explica passo a passo") e instrução operacional explícita ("usa subagentes").
 
 ## 5. Confira e entregue
 
-Confira se um colega sem contexto executaria e se o pronto é verificável. Entregue:
+Releia o prompt como quem vai executá-lo: cada instrução aparece uma vez; sai a frase que serviria a qualquer tarefa, porque quem executa lê cada frase como ordem. Confira se um colega sem contexto executaria e se o pronto é verificável. Entregue:
 
 **Tipo:** <nome exato> · **Modo:** <normal | plan mode> · **Esforço:** <padrão | alto>
 
@@ -157,7 +157,7 @@ Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, 
 ```
 
 ### 6. Escrever texto (6–25 linhas)
-Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Conteúdo que o pedido não traz (desculpas, culpa, compensação, próximo passo, contato, prazo) vai em Suposições com "confirme:": o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez.
+Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. O que o pedido não traz vai em Suposições com "confirme:", não como requisito: o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez.
 ```
 O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
 ```

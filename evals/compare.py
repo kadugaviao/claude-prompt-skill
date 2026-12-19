@@ -18,6 +18,8 @@ Uso:
   python3 -I evals/compare.py revisao <pasta-cego> <workspace>
      -> workspace no formato do skill-creator: eval-NN-<categoria>/<n>-<versao>/run-K/ (outputs/, grading.json com as notas
         consolidadas, timing.json do raw), sem as âncoras; serve ao aggregate_benchmark e ao eval-viewer/generate_review.py
+  python3 -I evals/compare.py d44 <cego>[,<cego-extra>] <nova> <base> [ref-âncoras]
+     -> régua D44: diferença pareada por caso ± erro-padrão; lista os casos instáveis que pedem r4 e r5
   python3 -I evals/compare.py regua <pasta-cego> <nome> <casos>
      -> <pasta-cego>/regua-<nome>.md: os critérios comuns e só os casos do lote, para o corretor não ler as réguas inteiras
   python3 -I evals/compare.py concordancia <pasta-cego> [...]
@@ -68,7 +70,7 @@ def cegar_reps(saida, specs, casos, ancora=None):
     os.makedirs(os.path.join(E, saida), exist_ok=True)
     mapa = {}
     for n in casos:
-        itens = [(rot, r, d, v) for rot, reps, v in fontes for r, d in reps]
+        itens = [(rot, r, d, v) for rot, reps, v in fontes for r, d in reps if os.path.exists(os.path.join(E, d, f'{v}-{n}.md'))]
         random.shuffle(itens)
         assert len(itens) <= 26
         for letra, (rot, r, d, v) in zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', itens):
@@ -144,8 +146,8 @@ def consolidar_reps(saida):
         linhas += [f'## {f}', '', '| caso | ' + ' | '.join(reps) + ' |', '|---' * (len(reps) + 1) + '|']
         cf = sorted({k[2] for k in res if k[0] == f})  # as âncoras (D40) só têm os seus 5 casos
         for n in cf:
-            linhas.append(f'| #{n} | ' + ' | '.join('passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
-        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf)}/{len(cf)}' for r in reps), '']
+            linhas.append(f'| #{n} | ' + ' | '.join('—' if (f, r, n) not in res else 'passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
+        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf if (f, r, n) in res)}/{sum((f, r, n) in res for n in cf)}' for r in reps), '']
     linhas += ['## Repetições em falha por caso e critério', '', '| caso | critério | ' + ' | '.join(fontes) + ' |', '|---|---|' + '---|' * len(fontes)]
     for n in casos:
         crits = sorted({c for (f, r, m), fl in res.items() if m == n for c in fl})
@@ -186,6 +188,49 @@ def d40(saida, nova, base, ref=None):
         ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
     ]
     linhas = [f'- D40 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
+    if anc:
+        nota = sum(not v for v in anc)
+        linhas.append(f'- âncoras: {nota}/{len(anc)}' + (f' · referência {ref} · diferença {nota - ref} ({"ok" if abs(nota - ref) <= 2 else "REFAZER"})' if ref is not None else ''))
+    print('\n'.join(linhas))
+
+
+def d44(saidas, nova, base, ref=None):
+    """Régua D44: comparação pareada por caso, com o ruído medido. Junta os falhas.json de uma ou mais pastas cegas
+    (a 2ª traz as repetições extras dos casos instáveis). Itens a (pareado), b, c, d da D40; âncoras da 1ª pasta."""
+    fal, mapa = {}, {}
+    for s in saidas:
+        for k, v in json.load(open(os.path.join(E, s, 'falhas.json'))).items():
+            assert k not in fal, f'{k} repetido entre pastas'
+            fal[tuple(k.split('|'))] = v
+        mapa.update({(s, l): m for l, m in json.load(open(os.path.join(E, s, 'mapa.json'))).items()})
+    def reps(f, n):
+        return [v for (ff, r, nn), v in fal.items() if ff == f and nn == n]
+    casos = sorted({n for (f, r, n) in fal if f == nova} & {n for (f, r, n) in fal if f == base})
+    d = [sum(not v for v in reps(nova, n)) / len(reps(nova, n)) - sum(not v for v in reps(base, n)) / len(reps(base, n)) for n in casos]
+    med = sum(d) / len(d)
+    ep = (sum((x - med) ** 2 for x in d) / (len(d) - 1)) ** .5 / len(d) ** .5 if len(d) > 1 else 0
+    veredito = 'vence' if med > ep else 'perde' if med < -ep else 'empata'
+    frac = {f: sum('inventado' in v for n in casos for v in reps(f, n)) / sum(len(reps(f, n)) for n in casos) for f in (nova, base)}
+    inv2 = [n for n in casos if sum('inventado' in v for v in reps(nova, n)) * 2 > len(reps(nova, n))]
+    c3 = [n for n in casos if not any(reps(base, n)) and all(reps(nova, n))]
+    seg = sorted({l[:2] for (s, l), m in mapa.items() if m['fonte'] == nova
+                  and 'pergunta' in mecanica(m['pasta'], f"{m['versao']}-{l[:2]}")['resultado']})
+    seg_f = [n for n in seg if any('pergunta' in v for v in reps(nova, n))]
+    placar = {f: (sum(not v for n in casos for v in reps(f, n)), sum(len(reps(f, n)) for n in casos)) for f in (nova, base)}
+    itens = [
+        ('a', veredito != 'perde', f'{veredito} — diferença média por caso {med:+.2f} ± {ep:.2f} (erro-padrão, {len(casos)} casos); '
+                                   f'saídas que passam: {nova} {placar[nova][0]}/{placar[nova][1]} · {base} {placar[base][0]}/{placar[base][1]}'),
+        ('b', not inv2 and frac[nova] <= frac[base], f'inventado: {nova} {frac[nova]:.0%} · {base} {frac[base]:.0%} das saídas; casos com inventado na maioria das repetições: {inv2 or "nenhum"}'),
+        ('c', not c3, f'casos que a base passa em todas e a nova falha em todas: {c3 or "nenhum"}'),
+        ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
+    ]
+    linhas = [f'- D44 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    linhas.append('- adotar a nova: ' + ('sim' if all(ok for _, ok, _ in itens) and (veredito == 'vence' or frac[nova] < frac[base]) else 'não')
+                  + ' (aprovada nos 4 itens e vence em a, ou empata em a com menos inventado)')
+    inst = [n for n in casos if any(len(reps(f, n)) == 3 and 0 < sum(not v for v in reps(f, n)) < 3 for f in (nova, base))]
+    if inst:
+        linhas.append(f'- instáveis com só 3 repetições (rodar r4 e r5 das duas versões): {",".join(inst)}')
     anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
     if anc:
         nota = sum(not v for v in anc)
@@ -325,6 +370,7 @@ if __name__ == '__main__':
      'selecionar-b': lambda: selecionar_b(a[0]),
      'titulos': lambda: titulos(a[0]),
      'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
+     'd44': lambda: d44(a[0].split(','), a[1], a[2], int(a[3]) if len(a) > 3 else None),
      'consolidar-reps': lambda: consolidar_reps(a[0]),
      'revisao': lambda: revisao(a[0], a[1]),
      'regua': lambda: regua(a[0], a[1], a[2].split(',')),

@@ -443,3 +443,15 @@ O que se olha:
 - os itens a–d da D40, contra a v2.11;
 - o "inventado" no Escrever;
 - os tokens por corretor, contra os da iteração 1.
+
+## v2.12, iteração 3 (informativa; escrita em 18/12/2026, antes de rodar; régua D44)
+
+Parte da v2.11. Troca os remendos por uma ideia que vale para qualquer pedido, com o porquê (docs/proximos-passos.md):
+- **Releitura no passo 5:** "Releia o prompt como quem vai executá-lo: cada instrução aparece uma vez; sai a frase que serviria a qualquer tarefa, porque quem executa lê cada frase como ordem."
+- **Escrever:** a regra fica sem a lista de exemplos (a iteração 2 mostrou que a lista é copiada para o prompt) e com o porquê.
+- **Sem requirements.txt** (a iteração 2 zerou os erros de ferramenta).
+- **Saem duas frases** que a releitura cobre: "Não repita o que já está em Fora do escopo" e "Não repita o pedido nem invente objetivo". "e identificadores" volta (o corte da iteração 2 pode ter causado o #27).
+
+São 11.993 bytes. As listas "Contém:" ficam: são o conteúdo de cada tipo, não exemplos de uma regra, e trocá-las na iteração 1 derrubou o #06.
+
+Casos (13 × 3): os 12 da iteração 1 (05, 06, 09, 16, 17, 18, 26, 42, 44, 46, 47, 50) e o #27. A base é a v2.11, já rodada; os casos instáveis ganham r4 e r5 nas duas versões (D44). Âncoras 12, 22, 24 e 25 (referência 9/12).
