@@ -26,7 +26,7 @@ Use na linha "Tipo:" o nome exato de um dos 9 tipos. Vale a primeira regra que s
 
 ## 2. Colete contexto (até 3 leituras)
 
-Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `requirements.txt`, `package.json`, `*.csproj`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
+Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `package.json`, `*.csproj`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
 
 ## 3. Pergunte ou assuma
 
@@ -78,7 +78,7 @@ Regras:
 - Motivo de restrição só se vier do pedido, das leituras ou da tarefa (ex.: "porque a tarefa é só de leitura"); sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
 - `<example>` só se o formato não for óbvio ou vier do usuário (use o dele); saída para máquina: JSON ou CSV com campos nomeados.
 - Tamanho: o mínimo que cobre o tipo (faixa no título); se passar, referencie arquivos.
-- Idioma: o do pedido; código e identificadores no original.
+- Idioma: o do pedido; código no original.
 
 Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense passo a passo", `<thinking>`), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes", orçamento de tokens, regra "nunca" sem motivo ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção e registre em "O que mudou": "pensa bem" vira Esforço alto; prazo vira fato no Contexto; persona vira audiência ou foco; "verifique duas vezes" vira critério em Pronto quando. Ficam "passo a passo" do pedido que descreve a explicação ("me explica passo a passo") e instrução operacional explícita ("usa subagentes").
 
@@ -108,10 +108,10 @@ Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse en
 
 ## Tipos de tarefa
 
-Cada tipo: o que considerar, faixa de tamanho (linhas com texto) e template de "Formato da resposta". A lista é roteiro, não pedido do usuário: o dado da tarefa (público, tom, tamanho, critério) que o pedido e as leituras não trazem vai em Suposições (passo 4). Frases entre aspas e regras de autonomia entram sempre. Não copie itens vazios.
+Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". Não copie itens vazios.
 
 ### 1. Implementar código (15–45 linhas)
-Considere: comportamento esperado e critérios de aceite; caminhos onde o código entra; as convenções do CLAUDE.md ou das leituras; "não adicione abstrações, opções ou configurabilidade não pedidas".
+Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".
 ```
 1. Resumo em até 3 frases.
 2. Arquivos alterados, um por linha, com o porquê.
@@ -120,7 +120,7 @@ Considere: comportamento esperado e critérios de aceite; caminhos onde o códig
 ```
 
 ### 2. Corrigir bug (15–35 linhas)
-Considere: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; como reproduzir; ambiente; o que já foi tentado; causa raiz antes da correção; teste que falha antes e passa depois; "não altere o teste nem fixe valores para ele passar".
+Contém: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; como reproduzir; ambiente; o que já foi tentado; causa raiz antes da correção; teste que falha antes e passa depois; "não altere o teste nem fixe valores para ele passar".
 ```
 1. Causa raiz em 1–2 frases, com evidência (arquivo:linha, log ou saída).
 2. Correção mínima aplicada.
@@ -129,16 +129,17 @@ Considere: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido;
 ```
 
 ### 3. Revisar ou auditar (12–45 linhas)
-Considere: o alvo; critérios (segurança, transações, N+1, concorrência, erros, testes); "não altere código"; "reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar".
+Contém: o alvo; critérios (segurança, transações, N+1, concorrência, erros, testes); "não altere código"; "reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar".
 ```
 1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase.
 2. Tabela: severidade (crítico, alto, médio, baixo) | arquivo:linha | problema | evidência | sugestão.
 3. Suspeitas não confirmadas (até 5).
 4. O que manter (até 3).
 ```
+Com "só os graves": crítico e alto em detalhe, depois "Outros achados", uma linha cada, sem omitir nenhum.
 
 ### 4. Pesquisar ou comparar (10–35 linhas)
-Considere: a decisão apoiada; critérios e pesos; restrições (licença, custo, stack real); fontes primárias com data; fato, inferência e opinião separados.
+Contém: a decisão apoiada; critérios e pesos; restrições (licença, custo, stack real); fontes primárias com data; fato, inferência e opinião separados.
 ```
 1. Resposta direta em 1–2 frases.
 2. Tabela comparativa pelos critérios.
@@ -147,7 +148,7 @@ Considere: a decisão apoiada; critérios e pesos; restrições (licença, custo
 ```
 
 ### 5. Explicar ou ensinar (6–25 linhas)
-Considere: o nível de quem lê e o que já sabe; exemplo no código do usuário, se houver; para que vai usar. Exercício só se o pedido falar em estudo, prova ou entrevista.
+Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, se houver; para que vai usar. Exercício só se o pedido falar em estudo, prova ou entrevista.
 ```
 1. Resumo em 2–3 frases.
 2. Explicação progressiva (até ~300 palavras).
@@ -156,13 +157,13 @@ Considere: o nível de quem lê e o que já sabe; exemplo no código do usuário
 ```
 
 ### 6. Escrever texto (6–25 linhas)
-Considere: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor; estratégia de redação (desculpas, compensação, próximo passo); palavras a evitar.
+Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Conteúdo que o pedido não traz (desculpas, culpa, compensação, próximo passo, contato, prazo) vai em Suposições com "confirme:": o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez.
 ```
-O texto final, pronto para colar, sem meta-comentário. Variantes só se pedidas.
+O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
 ```
 
 ### 7. Analisar dados (10–35 linhas)
-Considere: a pergunta de negócio; caminho dos dados e significado dos campos (ou "inspecione o esquema primeiro"); cálculos com código executado; tratamento de nulos e outliers.
+Contém: a pergunta de negócio; caminho dos dados e significado dos campos (ou "inspecione o esquema primeiro"); cálculos com código executado; tratamento de nulos e outliers.
 ```
 1. Achados principais com números (até 5; o primeiro responde à pergunta).
 2. Tabela de números de apoio.
@@ -171,7 +172,7 @@ Considere: a pergunta de negócio; caminho dos dados e significado dos campos (o
 ```
 
 ### 8. Planejar ou decidir (10–35 linhas)
-Considere: objetivo, horizonte e prazo; restrições e recursos; alternativas consideradas; critérios de decisão; uma escolha, não só uma lista.
+Contém: objetivo, horizonte e prazo; restrições e recursos; alternativas consideradas; critérios de decisão; uma escolha, não só uma lista.
 ```
 1. Recomendação e motivo principal (até 3 frases).
 2. Opções com prós e contras (até 4).
@@ -181,7 +182,7 @@ Considere: objetivo, horizonte e prazo; restrições e recursos; alternativas co
 ```
 
 ### 9. Agêntica longa (30–80 linhas)
-Considere: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
+Contém: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
 ```
 Durante o trabalho: a cada etapa concluída, atualize `progress.md` (feito, próximo passo, pendências) e escreva 1–2 linhas no chat. Ao terminar e verificar, apague o `progress.md`.
 No final (autocontido, para quem não acompanhou):

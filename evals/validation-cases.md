@@ -427,3 +427,19 @@ O que se olha:
 - a revisão humana no visualizador do skill-creator.
 
 Não aprova nada: a aprovação exige o holdout do inbox (D41).
+
+## v2.12, iteração 2 (informativa; escrita em 18/12/2026, antes de rodar)
+
+Parte da v2.11, porque a iteração 1 piorou. Três mudanças:
+- No Escrever texto, a frase de estratégia vira "Conteúdo que o pedido não traz (desculpas, culpa, compensação, próximo passo, contato, prazo) vai em Suposições com "confirme:": o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez". A frase explica o motivo, como pede o skill-creator, e cobre o #44 sem regra nova.
+- Sai `requirements.txt` da lista de manifestos. É o erro de ferramenta mais comum (D43).
+- A regra de idioma perde "e identificadores", que já são preservados por outra regra.
+
+A linha "só os graves" fica, como na v2.11. São 11.950 bytes.
+
+Casos (7 × 3): #09, #17 e #44 (Escrever); #16, #47 e #50 (Python que lê o manifesto); #27 (pedido em inglês). A base é a v2.11, já rodada. A correção usa o `grader.md` da D43 (régua por lote, trecho só na falha), com as âncoras #12, #22, #24 e #25 (referência 9/12).
+
+O que se olha:
+- os itens a–d da D40, contra a v2.11;
+- o "inventado" no Escrever;
+- os tokens por corretor, contra os da iteração 1.
