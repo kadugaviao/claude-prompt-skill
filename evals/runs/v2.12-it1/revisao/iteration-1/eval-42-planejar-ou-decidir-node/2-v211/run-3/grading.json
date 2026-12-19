@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && echo --- && ls *l | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "26 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende a melhor forma de adicionar React Router a este projeto e monte o plano de implementação, sem alterar arquivos. (após ultrathink)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "sem alterar arquivos ... Fora do escopo: instalar pacotes e editar arquivos"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "React ^18.3.1, react-dom ^18.3.1, Vite ^5.4.9 ... TypeScript ^5.6.3 ... `src/main.tsx` monta `<App />`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: as páginas ainda não foram definidas; use como exemplo uma listagem e um detalhe de produto. / Premissas e o que mudaria a decisão."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não altere arquivos nem rode `pnpm add`"
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.\" repete o Fora do escopo \"instalar pacotes e editar arquivos\" e a 1ª linha; \"confirme: você quer só o plano agora e vai pedir a implementação depois.\" repete a mesma regra; \"Separe o que é fato documentado do que é inferência ou opinião.\" é generalidade que serve a qualquer tarefa"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições com confirme: SPA/sem SSR, páginas de exemplo; \"Diga o que muda no servidor ou no deploy\" é tópico do plano, não fato"
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

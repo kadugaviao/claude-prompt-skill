@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "13 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto · bloco ```text único · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"confirme: o motivo real do atraso e a nova data ainda não foram informados, então ficam como marcadores\" repete a Tarefa \"use marcadores entre colchetes\"; \"Nada de ... desculpas repetidas\" (Restrição) repete \"o e-mail pede desculpas uma vez\" (Suposição); \"até 150 palavras\" duplicado em Suposições e Formato"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "confirme: fecha com um próximo passo concreto (nova data e como o cliente vai acompanhar), sem oferecer compensação. (Suposição)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Audiência: o cliente que aguardava a entrega. Canal e tom: e-mail profissional, direto, sem rodeios."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "use marcadores entre colchetes, como [motivo do atraso] e [nova data], para eu preencher."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "O texto final, pronto para colar (linha de assunto + corpo), com até 150 palavras, sem meta-comentário."
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

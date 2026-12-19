@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "11 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto · bloco ```text único · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Não invente o motivo do atraso ... Deixe esses dados nos marcadores.\" repete a seção Insumos (marcadores); \"com até 150 palavras\" no Formato repete \"até 150 palavras no corpo\" das Suposições"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "confirme: o fechamento traz a nova data como próximo passo ... sem oferecer compensação. (Suposições)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Canal: e-mail, com assunto e corpo. ... tom profissional e cordial"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "Use marcadores entre colchetes ... [nome do cliente], [o que é a entrega], [data original], [nova data], [motivo do atraso], [seu nome]"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "O texto final, pronto para colar (assunto e corpo), com até 150 palavras, sem meta-comentário."
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

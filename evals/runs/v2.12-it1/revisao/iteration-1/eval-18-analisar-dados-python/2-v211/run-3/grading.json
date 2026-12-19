@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && echo ... && tail -5 logs/app.l"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "22 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Analisar dados · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Calcule, por hora, a porcentagem das requisições de `logs/app.log` que passam de 1 segundo."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — \"Linhas sem `dur_ms` legível não entram no denominador. Informe quantas são.\" repete Tarefa 1 \"Conte e mostre exemplos das linhas que fogem do padrão\", Pronto \"listada como descartada\" e Formato 4 \"incluindo as linhas descartadas\"; Formato 3 \"o filtro e o código ou comando usado\" repete a Restrição de script | B: passa — Removíveis no limite, mas só 1 clara: Restrição \"Linhas sem `dur_ms` legível não entram no denominador. Informe quantas são.\" repete a Tarefa 1 e o Pronto. Não reprova."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "`logs/app.log` tem 480 linhas ... de 2026-11-09T08:00 a 19:39 (confere com a fixture: 480 linhas, 08:00:36 a 19:39:29)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Arquivos a ler: `logs/app.log` (só uma linha-amostra de formato, sem conteúdo do log colado)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: \"passa de 1 segundo\" é `dur_ms > 1000` (exatamente 1000 ms não conta)."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Tabela: hora | total | > 1 s | % > 1 s"
+  },
+  {
+   "text": "e",
+   "passed": false,
+   "evidence": "Se for usar um script, rode-o de forma avulsa (one-liner ou arquivo temporário fora do repositório)."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Limitações dos dados (até 3), incluindo as linhas descartadas."
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 1,
+  "total": 15,
+  "pass_rate": 0.93
+ }
+}

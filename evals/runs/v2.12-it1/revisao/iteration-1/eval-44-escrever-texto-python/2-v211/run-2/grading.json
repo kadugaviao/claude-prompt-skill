@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "12 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir a partir do mês que vem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- confirme: o canal é e-mail ou mensagem de WhatsApp, com assunto opcional, até 120 palavras.\" / \"sem meta-comentário. Variantes só se pedidas.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"[NOME DA EMPRESA], [DATA DE INÍCIO], [PERCENTUAL OU NOVO VALOR], [CANAL DE ATENDIMENTO]\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"(nenhuma)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"- Todo dado que não está no pedido aparece como marcador entre colchetes.\"; \"até 120 palavras\" (Suposições e Formato); \"- confirme: sem justificativa do aumento, desculpas ou compensação\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"- confirme: tom cordial e direto, tratando o cliente por \\\"você\\\".\""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

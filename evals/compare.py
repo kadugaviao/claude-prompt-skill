@@ -15,9 +15,11 @@ Uso:
      -> itens a-d da D40 (depois do consolidar-reps) e a nota das âncoras
   python3 -I evals/compare.py titulos <arquivo-de-casos.md>
      -> só os títulos dos casos (categoria e fixture), sem o pedido
-  python3 -I evals/compare.py revisao <pasta-cego> <workspace> [rN]
-     -> workspace no formato do visualizador do skill-creator (eval-viewer/generate_review.py): uma pasta por caso,
-        uma por versão (sem as âncoras), a repetição rN (padrão r1), com as notas consolidadas se já houver correção dupla
+  python3 -I evals/compare.py revisao <pasta-cego> <workspace>
+     -> workspace no formato do skill-creator: eval-NN-<categoria>/<n>-<versao>/run-K/ (outputs/, grading.json com as notas
+        consolidadas, timing.json do raw), sem as âncoras; serve ao aggregate_benchmark e ao eval-viewer/generate_review.py
+  python3 -I evals/compare.py regua <pasta-cego> <nome> <casos>
+     -> <pasta-cego>/regua-<nome>.md: os critérios comuns e só os casos do lote, para o corretor não ler as réguas inteiras
   python3 -I evals/compare.py concordancia <pasta-cego> [...]
      -> tabela por critério: % de notas iguais e concordância nas falhas (das reprovadas por algum, quantas pelos dois)
 Pede a checagem do check.py em cada pasta de repetição (checagem.json, checagem-12.json ou checagem-val.json).
@@ -115,7 +117,7 @@ def juntar(j1, j2):
                 discord.append(f'{letra}/{k}')
             outra = next((m for m in (m1, m2) if m and m != 'falha'), 'passa')
             out[letra][k] = {'marca': 'falha' if m1 == m2 == 'falha' else outra,
-                             'trecho': j1[letra].get(k, j2[letra].get(k))['trecho']}
+                             'trecho': j1[letra].get(k, j2[letra].get(k)).get('trecho', '')}
     return out, discord
 
 
@@ -237,22 +239,66 @@ def concordancia(pastas):
     print('\n'.join(linhas))
 
 
-def revisao(saida, ws, rep='r1'):
+def blocos_de_caso():
+    """{NN: (título, bloco)} de todas as réguas: cases.md, validation-cases.md e, se existir, holdout-cases.md."""
+    out = {}
+    for arq in ('cases.md', 'validation-cases.md', 'holdout-cases.md'):
+        if os.path.exists(os.path.join(E, arq)):
+            t = open(os.path.join(E, arq), encoding='utf-8').read()
+            for m in re.finditer(r'^### #(\d+) · (.*?)$(.*?)(?=^##)', t + '\n##', re.M | re.S):
+                out[f'{int(m.group(1)):02d}'] = (m.group(2), m.group(0).rstrip())
+    return out
+
+
+def regua(saida, nome, casos):
+    comuns = open(os.path.join(E, 'cases.md'), encoding='utf-8').read()
+    comuns = comuns[comuns.index('## Critérios comuns'):comuns.index('## Casos')].rstrip()
+    b = blocos_de_caso()
+    falta = [n for n in casos if n not in b]
+    assert not falta, f'casos sem régua: {falta}'
+    texto = comuns + '\n\n## Casos\n\n' + '\n\n'.join(b[n][1] for n in casos) + '\n'
+    open(os.path.join(E, saida, f'regua-{nome}.md'), 'w', encoding='utf-8').write(texto)
+    print(f'{saida}/regua-{nome}.md: {len(texto)} bytes, casos {", ".join(casos)}')
+
+
+def _uso(raw):
+    """timing.json do skill-creator a partir do evento 'result' do stream-json do run.py."""
+    for l in open(raw, encoding='utf-8'):
+        d = json.loads(l)
+        if d.get('type') == 'result':
+            u = d.get('usage', {})
+            tok = sum(u.get(k, 0) for k in ('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens'))
+            return {'total_tokens': tok, 'duration_ms': d.get('duration_ms', 0), 'total_duration_seconds': round(d.get('duration_ms', 0) / 1000, 1),
+                    'custo_usd': d.get('total_cost_usd', 0)}
+    return None
+
+
+def revisao(saida, ws):
     mapa = json.load(open(os.path.join(E, saida, 'mapa.json')))
     jp = [os.path.join(E, saida, f) for f in ('julgamento.json', 'julgamento-2.json')]
     a, b = [json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None for f in jp]
     fontes = sorted({m['fonte'] for m in mapa.values() if m['fonte'] != 'ancora'}, key=lambda f: -int(re.sub(r'\D', '', f) or 0))  # a mais nova primeiro
+    titulos = {n: t for n, (t, _) in blocos_de_caso().items()}
     n_runs = 0
     for l, m in sorted(mapa.items()):
-        if m['fonte'] == 'ancora' or m['rep'] != rep:
+        if m['fonte'] == 'ancora':
             continue
         n = l[:2]
         t = open(os.path.join(E, saida, l + '.md'), encoding='utf-8').read()
         ped = re.search(r'- pedido: `(.*)`', t).group(1).replace('\\n', '\n')
-        run = os.path.join(ws, f'caso-{n}', f'{fontes.index(m["fonte"]) + 1}-{m["fonte"]}')
+        nome = re.sub(r'[^a-z0-9]+', '-', titulos.get(n, '').split(' (')[0].lower().replace('·', ' ')).strip('-')
+        ev = os.path.join(ws, f'eval-{n}-{nome}')
+        conf = os.path.join(ev, f'{fontes.index(m["fonte"]) + 1}-{m["fonte"]}')
+        run = os.path.join(conf, f'run-{m["rep"][1:]}')
         os.makedirs(os.path.join(run, 'outputs'), exist_ok=True)
-        json.dump({'eval_id': int(n), 'prompt': ped}, open(os.path.join(ws, f'caso-{n}', 'eval_metadata.json'), 'w'), ensure_ascii=False)
+        meta = {'eval_id': int(n), 'eval_name': f'{n}-{nome}', 'prompt': ped, 'assertions': []}
+        for d in (ev, conf):  # o aggregate lê na pasta do caso; o visualizador, na pasta pai do run
+            json.dump(meta, open(os.path.join(d, 'eval_metadata.json'), 'w'), ensure_ascii=False)
         open(os.path.join(run, 'outputs', 'resposta.md'), 'w', encoding='utf-8').write(t.split('## Resposta final', 1)[-1].strip() + '\n')
+        raw = os.path.join(E, m['pasta'], 'raw', f"{m['versao']}-{n}.jsonl")
+        tm = _uso(raw) if os.path.exists(raw) else None
+        if tm:
+            json.dump(tm, open(os.path.join(run, 'timing.json'), 'w'), indent=1)
         if a and b:  # só a falha marcada pelos dois conta (D40); a evidência mostra as duas notas
             mec = mecanica(m['pasta'], f"{m['versao']}-{n}")
             exp = [{'text': k, 'passed': v, 'evidence': str(mec['nota'].get(k, ''))} for k, v in mec['resultado'].items() if v is not None]
@@ -260,13 +306,13 @@ def revisao(saida, ws, rep='r1'):
                 db = b.get(l, a[l]).get(k, {})  # B seletivo (D40): letra fora da lista = aprovada por A
                 if 'n/a' in (d.get('marca'), db.get('marca')):
                     continue
-                ev = d.get('trecho', '') if d.get('marca') == db.get('marca') else f"A: {d.get('marca')} — {d.get('trecho', '')} | B: {db.get('marca')} — {db.get('trecho', '')}"
-                exp.append({'text': k, 'passed': not (d.get('marca') == db.get('marca') == 'falha'), 'evidence': ev})
+                evid = d.get('trecho', '') if d.get('marca') == db.get('marca') else f"A: {d.get('marca')} — {d.get('trecho', '')} | B: {db.get('marca')} — {db.get('trecho', '')}"
+                exp.append({'text': k, 'passed': not (d.get('marca') == db.get('marca') == 'falha'), 'evidence': evid})
             ok = sum(e['passed'] for e in exp)
             json.dump({'expectations': exp, 'summary': {'passed': ok, 'failed': len(exp) - ok, 'total': len(exp), 'pass_rate': round(ok / len(exp), 2) if exp else 1}},
                       open(os.path.join(run, 'grading.json'), 'w'), ensure_ascii=False, indent=1)
         n_runs += 1
-    assert n_runs, f'nenhuma saída {rep} em {saida}'
+    assert n_runs, f'nenhuma saída em {saida}'
     print(n_runs, 'saídas em', ws, '(com notas)' if a and b else '(sem notas)')
 
 
@@ -280,5 +326,6 @@ if __name__ == '__main__':
      'titulos': lambda: titulos(a[0]),
      'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
      'consolidar-reps': lambda: consolidar_reps(a[0]),
-     'revisao': lambda: revisao(a[0], a[1], *a[2:]),
+     'revisao': lambda: revisao(a[0], a[1]),
+     'regua': lambda: regua(a[0], a[1], a[2].split(',')),
      'concordancia': lambda: concordancia(a)}[sys.argv[1]]()

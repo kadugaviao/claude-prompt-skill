@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && echo --- && ls -a | Read {\"file_path\": \"node/vite.config.ts\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "32 linhas com texto, teto 80"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Agêntica longa'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no caminho, até build, testes e dev server funcionarem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"Pare e relate se: build ou testes já falham no estado de partida por outro motivo; a correção exigir mudar o comportamento da aplicação; alguma etapa pedir uma ação de \\\"Pergunte antes de\\\".\""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Stack atual (devDependencies): `vite ^5.4.9`,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Pergunte antes de: adicionar dependência nova; atualizar React ou pacotes fora do build e dos testes; commit; push.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"alguma etapa pedir uma ação de \\\"Pergunte antes de\\\"\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "A: passa — \"Gerenciador: pnpm (`packageManager: pnpm@9.12.0`, `pnpm-lock.yaml`); não há `node_modules` instalado.\" | B: falha — commite o `pnpm-lock.yaml` atualizado junto com o `package.json`."
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

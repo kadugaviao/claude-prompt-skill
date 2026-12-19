@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "19 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva o texto de um aviso aos clientes informando que o frete vai subir no mês que vem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- confirme: o texto serve para e-mail e WhatsApp, com uma linha de assunto opcional no início.\" / \"O texto final, pronto para colar, sem meta-comentário. Variantes só se pedidas.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"2. O novo valor ou percentual: [novo valor ou X%].\" / \"- confirme: a nova tarifa começa em 01/01/2027.\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"(nenhuma)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"- Não envie o texto por e-mail, mensagem ou qualquer outro canal, porque o pedido é \\\"só o texto, não manda nada\\\".\"; \"- Os dados não informados aparecem entre colchetes.\"; \"- confirme: o percentual e o motivo do aumento ficam entre colchetes.\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"Hoje é 09/12/2026, então \\\"mês que vem\\\" é janeiro de 2027.\""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

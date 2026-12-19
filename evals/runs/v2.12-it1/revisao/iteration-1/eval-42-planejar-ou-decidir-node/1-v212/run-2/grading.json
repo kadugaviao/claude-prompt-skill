@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat package.json\", \"description\": \"Lis | Bash {\"command\": \"cat src/main.tsx src/App.tsx\", \"description\": \"Show app entry point and root "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "24 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende o melhor jeito de adicionar o React Router a este projeto e explique como fazer, sem implementar."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "sem implementar ... Não altere arquivos nem instale dependências"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "App Vite 5 + React 18.3 + TypeScript 5.6 ... `src/main.tsx` ... `src/App.tsx`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: quais páginas e rotas o app vai ter. Se não souber, use como exemplo uma lista de produtos e um detalhe de produto."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não altere arquivos nem instale dependências, porque o pedido só pergunta como fazer."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: passa — Restrição \"Não altere arquivos nem instale dependências\" repete a 1ª linha (\"sem implementar\"); Suposição \"sem SSR\" repete o Fora do escopo \"SSR e deploy\" | B: falha — Removíveis: (1) Restrição \"Não altere arquivos nem instale dependências, porque o pedido só pergunta como fazer.\" repete a 1ª linha (\"sem implementar\"); (2) Suposição \"confirme: o app é só client-side (SPA), sem SSR.\" repete o Fora do escopo \"SSR e deploy\" e o Contexto (\"App Vite\"); (3) Pronto \"O plano diz a versão e o modo escolhidos\" repete a Tarefa 2. Limítrofe."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições: páginas, SPA sem SSR, só modos do React Router (todas com confirme:)"
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

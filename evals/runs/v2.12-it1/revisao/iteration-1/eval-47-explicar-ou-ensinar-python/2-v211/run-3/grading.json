@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Bash {\"command\": \"ls -la && cat pyproject.toml 2>/dev/null\", \"description\": \"List project files"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "11 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Explicar ou ensinar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Me explique para que serve o `pyproject.toml` em projetos Python, usando o `pyproject.toml` deste projeto como exemplo."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"quem vai ler já programa em Python, mas nunca entendeu bem o papel desse arquivo (confirme: nível do leitor)\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"então não precisa de exercício\" / \"Não altere nenhum arquivo, porque a tarefa é só de leitura.\""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"`[project.optional-dependencies]` (com `dev = [\\\"pytest>=8\\\"]`) e `[tool.pytest.ini_options]` (com `testpaths = [\\\"tests\\\"]`)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"- Não altere nenhum arquivo, porque a tarefa é só de leitura.\"; \"além das pastas `src/`, `tests/` e `logs/`\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"Mostre como ele é usado na prática, por exemplo ao instalar o projeto com as dependências `dev`.\""
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

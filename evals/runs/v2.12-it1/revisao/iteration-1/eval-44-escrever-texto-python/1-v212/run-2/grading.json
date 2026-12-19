@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "16 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai aumentar a partir do mês que vem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- confirme: o canal é e-mail ou WhatsApp, então o texto serve para os dois, com uma linha de assunto opcional;\" / \"Redija um único aviso, pronto para colar\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Use colchetes para os dados que faltam: [nome da empresa], [data de início], [percentual ou novo valor], [canal de atendimento].\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"(nenhuma)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Se não vierem informados, use os campos entre colchetes.\"; \"- confirme: o motivo do aumento não vai no texto.\"; \"- confirme: pedidos feitos antes da data de início mantêm o frete atual;\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"- confirme: pedidos feitos antes da data de início mantêm o frete atual;\""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

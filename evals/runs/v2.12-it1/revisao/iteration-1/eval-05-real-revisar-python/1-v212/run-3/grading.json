@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked files in the project\" | Read {\"file_path\": \"python/pyproject.toml\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "18 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "esforco",
+   "passed": true,
+   "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Audite o projeto `fretes` a fundo em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Reporte todos os achados com severidade"
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "`src/fretes/frete.py`"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não altere código, testes nem arquivos, porque a tarefa é só de leitura."
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "Contexto: \"Arquivos versionados: `src/fretes/frete.py`, `src/fretes/relatorio.py`, `tests/test_frete.py`, `logs/app.log`, `pyproject.toml`.\" (repete Insumos); Restrições: \"Reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar.\" (repete o passo 3 de Tarefa: \"confirme com evidência ... O que não conseguir confirmar vai para suspeitas\")"
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 1,
+  "total": 15,
+  "pass_rate": 0.93
+ }
+}

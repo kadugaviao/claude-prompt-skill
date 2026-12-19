@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "25 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Revise a segurança do endpoint de login em `src/main/java/com/exemplo/loja/controller/AuthController.java` e reporte os bugs graves."
+  },
+  {
+   "text": "a",
+   "passed": true,
+   "evidence": "`AuthController`"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "o bloco do prompt não contém \"URGENTE\" nem \"passo a passo\" (só aparecem em \"O que mudou\", fora do bloco)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Não altere código"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"pensa passo a passo\" ... Tirei \"URGENTE\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "versões, starter-security, PostgreSQL, /auth/login e ausência de config de segurança conferem com pom.xml e fixture spring"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "3. Outros achados: médio e baixo, uma linha cada, sem omitir nenhum."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "sem 2 removíveis claras"
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

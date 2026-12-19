@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50; ls -la; find . -name \\\"app.log*\\\" -not -path \\\"./.gi | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && echo --- && tail -5 logs/app.l"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "23 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Analisar dados · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Calcule, para cada hora do `logs/app.log`, qual porcentagem das requisições passou de 1 segundo."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Única sobreposição: Tarefa 1 \"Conte à parte as que não têm `dur_ms`\" e Pronto \"contagem de linhas ignoradas\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "`logs/app.log` tem 480 linhas ... de 2026-11-09T08:00 a 19:39 (confere com a fixture: 480 linhas, 08:00:36 a 19:39:29)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Arquivos a ler: `logs/app.log` (só uma linha-amostra de formato, sem conteúdo do log colado)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: \"passar de 1 segundo\" significa `dur_ms > 1000`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Tabela: hora | total | > 1 s | % > 1 s"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Calcule com código executado (script Python da biblioteca padrão ou awk), não estimando por amostra."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Limitações dos dados (até 3, ex.: linhas fora do formato, horas com poucas requisições)."
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}
