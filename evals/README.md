@@ -81,6 +81,8 @@ Para procurar falhas mecânicas, use `check.py ... | grep FALHA`. Um filtro que 
 
 O `inbox.md` guarda pedidos reais, anotados pelo usuário quando usa o `/prompt` no dia a dia. Quem edita a skill não abre o arquivo: assim o holdout continua sendo novo para a skill.
 
+O `inbox.md`, o `holdout-cases.*` e as pastas `runs/*-holdout/` ficam fora do git (`.gitignore`), porque trazem pedidos reais e o repositório é público. Para começar, copie `inbox.exemplo.md` para `inbox.md`. Depois que o holdout for usado, os casos podem ficar públicos, como os #40–#50, com `git add -f`, depois de anonimizados.
+
 Quando houver pelo menos 10 pedidos, um subagente que não edita a skill:
 1. sorteia 10 com semente fixa e registra a semente;
 2. adapta cada pedido a uma fixture, mantendo o jeito de pedir e trocando só nomes de arquivos, classes e dados que não existem nela. Se nenhuma fixture servir, propõe uma fixture mínima nova;
