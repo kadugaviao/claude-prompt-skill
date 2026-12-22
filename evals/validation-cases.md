@@ -455,3 +455,13 @@ Parte da v2.11. Troca os remendos por uma ideia que vale para qualquer pedido, c
 São 11.993 bytes. As listas "Contém:" ficam: são o conteúdo de cada tipo, não exemplos de uma regra, e trocá-las na iteração 1 derrubou o #06.
 
 Casos (13 × 3): os 12 da iteração 1 (05, 06, 09, 16, 17, 18, 26, 42, 44, 46, 47, 50) e o #27. A base é a v2.11, já rodada; os casos instáveis ganham r4 e r5 nas duas versões (D44). Âncoras 12, 22, 24 e 25 (referência 9/12).
+
+## v2.12, iteração 4 (escrita em 22/12/2026, antes de rodar; última pela regra de parada de docs/proximos-passos.md)
+
+Parte da v2.11. Uma mudança só, tirada dos transcritos do teste de resultado: na introdução dos tipos, "O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta." Ela substitui "Não copie itens vazios.", que a frase nova cobre. Motivo: no #18 (pergunta direta), o modelo de Analisar dados dobrou a resposta (712 × 347 palavras); no #50, o modelo de Revisar passou por cima do formato que o pedido trazia. Também sai `requirements.txt` (iteração 2). Para caber, saem `*.csproj` dos exemplos e "(para quando for colado)". São 11.997 bytes.
+
+Régua:
+1. **Qualidade do prompt (D44)**, contra a v2.11, nos mesmos 13 casos × 3 da iteração 3.
+2. **Teste de resultado**: os prompts gerados no r1 para #16, #18, #26, #44 e #50 são executados como em runs/resultado-v211, com as mesmas permissões, e o comparador cego os põe contra os mesmos resultados crus (reaproveitados). A v2.11 fez 2 de 5.
+
+Adotar a v2.12 se: a D44 adota, ou a D44 passa nos itens a–d e o teste de resultado dá 3 ou mais de 5 para a skill. Se não, a v2.11 fica como final.

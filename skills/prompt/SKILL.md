@@ -26,7 +26,7 @@ Use na linha "Tipo:" o nome exato de um dos 9 tipos. Vale a primeira regra que s
 
 ## 2. Colete contexto (até 3 leituras)
 
-Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `package.json`, `*.csproj`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
+Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `package.json`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
 
 ## 3. Pergunte ou assuma
 
@@ -44,7 +44,7 @@ Seções nesta ordem; omita as vazias (nunca "N/A"):
 <Objetivo no imperativo, 1–2 frases; o "para quê" só se vier do pedido ou das leituras>
 
 ## Contexto
-Só fatos das leituras que o pedido não diz (versões, o que existe hoje).
+Só fatos das leituras que o pedido não diz (versões, o que existe hoje). Não repita o pedido nem invente objetivo.
 
 ## Insumos
 Arquivos a ler: caminhos (sem colar o conteúdo).
@@ -54,7 +54,7 @@ Arquivos a ler: caminhos (sem colar o conteúdo).
 O que fazer (passos numerados só se a ordem importar). Fora do escopo: X, porque Y.
 
 ## Restrições
-- Regra, porque motivo.
+- Regra, porque motivo. Não repita o que já está em Fora do escopo.
 
 ## Pronto quando
 - Critério observável, com o comando real do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile).
@@ -84,7 +84,7 @@ Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense pas
 
 ## 5. Confira e entregue
 
-Releia o prompt como quem vai executá-lo: cada instrução aparece uma vez; sai a frase que serviria a qualquer tarefa, porque quem executa lê cada frase como ordem. Confira se um colega sem contexto executaria e se o pronto é verificável. Entregue:
+Confira se um colega sem contexto executaria e se o pronto é verificável. Entregue:
 
 **Tipo:** <nome exato> · **Modo:** <normal | plan mode> · **Esforço:** <padrão | alto>
 
@@ -100,7 +100,7 @@ sim: executo · ajuste: reescrevo só o afetado · "usa o original": executo seu
 Com `-p`, entregue só o bloco `text`.
 
 - **Modo:** plan mode se a tarefa altera arquivos em 3+ passos, decide arquitetura ou planeja migração (versão, framework, banco), mesmo que só peça o plano; senão normal, inclusive troca mecânica.
-- **Esforço alto:** depuração difícil, arquitetura, auditoria profunda ou agêntica longa. A 1ª linha do prompt é `ultrathink` (para quando for colado), e depois de "alto" escreva: "para executar aqui, rode `/effort xhigh` antes de responder sim".
+- **Esforço alto:** depuração difícil, arquitetura, auditoria profunda ou agêntica longa. A 1ª linha do prompt é `ultrathink`, e depois de "alto" escreva: "para executar aqui, rode `/effort xhigh` antes de responder sim".
 
 ## 6. Aprovação
 
@@ -108,7 +108,7 @@ Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse en
 
 ## Tipos de tarefa
 
-Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". Não copie itens vazios.
+Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta.
 
 ### 1. Implementar código (15–45 linhas)
 Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".
@@ -157,7 +157,7 @@ Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, 
 ```
 
 ### 6. Escrever texto (6–25 linhas)
-Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. O que o pedido não traz vai em Suposições com "confirme:", não como requisito: o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez.
+Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Estratégia de redação que o pedido não traz (desculpas, assumir a culpa, compensação, próximo passo) vai em Suposições com "confirme:", não como requisito.
 ```
 O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
 ```

@@ -1,6 +1,7 @@
 """Teste de resultado (passo 4 de docs/proximos-passos.md): o pedido cru × o prompt que a skill gerou, executados de verdade.
 
-Uso: python3 -I evals/resultado.py <saida> <pasta-das-saidas-da-skill> <versao> <casos> [--tsv validation-cases.tsv]
+Uso: python3 -I evals/resultado.py <saida> <pasta-das-saidas-da-skill> <versao> <casos> [--so-skill]
+  --so-skill: roda só o lado da skill (copie antes os NN-cru.md de outra rodada para <saida>)
 Ex.: python3 -I evals/resultado.py runs/resultado-v211 runs/v2.12-it1/base-v211/r1 v211 16,18,26,44,50
 
 Para cada caso, copia a fixture duas vezes para tmp/resultado/ e roda o Claude Code sem a skill, com permissões livres
@@ -114,7 +115,7 @@ for n in casos:
     prompt = bloco_text(open(os.path.join(origem, f'{versao}-{n}.md'), encoding='utf-8').read())
     assert prompt, f'{n}: a skill não gerou bloco text (perguntou?)'
     fx, ped = tsv[n][1], tsv[n][2].replace('\\n', '\n')
-    jobs += [(n, 'cru', ped, fx), (n, 'skill', prompt, fx)]
+    jobs += [(n, 'skill', prompt, fx)] if '--so-skill' in args else [(n, 'cru', ped, fx), (n, 'skill', prompt, fx)]
 with ThreadPoolExecutor(5) as ex:
     for linha in ex.map(lambda j: executa(*j), jobs):
         print(linha, flush=True)
