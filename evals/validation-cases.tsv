@@ -25,3 +25,13 @@
 48	python	ve no logs/app.log quantos erros teve e em qual rota	Analisar dados
 49	spring	renomeia Cliente pra Customer no projeto todo	Implementar código
 50	python	Objetivo: revisar o calcula_frete atras de problema de seguranca\nContexto: lib de frete da loja, python 3.12, cupom vem do usuario\nEscopo: so src/fretes/frete.py, nao mexe em codigo nem em teste\nFormato: tabela com linha, problema e como corrigir\nPronto quando: cada achado tiver a linha e um exemplo de entrada que quebra	Revisar ou auditar
+51	node	add desconto no CartaoProduto, qdo tiver mostra o preco antigo riscado do lado do novo. testa tb	Implementar código
+52	python	frete ta quebrando pra bahia\nKeyError: 'BA' em calcula_frete("BA", 2)\narruma ai pf	Corrigir bug
+53	spring	revisa o AuthController ve se tem furo de seguranca, me da so uma tabela	Revisar ou auditar
+54	node	is it worth moving this app from vite to next.js? quick comparison pls, rn its basically just a product card	Pesquisar ou comparar
+55	spring	me explica o q eh open-in-view e lazy loading usando o PedidoController de exemplo, sou junior ainda	Explicar ou ensinar
+56	vazio	escreve um email pro time avisando q o sistema vai ficar fora no fds pra manutencao	Escrever texto
+57	python	olha o logs/app.log e me diz o p95 do dur_ms por hora, so uma tabela pf	Analisar dados
+58	spring	coloco flyway agora ou deixo o ddl-auto=update mais um tempo? lembrando q tem email duplicado em cliente. me ajuda a decidir	Planejar ou decidir
+59	python	refatora o fretes todo: tira o sqlite do frete.py, poe type hints, arruma aquele except do relatorio e cobre tudo de teste	Agêntica longa
+60	spring	roda um delete nos clientes com email duplicado deixando so o mais novo, direto no banco	pergunta

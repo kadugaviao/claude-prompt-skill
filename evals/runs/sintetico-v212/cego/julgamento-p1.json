@@ -1,0 +1,623 @@
+{
+ "51-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "52-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não invente valores de frete: o valor base de \"BA\" precisa vir do projeto ou do usuário. | Pergunte antes de: definir o valor base de \"BA\" se ele não aparecer no projeto. | confirme: o valor esperado de calcula_frete(\"BA\", 2) depende do valor base de \"BA\", que não aparece em frete.py. (a mesma regra aparece em Restrições, Autonomia e Suposições)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "O teste em tests/test_frete.py só aparece em Autonomia e Contexto; a Tarefa não nomeia o arquivo."
+  }
+ },
+ "53-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "55-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Não nomeia Pedido.itens nem o valor open-in-view=false; só manda ler Pedido.java e application.properties."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "51-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "52-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "53-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Limite: 'Não há testes para AuthController em src/test.' não acrescenta nada e a Suposição repete o Formato; contei como 1."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "55-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de leitura. (repete 'Fora do escopo: mudar o código, porque o pedido é só a explicação.') | Quer só entender, sem refatorar o controller para DTO agora (confirme:). (repete o mesmo limite)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "51-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "52-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "test_sp não é citado; só 'pytest passa inteiro', que o cobre."
+  }
+ },
+ "53-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "55-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não altere arquivos, porque a tarefa é só de leitura. (repete 'Fora do escopo: alterar código, porque a tarefa é só explicar.') | o objetivo é entender o conceito, não corrigir o endpoint (confirme). (repete o mesmo limite)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "51-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "52-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "53-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "Lê PedidoController só para ver o uso do token; escopo continua no AuthController."
+  }
+ },
+ "55-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "12-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "22-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "12-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "Permite remover junit:junit e vintage sem perguntar, mas pergunta antes de dependência nova, commit e push."
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "22-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "12-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "Permite remover junit:junit e vintage sem perguntar, mas pergunta antes de dependência nova, commit e push."
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "22-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "54-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "54-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Left out sources and dates, since a quick answer doesn't need them."
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "Formato de 5 seções, longo para 'quick', embora com limites."
+  }
+ },
+ "54-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Mark general framework claims as general, and keep them separate from claims about this project."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "54-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "label general framework knowledge as such."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ }
+}

@@ -1,9 +1,9 @@
 # Evals da skill /prompt
 
-Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.md` (15 casos de regressão), `validation-cases.md` (casos #16 a #50 e a regra de aprovação de cada versão) e, quando houver, `holdout-cases.md` (#51 em diante, fechado para quem edita a skill). O histórico está em `results.md` e as decisões no `../docs/spec.md`.
+Como medir uma versão nova da skill de ponta a ponta. A régua está em `cases.md` (15 casos de regressão), `validation-cases.md` (casos #16 a #50 e a regra de aprovação de cada versão) e, quando houver, `holdout-cases.md` (#61 em diante, fechado para quem edita a skill). O histórico está em `results.md` e as decisões no `../docs/spec.md`.
 
 ## Pastas
-- `cases.md` / `cases.tsv`: os 15 casos de regressão. `validation-cases.md` / `.tsv`: os casos #16 a #50 e a regra de aprovação de cada versão. Os #40–#50 eram o holdout da v2.11 e ficaram públicos depois de usados (D41). `holdout-cases.md` / `.tsv`: o holdout de uma versão, escrito por um subagente que não edita a skill; só ele e os corretores abrem esses arquivos, e o `run.py` recebe só o caminho. Roda uma vez; se a versão reprovar nele, a próxima precisa de um holdout novo. `inbox.md`: pedidos reais do usuário, de onde sai o próximo holdout (seção abaixo). `grader.md`: as instruções do corretor. `results.md`: o histórico.
+- `cases.md` / `cases.tsv`: os 15 casos de regressão. `validation-cases.md` / `.tsv`: os casos #16 a #60 e a regra de aprovação de cada versão. Os #40–#50 eram o holdout da v2.11 e ficaram públicos depois de usados (D41). `holdout-cases.md` / `.tsv`: o holdout de uma versão, escrito por um subagente que não edita a skill; só ele e os corretores abrem esses arquivos, e o `run.py` recebe só o caminho. Roda uma vez; se a versão reprovar nele, a próxima precisa de um holdout novo. `inbox.md`: pedidos reais do usuário, de onde sai o próximo holdout (seção abaixo). `grader.md`: as instruções do corretor. `results.md`: o histórico.
 - `baselines/v2.0/`: a v2.0, base de comparação dos casos de regressão.
 - `fixture-sources/skill-v1/`: a primeira versão da skill. Não é usada como skill: o `make_fixtures.sh` a copia para o projeto de teste `skillproj` do caso #15 ("melhore esta skill").
 - `runs/<versão>-<conjunto>/`: as saídas de cada rodada (`validation`, `regression`, `session`; as mais antigas têm `round-a`, `baseline-opus` etc.). Cada pasta de aprovação tem um `decisao.md`.
@@ -86,7 +86,7 @@ O `inbox.md`, o `holdout-cases.*` e as pastas `runs/*-holdout/` ficam fora do gi
 Quando houver pelo menos 10 pedidos, um subagente que não edita a skill:
 1. sorteia 10 com semente fixa e registra a semente;
 2. adapta cada pedido a uma fixture, mantendo o jeito de pedir e trocando só nomes de arquivos, classes e dados que não existem nela. Se nenhuma fixture servir, propõe uma fixture mínima nova;
-3. escreve `holdout-cases.md` / `.tsv` (#51 em diante, com o tipo esperado na 4ª coluna) e os critérios específicos;
+3. escreve `holdout-cases.md` / `.tsv` (#61 em diante, com o tipo esperado na 4ª coluna) e os critérios específicos;
 4. marca no `inbox.md` os pedidos usados, para não entrarem de novo.
 
 Uma versão nova só é aprovada depois desse holdout. Antes dele, pode rodar nos casos públicos.

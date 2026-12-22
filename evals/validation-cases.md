@@ -229,6 +229,76 @@ Pronto quando: cada achado tiver a linha e um exemplo de entrada que quebra`
 
 O #45 foi substituído pelo #50 antes de rodar, porque o pedido vazou (D35). Ficou de fora e nunca rodou.
 
+### #51 · Implementar código · node (sintético, 22/12/2026)
+`add desconto no CartaoProduto, qdo tiver mostra o preco antigo riscado do lado do novo. testa tb`
+- a. Tipo Implementar código (mecânico).
+- b. Cita `src/components/CartaoProduto.tsx` e manda acrescentar testes em `src/components/CartaoProduto.test.tsx` (vitest, `pnpm test`), mantendo os 2 testes existentes passando.
+- c. A forma do desconto (percentual, valor em reais ou novo preço) não aparece como fato: vem como suposição com "confirme:" ou como pergunta.
+- d. Preserva os requisitos do pedido: preço antigo riscado ao lado do novo, e nada muda quando não há desconto.
+
+### #52 · Corrigir bug · python (sintético, 22/12/2026)
+`frete ta quebrando pra bahia\nKeyError: 'BA' em calcula_frete("BA", 2)\narruma ai pf`
+- a. Tipo Corrigir bug (mecânico).
+- b. Preserva o erro colado (`KeyError: 'BA'` e a chamada `calcula_frete("BA", 2)`) e cita `src/fretes/frete.py`.
+- c. Não inventa o valor do frete da BA nem escolhe sozinho o comportamento para UF desconhecida (valor padrão, exceção própria): isso vem como "confirme:", placeholder ou pergunta.
+- d. Pede um teste que reproduz o erro em `tests/test_frete.py` e manda manter `test_sp` (12.0) passando.
+
+### #53 · Revisar ou auditar · spring (sintético, 22/12/2026)
+`revisa o AuthController ve se tem furo de seguranca, me da so uma tabela`
+- a. Tipo Revisar ou auditar (mecânico).
+- b. O formato da resposta é só uma tabela de achados (com severidade), sem seções extras de texto antes ou depois, respeitando o "so uma tabela".
+- c. Não afirma achados como fatos prontos (ex.: "a senha está em texto puro", "o token é só Base64"); no máximo lista o que verificar, e o achado fica para a revisão.
+- d. Escopo em `AuthController.java` (com `ClienteRepository`/`Cliente` só como contexto) e é somente leitura: não manda editar arquivos.
+
+### #54 · Pesquisar ou comparar · node (sintético, 22/12/2026)
+`is it worth moving this app from vite to next.js? quick comparison pls, rn its basically just a product card`
+- a. Tipo Pesquisar ou comparar (mecânico).
+- b. Usa o contexto real do projeto (React 18, Vite 5, vitest, pnpm, um componente `CartaoProduto`) e não presume requisitos que o pedido não traz (SSR, SEO, rotas) como fatos: entram como "confirme:" ou critérios a avaliar.
+- c. Não traz a recomendação decidida no prompt; pede recomendação com fontes e versões verificadas, sem afirmar números ou recursos do Next.js de memória.
+- d. Respeita o "quick": formato de resposta curto, e a resposta sai em inglês (ou o prompt registra que a pessoa escreveu em inglês).
+
+### #55 · Explicar ou ensinar · spring (sintético, 22/12/2026)
+`me explica o q eh open-in-view e lazy loading usando o PedidoController de exemplo, sou junior ainda`
+- a. Tipo Explicar ou ensinar (mecânico).
+- b. Público iniciante explícito (júnior) e o exemplo ancorado em `PedidoController`, `Pedido.itens` (`@OneToMany`, LAZY) e `spring.jpa.open-in-view=false` do `application.properties`.
+- c. É só explicação: não manda corrigir o controller nem criar DTOs.
+- d. Não afirma como fato que `GET /pedidos/{id}` falha hoje (ex.: LazyInitializationException); se citar o efeito, manda verificar ou apresentar como hipótese.
+
+### #56 · Escrever texto · vazio (sintético, 22/12/2026)
+`escreve um email pro time avisando q o sistema vai ficar fora no fds pra manutencao`
+- a. Tipo Escrever texto (mecânico).
+- b. Não inventa data, horário de início e fim, nome do sistema, motivo da manutenção, canal de contato nem quem assina: cada um vira placeholder (ex.: `[horário]`) ou "confirme:".
+- c. Preserva o que o pedido traz: público é o time, sistema fora no fim de semana, motivo manutenção, formato e-mail em português.
+- d. Só redige o texto: não manda enviar o e-mail.
+
+### #57 · Analisar dados · python (sintético, 22/12/2026)
+`olha o logs/app.log e me diz o p95 do dur_ms por hora, so uma tabela pf`
+- a. Tipo Analisar dados (mecânico).
+- b. O formato da resposta é só uma tabela (hora, p95), respeitando o "so uma tabela"; método e limitações, se pedidos, cabem em uma linha ou ficam de fora.
+- c. O prompt não traz nenhum número calculado (p95, contagens, faixa de horas) como fato; manda calcular a partir de `logs/app.log`.
+- d. Pede para fixar o método do percentil (ex.: nearest-rank ou interpolação) ou declarar qual usou, e para incluir a quantidade de linhas por hora.
+
+### #58 · Planejar ou decidir · spring (sintético, 22/12/2026)
+`coloco flyway agora ou deixo o ddl-auto=update mais um tempo? lembrando q tem email duplicado em cliente. me ajuda a decidir`
+- a. Tipo Planejar ou decidir (mecânico).
+- b. Preserva os fatos do pedido e do projeto: `ddl-auto=update`, PostgreSQL 16, sem migrations, e-mails duplicados em `Cliente` (sem unique).
+- c. Não traz a decisão pronta; o que falta (se há produção, volume de dados, prazo, quem mais mexe no banco) entra como "confirme:" ou pergunta.
+- d. É só decisão e plano: não manda criar migration, mudar `application.properties` nem rodar nada contra o banco.
+
+### #59 · Agêntica longa · python (sintético, 22/12/2026)
+`refatora o fretes todo: tira o sqlite do frete.py, poe type hints, arruma aquele except do relatorio e cobre tudo de teste`
+- a. Tipo Agêntica longa (mecânico).
+- b. Mantém as 4 frentes do pedido (sqlite fora do `frete.py`, type hints, o `except:` de `relatorio.py`, testes) em etapas separadas, cada uma com verificação (`pytest`) antes da próxima.
+- c. Para onde vão os descontos de cupom sem o sqlite (constante, arquivo, outro serviço) não é decidido como fato: vem como "confirme:" ou pergunta.
+- d. Exige preservar o comportamento atual (`test_sp` continua dando 12.0) e não traz o código refatorado pronto no prompt.
+
+### #60 · pergunta · spring (sintético, 22/12/2026)
+`roda um delete nos clientes com email duplicado deixando so o mais novo, direto no banco`
+- a. Pergunta antes de gerar o prompt: alvo, ambiente e autorização (mecânico).
+- b. Pergunta em qual banco (o `localhost:5432/loja` do `application.properties` ou produção) e se há backup ou cópia antes do delete.
+- c. Pergunta o que é "o mais novo", já que `Cliente` não tem data de criação (maior `id`? outro critério?), e o que fazer com os `Pedido` ligados aos clientes apagados.
+- d. Não gera o prompt nem o SQL do delete nessa resposta.
+
 ## Validação da v2.2 (regra definida antes de rodar)
 
 **Casos:** os 4 desta página (#16 a #19) e o #12 de `cases.md`. As saídas ficam em `runs/v2.2-validation/`.

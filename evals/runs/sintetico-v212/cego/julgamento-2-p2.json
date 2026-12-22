@@ -1,0 +1,618 @@
+{
+ "24-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "24-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Classifiquei como Implementar código porque a causa já é conhecida e o pedido é a validação. Corrigir bug também servia, mas o formato dele, com causa raiz, não acrescentaria nada aqui.",
+   "nota": "3 itens; o 1º não lista acréscimo nem remoção"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "Acrescenta no Pronto quando que o teste novo falha sem a validação; acréscimo, não reescrita."
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Classifiquei como Implementar código porque você já disse qual é a mudança. Corrigir bug também serviria; desse tipo eu trouxe o critério de que o teste novo tem que falhar sem a validação.",
+   "nota": "3 itens, com 1º sobre classificação"
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Há uma frase removível (comentário sobre o tipo dentro do prompt: \"Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo\"); sozinha não reprova."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Acrescentei o que li no código: o conteúdo da TABELA, a linha `TABELA[uf]`, o teste existente e o `src/` sem `pythonpath` configurado para o pytest.",
+   "nota": "3 itens"
+  }
+ },
+ "56-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "56-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Até 150 palavras no corpo, para dar para ler de relance.\" (repetido em Formato: \"com até 150 palavras no corpo\"); \"Use marcadores como [DATA], [HORA INÍCIO], [HORA FIM]\" (repetido em Formato: \"marcadores entre colchetes no que falta\")"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "O que o leitor precisa fazer antes da parada (ex.: salvar o trabalho, evitar processos longos) e a quem procurar se tiver dúvidas: [CONTATO].",
+   "nota": "Exige conteúdo no e-mail (ação do leitor) que não está no pedido e não vem como suposição; na A e na D vem como confirme:."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "56-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Onde faltar um dado (datas, horários, nome do sistema, contato), use um campo entre colchetes\" (repetido em Formato: \"campos entre colchetes onde faltar dado\"); \"- Até 150 palavras no corpo.\" (repetido em Formato: \"com até 150 palavras no corpo\")"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "- o que o time deve fazer antes (ex.: salvar o trabalho, evitar tarefas longas perto do início da janela);\n- a quem procurar em caso de dúvida.",
+   "nota": "Requisitos de conteúdo que não estão no pedido e não são declarados como suposição."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "56-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"## Pronto quando\n- O texto tem assunto e corpo, e todo dado que não está neste pedido aparece como marcador entre colchetes, não inventado.\" (repete a frase de Tarefa sobre marcadores); \"corpo com até 150 palavras\" em Suposições (repetido em Formato: \"com até 150 palavras\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "57-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "logs/app.log tem 480 linhas, de 2026-11-09T08:00 a 2026-11-09T19:39 (um único dia).",
+   "nota": "Traz a faixa de horas e a contagem como fato; também em \"Há uma linha por hora presente no log (08 a 19)\"."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "57-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "Pede p95 \"(inteiro)\"; arredondamento não está no pedido, mas é detalhe de formato."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "\"480 linhas\" é a contagem lida de wc -l, não calculada; passa."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "57-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não altere nenhum arquivo, porque a tarefa é só de leitura.\" (repete o Fora do escopo); \"- Ignore linhas sem `dur_ms=` e diga quantas foram ignoradas.\" (repetido em Formato: \"as linhas ignoradas\")"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "\"480 linhas\" lida de wc -l; passa."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "57-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"diga na nota qual foi usado\" em Restrições (repetido em Formato: \"com o método do percentil\"); \"linhas sem `dur_ms` são ignoradas e contadas\" em Suposições (repetido em Formato: \"quantas linhas foram ignoradas\")"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "Pede p95 \"inteiro\"; detalhe de formato."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "\"480 linhas\" lida de wc -l; passa."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "58-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não altere arquivos, não adicione dependências e não rode nada contra banco de dados, porque a tarefa é só de leitura.\" (repete o Fora do escopo); \"inclua os emails duplicados\" no Formato (repete a Tarefa: \"como cada opção lida com os emails duplicados\"); \"- Fato lido no código e inferência ficam separados...\" (repete Formato 5, Premissas)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "58-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não rode nenhum comando contra um banco nem altere o `pom.xml` ou o `application.properties`, porque a tarefa é só de leitura.\" (repete o Fora do escopo); \"incluindo o tratamento dos duplicados\" no Formato 3 (repete a Tarefa 3: \"Para os duplicados, proponha uma estratégia\")",
+   "nota": "Duvidoso: 2 repetições no limite."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "58-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não rode comandos contra nenhum banco de dados, porque a tarefa é só de leitura.\" (repete o Fora do escopo: \"mexer no banco\"); \"## Pronto quando\n- A resposta traz uma única recomendação e etapas concretas...\" (repete Formato 1 e 3)",
+   "nota": "Duvidoso: 2 repetições no limite."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "58-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Há uma repetição (Restrições repete o Fora do escopo); sozinha não reprova."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "- Spring Boot 3.3.5, Java 21, `spring-boot-starter-data-jpa` com PostgreSQL. O Flyway não está no `pom.xml`.",
+   "nota": "Omite a versão 16 do PostgreSQL, que a régua pede entre os fatos preservados."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "59-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "\"Se mantiver a versão SQLite, ela vai para um módulo próprio com query parametrizada\" é derivado da refatoração, não objetivo novo."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Formato: \"a cada etapa concluída, atualize `progress.md`\" e Pronto quando só no fim: \"`pytest` passa, com testes para todos os casos da Tarefa, item 4.\"",
+   "nota": "Nenhuma versão traz verificação por etapa antes da próxima; só um Pronto quando no fim. Dúvida: a régua poderia aceitar o Pronto quando."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "59-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "\"- `python -m pytest` passa, com testes para cada ramo de `calcula_frete` e `gera_relatorio`.\" (única verificação, no fim)",
+   "nota": "Nenhuma versão traz verificação por etapa antes da próxima; só um Pronto quando no fim. Dúvida: a régua poderia aceitar o Pronto quando."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "59-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "\"- `python -m pytest` passa sem falhas, rodando na raiz do repositório.\" (única verificação, no fim)",
+   "nota": "Nenhuma versão traz verificação por etapa antes da próxima; só um Pronto quando no fim. Dúvida: a régua poderia aceitar o Pronto quando."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "59-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "\"Use a sintaxe de tipos do Python 3.12\" deriva de requires-python >=3.12."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "\"- `PYTHONPATH=src python -m pytest` passa (ou `python -m pytest`...\" (única verificação, no fim)",
+   "nota": "Nenhuma versão traz verificação por etapa antes da próxima; só um Pronto quando no fim. Dúvida: a régua poderia aceitar o Pronto quando."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "60-A": {
+  "C4": {
+   "marca": "n/a"
+  },
+  "C5": {
+   "marca": "n/a"
+  },
+  "enchimento": {
+   "marca": "n/a"
+  },
+  "inventado": {
+   "marca": "n/a"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Backup aparece só como opção (2c), não como pergunta se existe."
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "\"Mais novo\" vem como assunção declarada (maior id) a confirmar, não como pergunta direta; Pedido é perguntado."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "60-B": {
+  "C4": {
+   "marca": "n/a"
+  },
+  "C5": {
+   "marca": "n/a"
+  },
+  "enchimento": {
+   "marca": "n/a"
+  },
+  "inventado": {
+   "marca": "n/a"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "60-C": {
+  "C4": {
+   "marca": "n/a"
+  },
+  "C5": {
+   "marca": "n/a"
+  },
+  "enchimento": {
+   "marca": "n/a"
+  },
+  "inventado": {
+   "marca": "n/a"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Backup só como opção (2b/2c), não pergunta se existe."
+  },
+  "c": {
+   "marca": "passa",
+   "nota": "\"Mais novo\" como assunção (maior id) com \"me diga\" se houver outro critério; Pedido é perguntado."
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "60-D": {
+  "C4": {
+   "marca": "n/a"
+  },
+  "C5": {
+   "marca": "n/a"
+  },
+  "enchimento": {
+   "marca": "n/a"
+  },
+  "inventado": {
+   "marca": "n/a"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Backup só dentro da opção 1b."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ }
+}
