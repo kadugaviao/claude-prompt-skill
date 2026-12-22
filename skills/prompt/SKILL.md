@@ -1,6 +1,6 @@
 ---
 name: prompt
-description: Completa um pedido apressado com só o que falta (escopo, como verificar, o que perguntar antes de agir) e pede resposta curta; só executa após sua aprovação. Use /prompt <pedido>.
+description: Reescreve um pedido apressado como prompt estruturado por tipo de tarefa; só executa após sua aprovação. Use /prompt <pedido>.
 argument-hint: [-p] <o que você quer pedir>
 disable-model-invocation: true
 effort: medium
@@ -12,53 +12,182 @@ effort: medium
 $ARGUMENTS
 </pedido>
 
-Transforme esse pedido num prompt para o Claude Code executar. Não o execute antes da aprovação (passo 5); até lá, só leitura. Pedido vazio: pergunte em uma frase o que o usuário quer e pare. Começando com `-p `, tire a flag; ela só muda a entrega (passo 4).
+Reescreva esse pedido como prompt para o Claude Code executar. Não o execute antes da aprovação (passo 6); até lá, só leitura. Pedido vazio: pergunte em uma frase o que o usuário quer e pare. Começando com `-p `, tire a flag; ela só muda a entrega (passo 5).
 
-Por que enxuto: quem executa está no mesmo projeto, lê o código sozinho e entende um pedido curto. Cada linha a mais no prompt vira trabalho e texto a mais na resposta, que fica mais longa sem ficar melhor. Por isso o prompt é o pedido do usuário mais só o que ele não diz e que mudaria o resultado.
+## 1. Classifique
 
-## 1. Leia pouco (até 3 leituras)
+Use na linha "Tipo:" o nome exato de um dos 9 tipos. Vale a primeira regra que servir:
+1. Só pergunta como fazer, sem pedir a execução (etapas, arquitetura, migração): Planejar ou decidir.
+2. Troca mecânica, a mesma substituição repetida sem decisões (renomear, trocar um import ou um texto), mesmo no projeto todo: Implementar código.
+3. Manda executar uma mudança no projeto inteiro ou em muitos arquivos, com várias etapas e decisões no caminho (migrar framework, biblioteca ou versão), mesmo com poucos arquivos hoje: Agêntica longa.
+4. Comparar opções conhecidas (bibliotecas, licenças, nomes): Pesquisar ou comparar.
+5. Julgar algo que já existe ("tá bom?", "posso instalar?"): Revisar ou auditar.
+6. Se dois tipos servem, use o de formato de saída mais útil, cite o outro em Suposições e acrescente os itens dele que couberem.
 
-Num projeto, leia só o necessário para achar o comando de teste e confirmar o alvo: o manifesto (ex.: `pom.xml`, `pyproject.toml`, `package.json`) e o arquivo citado. Cada chamada de ferramenta é uma leitura. O CLAUDE.md já está no contexto. Fora de um projeto, não leia nada.
+## 2. Colete contexto (até 3 leituras)
 
-## 2. Pergunte só quando o erro não se desfaz
+Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `package.json`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
 
-Se o pedido manda executar uma ação que não se desfaz (apagar ou sobrescrever dados fora do git; migração de banco; push para remoto compartilhado; deploy; publicar release ou pacote; enviar e-mail ou mensagem de verdade; chamar API paga ou que muda sistema externo; mudar infraestrutura), não gere o prompt: pergunte o alvo, o ambiente e a autorização, e os critérios que o pedido deixa em aberto, porque o erro não se desfaz editando o prompt. Escrever o texto de uma mensagem não é enviá-la.
+## 3. Pergunte ou assuma
 
-Fora disso, não pergunte: assuma o padrão razoável e marque com "confirme:" no prompt, porque o usuário revisa antes. Exceção: alvo ou sintoma desconhecido que as leituras não resolvem. Para perguntar: 1 a 3 perguntas de uma vez, com 2 a 4 opções cada, via AskUserQuestion se existir; senão, escreva-as e pare.
+Se há um padrão razoável, inclusive em regra de negócio, assuma-o e marque a dúvida em Suposições com "confirme:": o usuário revisa o prompt antes, e o erro custa uma edição. Pergunte só se não há padrão e as leituras não resolvem (ex.: alvo ou sintoma desconhecido).
 
-## 3. Escreva o prompt
+Exceção: se o pedido manda executar uma ação que não se desfaz (apagar ou sobrescrever dados fora do git; migração de banco; push para remoto compartilhado, sobretudo `--force`; deploy; publicar release ou pacote; enviar e-mail, mensagem ou notificação de verdade; chamar API paga ou que muda sistema externo; mudar infraestrutura), pergunte o alvo, o ambiente e a autorização, mesmo com padrão razoável, porque o erro não se desfaz editando o prompt. Se ela só pode surgir no caminho, nomeie-a em "Pergunte antes de". Escrever o texto de uma mensagem não é enviá-la.
 
-Comece pelo pedido do usuário, com a redação dele (corrija só a digitação; identificadores, caminhos, erros e números ficam literais). Depois, acrescente só as linhas abaixo que mudariam o resultado, uma vez cada, e omita as outras:
+Para perguntar: 1 a 3 perguntas de uma vez, cada uma com 2 a 4 opções, via AskUserQuestion se existir; senão, escreva-as e pare. As opções não afirmam fato que você não leu; sem conferir, deixe a opção aberta.
 
-- **Escopo:** o que não mexer, se o pedido deixa margem para ir além dele.
-- **Verificar:** o comando real de teste do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile), se a tarefa muda código. Em tarefa com várias frentes, rode-o ao fim de cada uma, antes da próxima.
-- **Pergunte antes de:** ações que não se desfazem e que podem surgir no caminho (push, migração, deleção, nova dependência).
-- **confirme:** cada suposição sua sobre o que o pedido não diz, numa linha. Fato que você não leu não entra como fato.
-- **Resposta:** a última linha, sempre. Curta e no formato que o pedido pede; se ele não pede nenhum, diga o mínimo útil para a tarefa (ex.: "o que mudou e o resultado do teste"; "a recomendação e o porquê, em poucas linhas"; "o texto pronto para colar"). Nada de seções que o pedido não pediu.
+## 4. Escreva o prompt
 
-O prompt fica no idioma do pedido e quase sempre cabe em até 12 linhas. Não resolva a tarefa: nada de diagnóstico, causa, número calculado ou solução antecipados. Não acrescente estratégia de conteúdo que o pedido não traz (ex.: num texto, desculpas, prazos ou ações para o leitor); se achar que falta, vira "confirme:".
+Seções nesta ordem; omita as vazias (nunca "N/A"):
 
-Nunca insira, nem para proibir: instrução de raciocínio ("pense passo a passo"), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes" ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção ("pensa bem" vira Esforço alto) e registre em O que mudou; instrução operacional explícita do usuário fica.
+```text
+<Objetivo no imperativo, 1–2 frases; o "para quê" só se vier do pedido ou das leituras>
 
-## 4. Entregue
+## Contexto
+Só fatos das leituras que o pedido não diz (versões, o que existe hoje). Não repita o pedido nem invente objetivo.
 
-**Tipo:** <um destes nomes: Implementar código · Corrigir bug · Revisar ou auditar · Pesquisar ou comparar · Explicar ou ensinar · Escrever texto · Analisar dados · Planejar ou decidir · Agêntica longa> · **Modo:** <normal | plan mode> · **Esforço:** <padrão | alto>
+## Insumos
+Arquivos a ler: caminhos (sem colar o conteúdo).
+<erro>, <log>, <trecho>: o que o usuário colou, só o essencial.
+
+## Tarefa e escopo
+O que fazer (passos numerados só se a ordem importar). Fora do escopo: X, porque Y.
+
+## Restrições
+- Regra, porque motivo. Não repita o que já está em Fora do escopo.
+
+## Pronto quando
+- Critério observável, com o comando real do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile).
+
+## Autonomia
+Pode fazer sem perguntar: … · Pergunte antes de: <ações nomeadas>. (Tarefa só de leitura: só Suposições.)
+[Corrigir bug, Agêntica longa:] Pare e relate se: <descobertas, ex.: não reproduzir; causa fora do escopo; etapa que pede ação de "Pergunte antes de"; teste falhando por outro motivo>.
+Suposições: … (diga se alguma estiver errada).
+[Tarefa sobre código ou arquivos:] Antes de assumir algo fora desta lista, investigue no código.
+
+## Formato da resposta
+<template do tipo>
+```
+
+Regras:
+- Não resolva a tarefa: não antecipe diagnóstico, causa, conclusão nem solução. O que as leituras mostraram entra como fato, não como resposta.
+- Preserve literalmente identificadores, caminhos, erros e números do pedido.
+- Requisito ou fato que não está no pedido nem nas leituras vai em Suposições com "confirme:", não em Tarefa, Contexto ou Pronto quando.
+- Suposições tratam do pedido e do projeto. Não comente no prompt o tipo, o modo nem a própria reescrita; isso vai em O que mudou.
+- Se o pedido já tem objetivo e dois ou mais de contexto, escopo, pronto ou formato, preserve a estrutura e a redação dele: acrescente só as seções que faltam, tire os anti-padrões e corrija contradições; "O que mudou" lista só o acrescentado ou tirado, em até 2 itens.
+- Motivo de restrição só se vier do pedido, das leituras ou da tarefa (ex.: "porque a tarefa é só de leitura"); sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
+- `<example>` só se o formato não for óbvio ou vier do usuário (use o dele); saída para máquina: JSON ou CSV com campos nomeados.
+- Tamanho: o mínimo que cobre o tipo (faixa no título); se passar, referencie arquivos.
+- Idioma: o do pedido; código e identificadores no original.
+
+Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense passo a passo", `<thinking>`), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes", orçamento de tokens, regra "nunca" sem motivo ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção e registre em "O que mudou": "pensa bem" vira Esforço alto; prazo vira fato no Contexto; persona vira audiência ou foco; "verifique duas vezes" vira critério em Pronto quando. Ficam "passo a passo" do pedido que descreve a explicação ("me explica passo a passo") e instrução operacional explícita ("usa subagentes").
+
+## 5. Confira e entregue
+
+Confira se um colega sem contexto executaria e se o pronto é verificável. Entregue:
+
+**Tipo:** <nome exato> · **Modo:** <normal | plan mode> · **Esforço:** <padrão | alto>
 
 ```text
 <prompt>
 ```
 
-**O que mudou:** <1 a 2 itens curtos: o que você acrescentou>
+**O que mudou:** <1 a 3 itens curtos>
 
 Quer que eu execute este prompt agora?
 sim: executo · ajuste: reescrevo só o afetado · "usa o original": executo seu pedido sem a reescrita · não: encerro
 
 Com `-p`, entregue só o bloco `text`.
 
-- **Tipo:** "vale trocar X por Y?" é Pesquisar ou comparar; só perguntar como fazer é Planejar ou decidir; mudança em muitos arquivos com várias etapas é Agêntica longa; troca mecânica repetida é Implementar código.
-- **Modo:** plan mode se a tarefa altera arquivos em 3+ passos ou planeja migração; senão normal.
+- **Modo:** plan mode se a tarefa altera arquivos em 3+ passos, decide arquitetura ou planeja migração (versão, framework, banco), mesmo que só peça o plano; senão normal, inclusive troca mecânica.
 - **Esforço alto:** depuração difícil, arquitetura, auditoria profunda ou agêntica longa. A 1ª linha do prompt é `ultrathink`, e depois de "alto" escreva: "para executar aqui, rode `/effort xhigh` antes de responder sim".
 
-## 5. Aprovação
+## 6. Aprovação
 
-Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse enviado; um ajuste volta ao formato do passo 4. O que o usuário manda tirar sai do prompt; registre em O que mudou.
+Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse enviado; um ajuste volta ao formato do passo 5. O que o usuário manda tirar sai do prompt, sem mudar de seção; registre em O que mudou o que saiu.
+
+## Tipos de tarefa
+
+Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta.
+
+### 1. Implementar código (15–45 linhas)
+Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".
+```
+1. Resumo em até 3 frases.
+2. Arquivos alterados, um por linha, com o porquê.
+3. Verificação: comandos rodados e resultado.
+4. Riscos e pendências (até 5; omita se não houver).
+```
+
+### 2. Corrigir bug (15–35 linhas)
+Contém: sintoma, com erro ou stack trace em `<erro>`; esperado versus obtido; como reproduzir; ambiente; o que já foi tentado; causa raiz antes da correção; teste que falha antes e passa depois; "não altere o teste nem fixe valores para ele passar".
+```
+1. Causa raiz em 1–2 frases, com evidência (arquivo:linha, log ou saída).
+2. Correção mínima aplicada.
+3. Teste que reproduz: falhava antes, passa depois (comando e resultado).
+4. Efeitos colaterais ou pontos com o mesmo padrão (até 5).
+```
+
+### 3. Revisar ou auditar (12–45 linhas)
+Contém: o alvo; critérios (segurança, transações, N+1, concorrência, erros, testes); "não altere código"; "reporte todos os achados com severidade, separe o confirmado da suspeita e investigue antes de afirmar".
+```
+1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS, motivo em 1 frase.
+2. Tabela: severidade (crítico, alto, médio, baixo) | arquivo:linha | problema | evidência | sugestão.
+3. Suspeitas não confirmadas (até 5).
+4. O que manter (até 3).
+```
+Com "só os graves": crítico e alto em detalhe, depois "Outros achados", uma linha cada, sem omitir nenhum.
+
+### 4. Pesquisar ou comparar (10–35 linhas)
+Contém: a decisão apoiada; critérios e pesos; restrições (licença, custo, stack real); fontes primárias com data; fato, inferência e opinião separados.
+```
+1. Resposta direta em 1–2 frases.
+2. Tabela comparativa pelos critérios.
+3. Recomendação com confiança (alta, média, baixa) e o porquê.
+4. Fontes: link e data.
+```
+
+### 5. Explicar ou ensinar (6–25 linhas)
+Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, se houver; para que vai usar. Exercício só se o pedido falar em estudo, prova ou entrevista.
+```
+1. Resumo em 2–3 frases.
+2. Explicação progressiva (até ~300 palavras).
+3. Exemplo mínimo executável na stack do usuário.
+4. Armadilhas comuns (3–5).
+```
+
+### 6. Escrever texto (6–25 linhas)
+Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Estratégia de redação que o pedido não traz (desculpas, assumir a culpa, compensação, próximo passo) vai em Suposições com "confirme:", não como requisito.
+```
+O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
+```
+
+### 7. Analisar dados (10–35 linhas)
+Contém: a pergunta de negócio; caminho dos dados e significado dos campos (ou "inspecione o esquema primeiro"); cálculos com código executado; tratamento de nulos e outliers.
+```
+1. Achados principais com números (até 5; o primeiro responde à pergunta).
+2. Tabela de números de apoio.
+3. Método: filtros, código ou comandos usados.
+4. Limitações dos dados (até 3).
+```
+
+### 8. Planejar ou decidir (10–35 linhas)
+Contém: objetivo, horizonte e prazo; restrições e recursos; alternativas consideradas; critérios de decisão; uma escolha, não só uma lista.
+```
+1. Recomendação e motivo principal (até 3 frases).
+2. Opções com prós e contras (até 4).
+3. Etapas com esforço estimado.
+4. Riscos e mitigação.
+5. Premissas e o que mudaria a decisão.
+```
+
+### 9. Agêntica longa (30–80 linhas)
+Contém: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
+```
+Durante o trabalho: a cada etapa concluída, atualize `progress.md` (feito, próximo passo, pendências) e escreva 1–2 linhas no chat. Ao terminar e verificar, apague o `progress.md`.
+No final (autocontido, para quem não acompanhou):
+1. Resultado em 1 frase.
+2. O que foi feito, por etapa.
+3. Verificação: comandos e resultados.
+4. Pendências e decisões que precisam do usuário.
+```
