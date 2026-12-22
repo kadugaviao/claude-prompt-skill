@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "13 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "Use o marcador [MOTIVO DO ATRASO] no lugar dele. | Onde faltar informação, use um marcador entre colchetes ([NOME DO CLIENTE], [PROJETO], [SEU NOME]) | confirme: o motivo e a nova data ficam como marcadores, porque o pedido não diz quais são."
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "Feche com o próximo passo para o cliente (ex.: pode responder se o novo prazo afetar algo do lado dele)."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 11,
+  "failed": 2,
+  "total": 13,
+  "pass_rate": 0.85
+ }
+}
