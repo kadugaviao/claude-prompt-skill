@@ -4,7 +4,7 @@ Uso: python3 -I evals/resultado.py <saida> <pasta-das-saidas-da-skill> <versao> 
 Ex.: python3 -I evals/resultado.py runs/resultado-v211 runs/v2.12-it1/base-v211/r1 v211 16,18,26,44,50
 
 Para cada caso, copia a fixture duas vezes para tmp/resultado/ e roda o Claude Code sem a skill, com permissões livres
-(edição só dentro da cópia e uma lista curta de comandos de leitura e teste; HOME temporário sem skills): uma vez com o pedido cru ("cru"), outra com o bloco `text` que a skill
+(edição só na cópia e shell só para testes, sem sandbox: ver PERMITIDOS; HOME temporário sem skills): uma vez com o pedido cru ("cru"), outra com o bloco `text` que a skill
 gerou ("skill"), como se o usuário tivesse respondido "sim". Grava a resposta final e o diff da cópia em <saida>/.
 Depois, `cegar` sorteia A/B por caso para o comparador cego (comparador.md).
 """
@@ -54,13 +54,10 @@ os.makedirs(os.path.join(saida, 'raw'), exist_ok=True)
 # Mesmos binário, versão e esforço do run.py (importá-lo rodaria as execuções dele).
 VERSAO, ESFORCO = '2.1.337', 'medium'
 CLAUDE = os.path.expanduser(f'~/.local/share/claude-evals/{VERSAO}')
-LIMPAR = ['CLAUDECODE', 'CLAUDE_CODE_ENTRYPOINT', 'CLAUDE_CODE_SESSION_ID', 'CLAUDE_CODE_CHILD_SESSION',
-          'CLAUDE_CODE_MESSAGING_SOCKET', 'CLAUDE_CODE_MESSAGING_TOKEN', 'CLAUDE_PID', 'CLAUDE_EFFORT',
-          'CLAUDE_CODE_SESSION_ATTENDED']
-# Edita só dentro da cópia (acceptEdits) e roda só leitura e testes; o resto é negado e o executor segue sem ele.
-PERMITIDOS = ['Read', 'Glob', 'Grep', 'Edit', 'Write', 'Bash(ls:*)', 'Bash(cat:*)', 'Bash(head:*)', 'Bash(wc:*)', 'Bash(grep:*)',
-              'Bash(git diff:*)', 'Bash(git status:*)', 'Bash(git log:*)', 'Bash(python3 -m pytest:*)', 'Bash(pytest:*)',
-              'Bash(uv run pytest:*)', 'Bash(mvn -q test:*)', 'Bash(./mvnw -q test:*)', 'Bash(mvn test:*)']
+# Edição e escrita só na cópia; shell só para testes. Isso não é sandbox: pytest e mvn rodam código que o executor
+# escreveu, com o usuário e a rede da máquina. shortcut: serve para fixtures nossas; com pedidos de terceiros, rodar em container.
+PERMITIDOS = ['Read', 'Glob', 'Grep', 'Edit(./**)', 'Write(./**)', 'Bash(ls:*)', 'Bash(git diff:*)', 'Bash(git status:*)',
+              'Bash(python3 -m pytest:*)', 'Bash(pytest:*)', 'Bash(uv run pytest:*)', 'Bash(mvn test:*)', 'Bash(mvn -q test:*)', 'Bash(./mvnw -q test:*)']
 HOME = os.path.join(E, 'tmp/home/semskill')
 os.makedirs(os.path.join(HOME, '.claude'), exist_ok=True)
 assert not os.path.exists(os.path.join(HOME, '.claude', 'skills')), 'o HOME do teste de resultado não pode ter skills'
@@ -86,7 +83,7 @@ def executa(n, lado, texto, fx):
         git('init', '-q'); git('add', '-A'); git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'base', '--allow-empty')
     with open(os.path.expanduser('~/.claude/.credentials.json')) as f:
         tok = json.load(f)['claudeAiOauth']['accessToken']
-    env = {k: v for k, v in os.environ.items() if k not in LIMPAR}
+    env = {k: os.environ[k] for k in ('PATH', 'LANG', 'TERM') if k in os.environ}  # só o mínimo; nada da sessão do usuário
     env.update(HOME=HOME, CLAUDE_CODE_OAUTH_TOKEN=tok, DISABLE_AUTOUPDATER='1')
     raw = os.path.join(saida, 'raw', f'{n}-{lado}.jsonl')
     with open(raw, 'w') as out, open(raw + '.err', 'w') as err:
