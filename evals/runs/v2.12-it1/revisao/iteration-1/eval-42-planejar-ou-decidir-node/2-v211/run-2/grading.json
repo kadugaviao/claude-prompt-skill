@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/src/App.tsx\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "25 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende a melhor forma de adicionar React Router a este projeto e descreva as etapas para fazer isso. Não altere nenhum arquivo: por enquanto o pedido é só saber como fazer. (após ultrathink)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Não altere nenhum arquivo ... Fora do escopo: instalar pacotes e editar código"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "Vite 5 + React 18.3 + TypeScript 5.6 ... `src/App.tsx` ... `src/main.tsx`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: quais páginas ou rotas o app vai ter. Hoje só existe o cartão de produto. Se não houver definição, assuma algo como lista de produtos e detalhe do produto."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Fora do escopo: instalar pacotes e editar código"
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "1ª linha \"Não altere nenhum arquivo\" repete o Fora do escopo"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições: rotas, SPA sem SSR, host de deploy desconhecido (todas com confirme:)"
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

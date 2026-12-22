@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "21 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Implementar código'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Implementar código', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: passa —  | B: falha — \"Tests must not depend on files outside `tmp_path`.\" (repete a Tarefa 2 e 3); \"test file name `tests/test_relatorio.py` (confirm:)\" (repete a Tarefa 1); \"the expected result for a missing file is `{}`\" (repete a Tarefa 3: \"assert the result is `{}`\")"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": false,
+   "evidence": "Pode fazer sem perguntar: create and edit `tests/test_relatorio.py`, run pytest · Pergunte antes de: editing any file under `src/`, adding dependencies. | 1. Resumo em até 3 frases."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

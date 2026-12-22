@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "15 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Revise só `src/fretes/frete.py`\" repete o Fora do escopo; \"A sugestão de correção vai como texto na tabela\" repete o Formato; \"Achado sem exemplo concreto de entrada vai em 'Suspeitas'\" repete o Formato 2"
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "\"A função tem 12 linhas\" (a função tem 8 linhas, o arquivo tem 12)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 2,
+  "total": 15,
+  "pass_rate": 0.87
+ }
+}

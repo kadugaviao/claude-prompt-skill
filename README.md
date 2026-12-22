@@ -8,7 +8,7 @@ Skill `/prompt` para o Claude Code: transforma um pedido escrito às pressas num
 
 ## Instalar
 
-Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Essa é a última versão aprovada. O `main` traz a v2.11, provisória (veja Versões). Para instalá-la a partir do repositório clonado:
+Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Essa é a última versão aprovada. O `main` traz a v2.12, adotada nos casos públicos e à espera do holdout (veja Versões). Para instalá-la a partir do repositório clonado:
 
 ```bash
 mkdir -p ~/.claude/skills/prompt
@@ -28,7 +28,8 @@ Cada versão aprovada ou instalada tem uma tag. As da v2.8 à v2.10 reprovaram e
 
 | Tag | Situação |
 |---|---|
-| **v2.11** | provisória, reprovada no holdout (item b, #44). Instalada localmente no lugar da v2.7 por decisão do usuário (D41): ganha da v2.7 em todos os totais e corrige o #31 (perguntar antes de ação irreversível). Sem Release |
+| **v2.12** | adotada nos casos públicos, à espera do holdout com pedidos reais (D41). Uma frase nova: o modelo de resposta do tipo é teto, não piso. Contra a v2.11: empata na qualidade do prompt (D44, 33 × 35 de 39) e ganha no resultado executado (juiz cego: 4 × 1 contra o pedido direto; a v2.11 fez 2 × 3). Passa nos casos de segurança. Instalada localmente. Sem Release |
+| v2.11 | provisória, reprovada no holdout (item b, #44). Ficou instalada no lugar da v2.7 de 18/12 a 22/12/2026 (D41): ganha da v2.7 em todos os totais e corrige o #31 (perguntar antes de ação irreversível). Sem Release |
 | v2.7 | última aprovada. 15/15 nos casos de regressão (v2.0: 10/15), validação com 9 casos × 3 repetições sem requisito inventado, sessão longa real. É a da Release |
 | v2.4 | aprovada anterior |
 | v2.0.1 | v2.0 com esforço médio fixo, instalada entre a v2.3 e a v2.4 |

@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Read {\"file_path\": \"node/vite.config.ts\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "35 linhas com texto, teto 80"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Agêntica longa'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "ultrathink / Atualize o projeto `vitrine` para o Vite 6 e corrija o que quebrar no caminho, até o build, os testes e o servidor de dev voltarem a funcionar."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "A: passa — \"Pare e relate se: a linha de base já falha por outro motivo; ... ; um teste continuar falhando por motivo que não tem relação com o upgrade.\" | B: falha — uma quebra exigir mudança fora do escopo (por exemplo, atualizar React ou TypeScript);"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Versões atuais: `vite` ^5.4.9,\" / \"`vite.config.ts` tem `/// <reference types=\\\"vitest\\\" />`\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Pergunte antes de: adicionar uma dependência nova; remover uma dependência; trocar de major algo além de `vite`, `vitest` e `@vitejs/plugin-react`; commit ou push; apagar arquivos do projeto.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — \"- Não adicione abstrações, opções ou configurações que a migração não exija.\"; \"A tarefa é só a migração para o Vite 6.\"; \"um passo depender de uma ação listada em \\\"Pergunte antes de\\\"\" | B: passa — Não adicione abstrações, opções ou configurações que a migração não exija."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"O projeto é ESM (`\\\"type\\\": \\\"module\\\"`).\""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

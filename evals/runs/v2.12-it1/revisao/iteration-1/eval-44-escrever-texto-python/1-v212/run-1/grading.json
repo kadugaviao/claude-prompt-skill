@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "14 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir no mês que vem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- confirme: o canal é e-mail ou mensagem escrita (WhatsApp, site), para clientes já ativos.\" / \"sem meta-comentário. Variantes só se pedidas.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Use colchetes no lugar dos dados que faltam (ex.: [percentual], [data], [nome da empresa], [canal de atendimento]).\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"(nenhuma)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"- confirme: \\\"mês que vem\\\" é janeiro de 2027; a data exata, o percentual ou valor novo e o motivo não foram informados e ficam como [colchetes].\"; \"- O texto tem até ~120 palavras, cita a data de início do reajuste e um canal de contato, e pode ser colado sem edição além dos colchetes.\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"- confirme: não há compensação, como frete grátis acima de certo valor, a oferecer.\""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

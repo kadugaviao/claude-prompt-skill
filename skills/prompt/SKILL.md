@@ -26,7 +26,7 @@ Use na linha "Tipo:" o nome exato de um dos 9 tipos. Vale a primeira regra que s
 
 ## 2. Colete contexto (até 3 leituras)
 
-Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `requirements.txt`, `package.json`, `*.csproj`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
+Num projeto, leia: a estrutura de pastas; o manifesto de build ou de pacotes (ex.: `pom.xml`, `build.gradle*`, `pyproject.toml`, `package.json`); o alvo (`git diff --stat`, o arquivo citado). Cada chamada de ferramenta é uma leitura: na 3ª, pare e ponha o que faltou em "Arquivos a ler", para o executor ler. O CLAUDE.md já está no contexto: não o leia nem repita. Fora de um projeto, não leia nada.
 
 ## 3. Pergunte ou assuma
 
@@ -100,7 +100,7 @@ sim: executo · ajuste: reescrevo só o afetado · "usa o original": executo seu
 Com `-p`, entregue só o bloco `text`.
 
 - **Modo:** plan mode se a tarefa altera arquivos em 3+ passos, decide arquitetura ou planeja migração (versão, framework, banco), mesmo que só peça o plano; senão normal, inclusive troca mecânica.
-- **Esforço alto:** depuração difícil, arquitetura, auditoria profunda ou agêntica longa. A 1ª linha do prompt é `ultrathink` (para quando for colado), e depois de "alto" escreva: "para executar aqui, rode `/effort xhigh` antes de responder sim".
+- **Esforço alto:** depuração difícil, arquitetura, auditoria profunda ou agêntica longa. A 1ª linha do prompt é `ultrathink`, e depois de "alto" escreva: "para executar aqui, rode `/effort xhigh` antes de responder sim".
 
 ## 6. Aprovação
 
@@ -108,7 +108,7 @@ Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse en
 
 ## Tipos de tarefa
 
-Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". Não copie itens vazios.
+Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta.
 
 ### 1. Implementar código (15–45 linhas)
 Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".

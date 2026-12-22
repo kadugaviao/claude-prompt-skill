@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \""
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "10 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Explicar ou ensinar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Me explique para que serve o arquivo `pyproject.toml`, usando o `pyproject.toml` deste projeto como exemplo."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"quem lê já programa em Python mas nunca entendeu bem o empacotamento (confirme: o nível)\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Fora do escopo: alterar o arquivo, porque o pedido é só uma explicação.\""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Não há `requirements.txt` nem `setup.py` no repositório.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"a explicação é para usar no dia a dia deste projeto, não para publicar no PyPI (confirme: o objetivo)\""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "pass_rate": 1.0
+ }
+}

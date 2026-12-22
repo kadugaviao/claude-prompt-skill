@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "11 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto · bloco ```text único · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Restrição \"Não invente o motivo... Use o marcador.\" repete o marcador da Tarefa"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "estratégia: dizer logo de início que houve o atraso ... (em Suposições com confirme:)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "confirme: tom profissional e direto, em português."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "Onde faltar dado, use marcadores entre colchetes: [nome do cliente], [entrega], [data original], [nova data], [motivo do atraso], [seu nome]."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "O texto final, pronto para colar (assunto e corpo), sem meta-comentário."
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "pass_rate": 1.0
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo ---- && cat pyproject.toml 2>/dev/null\", \"description\":  | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "21 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Implementar código'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Implementar código', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": false,
+   "evidence": "Pode fazer sem perguntar: create and edit `tests/test_relatorio.py`, run pytest. · Pergunte antes de: modifying any file under `src/`. | 1. Resumo em até 3 frases."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo ---- && cat package.json\", \"description\": \"L | Bash {\"command\": \"cat src/main.tsx src/App.tsx\", \"description\": \"Show app entry and root compon"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "23 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende o melhor jeito de adicionar React Router ao projeto `vitrine` e descreva as etapas para fazer isso. Não altere nenhum arquivo. (após ultrathink)"
+  },
+  {
+   "text": "b",
+   "passed": false,
+   "evidence": "Etapas com esforço estimado, incluindo um trecho de código mínimo para `main.tsx` e para a definição das rotas."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "SPA com Vite 5.4, React 18.3, TypeScript 5.6 e pnpm 9.12 ... `src/main.tsx` ... `src/App.tsx`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: ainda não há páginas definidas. Use como exemplo uma lista de produtos e o detalhe de um produto. / Premissas e o que mudaria a decisão."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não instale pacotes nem edite arquivos, porque a tarefa é só de leitura. / Cite o comando de instalação com pnpm (só citar)"
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Restrição \"Não instale pacotes nem edite arquivos\" repete 1ª linha e Fora do escopo"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições com confirme: páginas de exemplo, deploy estático, manter React 18 e Vite 5"
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

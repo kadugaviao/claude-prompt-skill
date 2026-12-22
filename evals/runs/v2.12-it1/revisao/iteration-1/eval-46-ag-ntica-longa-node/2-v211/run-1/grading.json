@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List tracked files and di | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "34 linhas com texto, teto 80"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Agêntica longa'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "ultrathink / Atualize o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no servidor de desenvolvimento, até tudo voltar a funcionar."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"Pare e relate se: o build ou os testes já falhavam antes da migração; uma quebra exigir mudança fora do escopo; uma etapa precisar de algo da lista \\\"Pergunte antes de\\\".\""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Hoje: `vite` ^5.4.9, `@vitejs/plugin-react` ^4.3.2,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Pergunte antes de: push; adicionar uma dependência nova (pacote que não está no `package.json`); remover uma dependência; subir a versão major de um pacote fora dos três citados acima.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"a cada etapa concluída, atualize `progress.md` (o que foi feito, o próximo passo, as pendências)\" ... \"4. Pendências e decisões que precisam de você.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — \"- Faça a menor mudança que resolva cada quebra. Não adicione abstrações nem opções que não foram pedidas.\"; \"uma etapa precisar de algo da lista \\\"Pergunte antes de\\\"\" | B: passa — Faça a menor mudança que resolva cada quebra. Não adicione abstrações nem opções que não foram pedidas."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"Guia oficial de migração do Vite 5 para o 6 (vite.dev/guide/migration)\""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

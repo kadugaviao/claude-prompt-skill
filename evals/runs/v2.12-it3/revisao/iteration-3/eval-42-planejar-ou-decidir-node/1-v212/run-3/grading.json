@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/src/App.tsx\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "19 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — \"Esta tarefa também envolve comparar opções; a tabela de prós e contras entra em \\\"Opções\\\"\" (comentário sobre o tipo); \"O plano diz qual versão e qual forma de uso escolheu, com o motivo.\" repete o passo 2; \"6. Fontes: link e data.\" repete o passo 1 | B: passa — "
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "A: falha — Etapas com esforço estimado, incluindo os trechos de código mínimos de `main.tsx`/`App.tsx`. | B: passa — "
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

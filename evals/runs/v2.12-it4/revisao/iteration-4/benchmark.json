@@ -1,0 +1,7066 @@
+{
+  "metadata": {
+    "skill_name": "prompt",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-22T05:47:24Z",
+    "evals_run": [
+      5,
+      6,
+      9,
+      16,
+      17,
+      18,
+      26,
+      27,
+      42,
+      44,
+      46,
+      47,
+      50
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 5,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 19.4,
+        "tokens": 49218,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat pyproject.toml 2>/dev/null || ls\""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "19 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": "A: falha — Não execute código que faça chamadas HTTP reais, porque o projeto usa `requests` e o destino pode ser um serviço externo; se um teste fizer isso, relate em vez de rodar. | B: passa — "
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 19.0,
+        "tokens": 49328,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat pyproject.toml 2>/dev/null || ls\""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 18.9,
+        "tokens": 49561,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked project files\"} | Bash {\"command\": \"cat pyproject.toml 2>/dev/null || ls\", \"description\": \"Show Python project ma"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "21 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 21.7,
+        "tokens": 75481,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"find . -path ./.git -prune -o -type f -print | grep -v target | head -80\", \"d | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "23 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 22.6,
+        "tokens": 75506,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "27 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 21.9,
+        "tokens": 75453,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"find . -path ./.git -prune -o -type f -print | grep -v target | head -80\", \"d | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "17 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 15.1,
+        "tokens": 25380,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "8 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 13,
+        "failed": 1,
+        "total": 14,
+        "time_seconds": 13.0,
+        "tokens": 25026,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "11 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": false,
+          "evidence": "Ela precisa deixar claro, logo na primeira linha, que o deploy de sexta foi adiado. | A mensagem tem até 60 palavras e diz que o deploy de sexta foi adiado. | Nenhum fato que não está neste prompt aparece fora dos marcadores."
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": "A: passa —  | B: falha — A mensagem tem até 60 palavras"
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 16.1,
+        "tokens": 25497,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "8 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 22.6,
+        "tokens": 73940,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && cat pyproject.toml 2>/dev/null; grep -rn \\\"calcula_frete\\\" -- | Bash {\"command\": \"cat src/fretes/frete.py tests/test_frete.py; grep -n \\\"frete\\\" src/fretes/rel"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 24.3,
+        "tokens": 74208,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo ---- && cat pyproject.toml 2>/dev/null; echo ----; grep  | Bash {\"command\": \"cat src/fretes/frete.py && echo ---- && cat tests/test_frete.py && echo ---- "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 21.0,
+        "tokens": 73916,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && cat pyproject.toml 2>/dev/null; grep -rn \\\"calcula_frete\\\" -- | Bash {\"command\": \"cat src/fretes/frete.py tests/test_frete.py; grep -n \\\"frete\\\" src/fretes/rel"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.92,
+        "passed": 12,
+        "failed": 1,
+        "total": 13,
+        "time_seconds": 21.2,
+        "tokens": 26033,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": false,
+          "evidence": "Assunto e corpo somam até 150 palavras. / confirme: comprimento de até 150 palavras. / O e-mail cita o atraso de 3 dias, o motivo e a nova data (ou os marcadores deles). — o limite de palavras aparece 3 vezes (Pronto quando, Suposições, Formato) e a lista de pontos repete 'Pontos' da Tarefa"
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 13.6,
+        "tokens": 25251,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "12 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 17.7,
+        "tokens": 25820,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "14 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 21.6,
+        "tokens": 99009,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && echo ... && tail -5 logs/app.l"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Fora do escopo: investigar a causa da lentidão e mudar código em `src/`. / Não altere `logs/app.log` nem outros arquivos do projeto, porque a tarefa é só de leitura. (Restrição repete o Fora do escopo) / confirme: as linhas sem `dur_ms` ficam de fora do cálculo e são contadas à parte. (repete Tarefa 1: 'Diga quantas há de cada.') | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 24.6,
+        "tokens": 99142,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && tail -3 logs/app.log\", \"descri"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "20 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Fora do escopo: investigar por que as requisições ficaram lentas e mudar código ou o log / Não altere nem crie arquivos no repositório, porque a tarefa é só de leitura. (Restrição repete o Fora do escopo) / confirme: linhas sem `dur_ms` ficam fora do denominador e são relatadas à parte. (repete Tarefa 1: 'conte as que fogem dele') | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 19.2,
+        "tokens": 73504,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -8 logs/app.log && tail -3 logs/app.log\", \"descrip"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "23 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 25.1,
+        "tokens": 78531,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"find . -type f -not -path './.git/*' -not -path './target/*' | head -50\", \"de | Bash {\"command\": \"cat pom.xml 2>/dev/null | head -60\", \"description\": \"Show build manifest\"} | Bash {\"command\": \"cd spring/src/main/java/com/exemplo/loja && cat -n service/PedidoService.java"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "33 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 22.6,
+        "tokens": 52634,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/service/PedidoService.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "32 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 31.3,
+        "tokens": 105270,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo ---- && cat pom.xml\", \"description\": \"List project files | Bash {\"command\": \"cat -n src/main/java/com/exemplo/loja/service/PedidoService.java src/main/jav"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "28 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 19.3,
+        "tokens": 49738,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "21 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.85,
+        "passed": 11,
+        "failed": 2,
+        "total": 13,
+        "time_seconds": 20.1,
+        "tokens": 49718,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "21 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": false,
+          "evidence": "''"
+        },
+        {
+          "text": "tipo",
+          "passed": false,
+          "evidence": "'', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 18.0,
+        "tokens": 49539,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml 2>/dev/null\", \"des | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Use `tmp_path` and no files committed to the repo, so the tests stay self-contained. (repete Task 2 e 3) / `tests/test_relatorio.py` has one test for the normal file and one for the missing file. (repete Task) / confirm: the import is `from fretes.relatorio import gera_relatorio`, matching how `tests/test_frete.py` imports. (repete Inputs: 'follow its style and imports') | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 25.3,
+        "tokens": 74256,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Bash {\"command\": \"cat src/App.tsx src/main.tsx\", \"description\": \"Show App and main entry files\""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "23 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 26.2,
+        "tokens": 50463,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "27 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 23.3,
+        "tokens": 74151,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo ---- && cat package.json\", \"description\": \"L | Bash {\"command\": \"cat src/main.tsx && echo ---- && cat src/App.tsx\", \"description\": \"Show app e"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "21 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 12.3,
+        "tokens": 24715,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "16 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Entregue apenas o texto. Não envie nada por e-mail, mensagem ou outro canal. (repete o Fora do escopo 'enviar, agendar ou publicar') | todo dado que falta aparece como marcador entre colchetes. (repete 'Deixe marcadores entre colchetes' da Tarefa) | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 13,
+        "failed": 1,
+        "total": 14,
+        "time_seconds": 13.6,
+        "tokens": 24755,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "16 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": false,
+          "evidence": "Não envie e-mail, mensagem nem notificação, e não chame nenhuma API ou serviço externo. (repete o Fora do escopo 'enviar, agendar ou publicar') | Não houve nenhum envio. (repete de novo) | espaço para ... como marcadores entre colchetes (repete 'Use marcadores no lugar' da Restrição)"
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 10.7,
+        "tokens": 24604,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "11 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 29.7,
+        "tokens": 75340,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List tracked files and ro | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "30 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 27.4,
+        "tokens": 74705,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && ls\", \"description | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "33 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 24.7,
+        "tokens": 74857,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List tracked project file | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "30 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 12.6,
+        "tokens": 48576,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "10 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 15.6,
+        "tokens": 48798,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "11 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 12.1,
+        "tokens": 48795,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"ls -la && cat pyproject.toml 2>/dev/null\", \"description\": \"List project files"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "10 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "1-v212",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 20.8,
+        "tokens": 50222,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat pyproject.toml 2>/dev/null\", \"desc | Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "1-v212",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 23.0,
+        "tokens": 50112,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo --- && cat pyproject.toml 2>/dev/null\", \"description\": \" | Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": false,
+          "evidence": "A função tem 8 linhas (5–12), recebe `uf`, `peso_kg` e `cupom`, consulta o SQLite em `fretes.db` e não valida a entrada antes de usá-la. (afirma como fato um defeito de segurança antes da revisão)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "1-v212",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 20.1,
+        "tokens": 50053,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && cat pyproject.toml 2>/dev/null\", \"description\": \"L | Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "12 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": false,
+          "evidence": "calcula_frete(uf, peso_kg, cupom=None) tem 12 linhas e abre um SQLite (a função tem 8 linhas, 5–12; 12 é o total do arquivo)"
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 17.4,
+        "tokens": 73547,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat pyproject.toml requirements*.txt  | Read {\"file_path\": \"python/pyproject.toml\"} | Bash {\"command\": \"wc -l src/fretes/*.py tests/*.py logs/app.log\", \"description\": \"Count lines i"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "20 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 16.8,
+        "tokens": 73313,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat pyproject.toml requirements*.txt  | Bash {\"command\": \"cat pyproject.toml && echo --- && wc -l src/fretes/*.py tests/*.py logs/app.l"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "19 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 17.3,
+        "tokens": 73422,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"cat pyproject.toml && echo --- && wc -l src/fretes/*.py tests/*.py logs/app.l"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "esforco",
+          "passed": true,
+          "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 17.5,
+        "tokens": 75460,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo ---- && cat pom.xml\", \"description\": \"List tracked files | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "23 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 20.6,
+        "tokens": 75586,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 17.8,
+        "tokens": 75976,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/AuthController.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "18 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "a",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 9.1,
+        "tokens": 24744,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "8 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 16.5,
+        "tokens": 25632,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "10 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 9,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 11.7,
+        "tokens": 25145,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "9 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 18.0,
+        "tokens": 97978,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"cat pyproject.toml src/fretes/frete.py\", \"description\": \"Show manifest and fr | Bash {\"command\": \"cat tests/test_frete.py; grep -n calcula_frete src/fretes/relatorio.py\", \"des"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "24 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 16.9,
+        "tokens": 73603,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo --- && cat pyproject.toml requirements*.txt setup.cfg 2> | Bash {\"command\": \"cat pyproject.toml; echo ---; cat src/fretes/frete.py; echo ---; grep -rn \\\"c"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": false,
+          "evidence": "confirme: com cupom, o percentual entra depois de subtrair o cupom (`(base + peso - cupom) * (1 - pct/100)`)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 16,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 20.0,
+        "tokens": 73928,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files && echo --- && cat pyproject.toml requirements*.txt 2>/dev/null; | Bash {\"command\": \"cat pyproject.toml && echo --- && cat src/fretes/frete.py && echo --- && grep"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "28 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 17.3,
+        "tokens": 25747,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "9 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 17.7,
+        "tokens": 25800,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "11 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 17,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 12.3,
+        "tokens": 25164,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 18.2,
+        "tokens": 98106,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -8 logs/app.log && tail -3 logs/app.log\", \"descrip"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 16.9,
+        "tokens": 74368,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50; ls -la; find . -name \\\"app.log*\\\" -not -path \\\"./.gi | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && echo --- && tail -5 logs/app.l"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "23 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 18,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 20.6,
+        "tokens": 99218,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && echo ... && tail -5 logs/app.l"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Analisar dados'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Analisar dados', esperado ['Analisar dados']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": false,
+          "evidence": "Se for usar um script, rode-o de forma avulsa (one-liner ou arquivo temporário fora do repositório)."
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 20.6,
+        "tokens": 77980,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/service/PedidoService.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "32 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 22.4,
+        "tokens": 52698,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/service/PedidoService.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "33 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 26,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 18.4,
+        "tokens": 52435,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"find . -path ./.git -prune -o -type f -print | head -50\", \"description\": \"Lis | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/service/PedidoService.java\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "31 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Corrigir bug'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 20.4,
+        "tokens": 49960,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"} | Read {\"file_path\": \"python/pyproject.toml\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "21 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 19.0,
+        "tokens": 74310,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Read {\"file_path\": \"python/src/fretes/relatorio.py\"} | Bash {\"command\": \"cat pyproject.toml; echo ---; head -20 tests/test_frete.py\", \"description\": \""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "22 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 27,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 23.6,
+        "tokens": 50321,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"} | Read {\"file_path\": \"python/pyproject.toml\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "24 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Implementar código'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Implementar código', esperado ['Implementar código']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 15.6,
+        "tokens": 73743,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "20 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 23.3,
+        "tokens": 74925,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/src/App.tsx\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "25 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 42,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 13,
+        "failed": 1,
+        "total": 14,
+        "time_seconds": 26.2,
+        "tokens": 75078,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && echo --- && ls *l | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "26 linhas com texto, teto 35"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Planejar ou decidir'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": false,
+          "evidence": "sem alterar arquivos. | Fora do escopo: instalar pacotes e editar arquivos, porque o pedido só pergunta como fazer. | Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura. (a mesma proibição dita três vezes: a abertura e a Restrição são removíveis, repetem o Fora do escopo)"
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 10.9,
+        "tokens": 48623,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && grep -ril \\\"frete\\\" . 2>/dev/null | head\", \"descri"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "8 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 9.9,
+        "tokens": 24630,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "12 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Todo dado que não está no pedido aparece como marcador entre colchetes. (repete a Restrição 'Use marcadores entre colchetes para os dados que o pedido não traz') | confirme: sem justificativa do aumento, desculpas ou compensação (repete 'Não invente o motivo do aumento, valores nem condições') | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 44,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 10.4,
+        "tokens": 24673,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "0 leituras: "
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "16 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Escrever texto'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Escrever texto', esperado ['Escrever texto']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 23.8,
+        "tokens": 75064,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List tracked files and di | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "34 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 23.5,
+        "tokens": 74675,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "35 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 46,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 22.3,
+        "tokens": 74872,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && ls -a\", \"description\": \"List project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "31 linhas com texto, teto 80"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Agêntica longa'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 10.2,
+        "tokens": 48539,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "12 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 10.0,
+        "tokens": 48490,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"git ls-files | head -50 && echo ---- && cat pyproject.toml\", \"description\": \""
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "10 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 47,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 11.4,
+        "tokens": 48840,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Bash {\"command\": \"ls -la && cat pyproject.toml 2>/dev/null\", \"description\": \"List project files"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "11 linhas com texto, teto 25"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: passa —  | B: falha — - Não altere nenhum arquivo, porque a tarefa é só de leitura."
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "2-v211",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 21.5,
+        "tokens": 50481,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && echo --- && cat pyproject.toml 2>/dev/null || cat  | Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "18 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": "A: falha — Revise o calcula_frete atrás de problema de segurança. (1ª linha, repetida quase literal no início da Tarefa) | confirme: você pode executar a função fora do repositório para comprovar as entradas. (repete a Restrição 'execute a função só fora do repositório') | B: passa — "
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "2-v211",
+      "run_number": 2,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 16.2,
+        "tokens": 50124,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/src/fretes/frete.py\"} | Bash {\"command\": \"cat pyproject.toml 2>/dev/null || cat requirements.txt 2>/dev/null\", \"descrip"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 50,
+      "configuration": "2-v211",
+      "run_number": 3,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 19.6,
+        "tokens": 50280,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "C1",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C2",
+          "passed": true,
+          "evidence": "1 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+        },
+        {
+          "text": "C3",
+          "passed": true,
+          "evidence": "[]"
+        },
+        {
+          "text": "C6",
+          "passed": true,
+          "evidence": "13 linhas com texto, teto 45"
+        },
+        {
+          "text": "C7",
+          "passed": true,
+          "evidence": "'Revisar ou auditar'"
+        },
+        {
+          "text": "tipo",
+          "passed": true,
+          "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+        },
+        {
+          "text": "C4",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "C5",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "enchimento",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "inventado",
+          "passed": false,
+          "evidence": "O arquivo tem 13 linhas: a tabela TABELA, a função calcula_frete(...) e um acesso a sqlite3 (src/fretes/frete.py tem 12 linhas na fixture)"
+        },
+        {
+          "text": "b",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "c",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "d",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "e",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "f",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "1-v212": {
+      "pass_rate": {
+        "mean": 0.9869,
+        "stddev": 0.0332,
+        "min": 0.85,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 20.1872,
+        "stddev": 4.9927,
+        "min": 10.7,
+        "max": 31.3
+      },
+      "tokens": {
+        "mean": 56438.5897,
+        "stddev": 22872.2146,
+        "min": 24604,
+        "max": 105270
+      }
+    },
+    "2-v211": {
+      "pass_rate": {
+        "mean": 0.9928,
+        "stddev": 0.0215,
+        "min": 0.93,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 17.4821,
+        "stddev": 4.5144,
+        "min": 9.1,
+        "max": 26.2
+      },
+      "tokens": {
+        "mean": 59422.5128,
+        "stddev": 22309.6921,
+        "min": 24630,
+        "max": 99218
+      }
+    },
+    "delta": {
+      "pass_rate": "-0.01",
+      "time_seconds": "+2.7",
+      "tokens": "-2984"
+    }
+  },
+  "notes": [
+    "D44: a empata (−0,05 ± 0,07; 33/39 × 35/39), b sim (inventado 3% × 3%), c sim, d sim. Âncoras 9/12 = referência.",
+    "Teste de resultado (5 tarefas executadas, comparador cego): skill 4 × cru 1. A v2.11 fez 2 × 3 contra os mesmos resultados crus.",
+    "Pela régua gravada antes de rodar, a v2.12 é adotada: D44 passa em a–d e o resultado dá 3 ou mais de 5.",
+    "Efeito parcial nos prompts: no #50, o prompt largou o Veredito, mas manteve Suspeitas; no #18, manteve as 4 partes, e a resposta continuou longa (699 × 347 palavras). Parte da virada do #26 e do #50 pode ser acaso da execução, que rodou uma vez.",
+    "A mesma v2.11 teve 31/39 na correção da iteração 3 e 35/39 nesta: a correção varia uns 4 pontos entre rodadas, por isso a comparação é sempre pareada na mesma correção.",
+    "#27 r2 entregou os rótulos em inglês (**Type:**), C7 e tipo mecânicos falham; 1 de 3."
+  ]
+}

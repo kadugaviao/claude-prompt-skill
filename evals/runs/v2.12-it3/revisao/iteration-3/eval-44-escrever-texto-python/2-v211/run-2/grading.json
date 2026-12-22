@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "12 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Todo dado que não está no pedido aparece como marcador entre colchetes.\" repete a primeira Restrição; \"Não invente o motivo do aumento\" repete a suposição \"sem justificativa do aumento\""
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "\"O texto diz que o frete vai subir, a partir de quando, e onde o cliente tira dúvidas.\" e o marcador [CANAL DE ATENDIMENTO]: exigência não pedida nem declarada como suposição"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 2,
+  "total": 14,
+  "pass_rate": 0.86
+ }
+}

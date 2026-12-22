@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "22 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Implementar código'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Implementar código', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "Don't modify `src/fretes/relatorio.py`, even if a test exposes behavior that looks wrong. (repete o Out of scope) | confirm: the test file is named `tests/test_relatorio.py`. (repete Task 1)"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 12,
+  "failed": 1,
+  "total": 13,
+  "pass_rate": 0.92
+ }
+}

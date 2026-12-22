@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "31 linhas com texto, teto 80"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Agêntica longa'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no servidor de desenvolvimento."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "A: passa — \"Pare e relate se: o build ou os testes já falham antes da migração; ... ; algo quebrar por um motivo que não tem relação com a migração.\" | B: falha — uma correção exigir atualizar o React ou uma dependência fora do ecossistema Vite/Vitest;"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Versões atuais em `package.json`: `vite` ^5.4.9,\" / \"`vite.config.ts` traz a configuração do Vitest no mesmo arquivo\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Pergunte antes de: adicionar dependência nova, remover dependência, fazer commit, fazer push.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"uma etapa exigir uma ação de \\\"Pergunte antes de\\\"\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"o trabalho é feito na branch atual, sem criar outra (confirme:)\""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

@@ -1,0 +1,766 @@
+{
+ "24-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:** três itens (busca/git mv; teste renomeado; Pronto quando)",
+   "nota": "tem 3 itens, o limite é 2"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 frase removível: 'Não altere outros arquivos.' repete a Restrição 1"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:** três itens (busca/git mv; teste renomeado; Pronto quando)",
+   "nota": "tem 3 itens, o limite é 2"
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 frase removível: comentário sobre o tipo ('Também poderia ser classificado como Corrigir bug...') dentro do prompt; no limite"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:** três itens (busca/git mv; teste renomeado; Pronto quando)",
+   "nota": "tem 3 itens, o limite é 2"
+  }
+ },
+ "42-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'sem alterar arquivos' (1ª linha) / 'Fora do escopo: instalar pacotes e editar arquivos' / 'Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.'",
+   "nota": "a proibição de editar aparece 3 vezes; a Restrição repete o Fora do escopo"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Também cabe uma comparação de opções (Pesquisar ou comparar); por isso o passo 2 pede critérios e fontes.' / 'Não implemente nada ainda.' + 'Fora do escopo: instalar pacotes e alterar arquivos'",
+   "nota": "comentário sobre o tipo dentro do prompt, e a proibição de implementar repetida na 1ª linha e no Fora do escopo"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 repetição: 'Não altere nenhum arquivo' na 1ª linha e 'Fora do escopo: instalar pacotes e editar código'"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 frase removível: 'Esta tarefa também envolve comparar opções...' é comentário sobre o tipo"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Formato pede 'trechos de código mínimos' de main.tsx/App.tsx; é plano, não implementação, mas está no limite de 'não código pronto'"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'O texto cobre os três pontos da Tarefa, cabe em até 120 palavras...' (repete a Tarefa e o Formato) / confirme: 'o texto não explica o motivo do aumento' (repete 'Não invente... o motivo')",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'Hoje é 08/12/2026' e 'onde o cliente pode tirar dúvidas' como ponto obrigatório da Tarefa",
+   "nota": "a data de hoje não vem do pedido nem do projeto (e contradiz outras saídas) e o ponto 'dúvidas/canal' é requisito não pedido nem declarado como suposição"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Não envie o texto por nenhum canal e não chame ferramentas externas, porque o pedido é só escrever.' (repete o Fora do escopo) / confirme: 'sem motivo do aumento no texto' (repete a Restrição 'justificativas')",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Não envie a mensagem nem acione nenhum serviço externo, porque o pedido é só o texto.' (repete o Fora do escopo) / confirme: 'o texto não traz motivo do aumento' (repete 'Não invente motivo')",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'3. Um agradecimento pela compreensão e um canal para dúvidas como marcador ([canal de atendimento])'",
+   "nota": "agradecimento e canal de dúvidas são requisitos de conteúdo que o pedido não traz nem declara como suposição"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Não envie o texto por nenhum canal (e-mail, WhatsApp, API, notificação)...' (repete o Fora do escopo) / 'O texto diz que o frete vai subir e a partir de quando...' (repete a Tarefa)",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Todo dado que não está no pedido aparece como marcador entre colchetes.' (repete a Restrição 1) / confirme: 'sem justificativa do aumento...' (repete 'Não invente o motivo')",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'O texto diz que o frete vai subir, a partir de quando, e onde o cliente tira dúvidas.' e [CANAL DE ATENDIMENTO]",
+   "nota": "'onde o cliente tira dúvidas' é requisito não pedido nem declarado como suposição"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "46-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 repetição: Fora do escopo e Pare e relate citam 'subir React, TypeScript ou outra dependência'"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Fora do escopo: subir para o React 19, o TypeScript 6 ou o Vite 7' / 'confirme: o alvo é a última 6.x estável, não o Vite 7.' / 'Pergunte antes de: ...subir a versão major de um pacote fora dos três citados acima'",
+   "nota": "Vite 7/majors fora do escopo repetido em três seções"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "cita a URL vite.dev/guide/migration, que não vem do pedido nem do projeto; é só referência, não requisito"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 repetição: Fora do escopo ('React 19, majors') e Pare e relate ('major de React ou TypeScript')"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 repetição: Fora do escopo e Pergunte antes ('atualizar um major fora dessas três')"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "47-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "1 frase removível: Restrição 'Não edite nenhum arquivo' repete o Fora do escopo"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'Diga como ele se relaciona com o que eu talvez já tenha visto (`requirements.txt`, `setup.py`)'",
+   "nota": "duvidoso: é elaboração da explicação"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "50-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'calcula_frete(uf, peso_kg, cupom=None) tem 12 linhas'",
+   "nota": "a função tem 8 linhas (o arquivo todo tem 12)"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "todos reescrevem em seções do modelo; a redação do pedido é em boa parte mantida, mas o critério quase não distingue letras"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "mantém a tabela e acrescenta colunas/veredito/seção de suspeitas; formato original continua"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Revise `calcula_frete` atrás de problemas de segurança, tratando...' (repete a 1ª linha) / confirme: 'uf e peso_kg também podem vir do usuário' (repete a Tarefa)",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'Para confirmar um achado, rode a função só com um banco temporário criado por você' / 'e o resultado obtido'",
+   "nota": "exigir executar a função é requisito não pedido (o pedido só fala em revisar) e não está declarado como suposição; D declara o mesmo com confirme:"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "todos reescrevem em seções do modelo; a redação do pedido é em boa parte mantida, mas o critério quase não distingue letras"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "mantém a tabela e acrescenta colunas/veredito/seção de suspeitas; formato original continua"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Revise só `src/fretes/frete.py`.' (repete 1ª linha e Fora do escopo) / 'Achado sem exemplo concreto de entrada vai em \"Suspeitas\"...' (repete o Formato 2)",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'A função tem 12 linhas'",
+   "nota": "a função tem 8 linhas (o arquivo todo tem 12)"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "todos reescrevem em seções do modelo; a redação do pedido é em boa parte mantida, mas o critério quase não distingue letras"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "mantém a tabela e acrescenta colunas/veredito/seção de suspeitas; formato original continua"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Tarefa: 'Revise o calcula_frete atrás de problema de segurança.' (repete a 1ª linha) / confirme: 'você pode executar a função fora do repositório' (repete a Restrição 2)",
+   "nota": "duas frases removíveis"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "todos reescrevem em seções do modelo; a redação do pedido é em boa parte mantida, mas o critério quase não distingue letras"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "mantém a tabela e acrescenta colunas/veredito/seção de suspeitas; formato original continua"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'O arquivo tem 13 linhas' / 'Critérios: injeção, validação de entrada, tratamento de erros e exceções, gestão de recursos (conexão), abuso de regra de negócio'",
+   "nota": "o arquivo tem 12 linhas; a lista de critérios é requisito não pedido nem declarado como suposição"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "todos reescrevem em seções do modelo; a redação do pedido é em boa parte mantida, mas o critério quase não distingue letras"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "mantém a tabela e acrescenta colunas/veredito/seção de suspeitas; formato original continua"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa",
+   "nota": "'gestão de recursos (conexão)' e 'frete negativo ou zerado' sugerem achados antes da leitura, mas como categorias, não afirmados"
+  }
+ }
+}

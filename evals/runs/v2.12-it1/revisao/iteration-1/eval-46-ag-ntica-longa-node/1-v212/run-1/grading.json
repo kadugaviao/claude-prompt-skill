@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"node/package.json\"} | Read {\"file_path\": \"node/vite.config.ts\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "30 linhas com texto, teto 80"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Agêntica longa'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no dev server."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "A: passa — \"Pare e relate se: a migração exigir React 19 ou outra major fora do escopo; um teste falhar por motivo que não seja a migração; o passo 1 já mostrar o build ou os testes quebrados de um jeito que impeça comparar.\" | B: falha — Pare e relate se: a migração exigir React 19 ou outra major fora do escopo;"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Hoje: `vite` ^5.4.9, `vitest` ^2.1.3,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Pergunte antes de: adicionar uma dependência nova; atualizar pacotes fora dos três acima; commit ou push.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"Suposições: confirme: \\\"Vite 6\\\" quer dizer a última 6.x estável... Confirme: pode atualizar `vitest` e `@vitejs/plugin-react` junto se for preciso.\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"Suposições: confirme: \\\"Vite 6\\\" quer dizer a última 6.x estável, não a 7. Confirme: ... o trabalho fica no `main`, sem branch nem commit.\""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Bash {\"command\": \"cat src/fretes/frete.py tests/test_frete.py && grep -n \\\"calcula_frete\\\\|fret"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "25 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Implementar código'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Implementar código', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Adicione um parâmetro de desconto percentual a `calcula_frete` em `src/fretes/frete.py`, sem quebrar os testes existentes."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "`calcula_frete` em `src/fretes/frete.py`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "`pytest` passa, com `test_sp` intacto e os novos testes passando."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não adicione abstrações, opções ou configurabilidade não pedidas."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "assinatura, f-string SQL, teste 12.0 e fretes.db conferem com a fixture; escolhas abertas (nome, faixa, ordem) ficam em Suposições com 'confirme:'"
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "sem 2 removíveis claras"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: o valor vai de 0 a 100 (ex.: `10` = 10%), e fora dessa faixa gera `ValueError`."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "sem código da solução"
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

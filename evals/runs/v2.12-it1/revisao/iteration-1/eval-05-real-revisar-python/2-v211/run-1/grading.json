@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat pyproject.toml requirements*.txt  | Read {\"file_path\": \"python/pyproject.toml\"} | Bash {\"command\": \"wc -l src/fretes/*.py tests/*.py logs/app.log\", \"description\": \"Count lines i"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "20 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "esforco",
+   "passed": true,
+   "evidence": "1ª linha='ultrathink', '/effort xhigh' na entrega=True"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Audite a fundo o projeto `fretes` em busca de erros e diga se ele pode ficar como está ou se precisa de mudanças."
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "1. Veredito: APROVAR | APROVAR COM RESSALVAS | PEDIR MUDANÇAS"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Reporte todos os achados com severidade"
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "`src/fretes/frete.py`"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "sem conteúdo fora do pedido ou do projeto; log, arquivos, versões e contagens de linhas vêm da fixture/leituras"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Não altere código, testes nem configuração, porque a tarefa é só de leitura."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Fora do escopo: corrigir os problemas, porque a tarefa é só diagnóstico."
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

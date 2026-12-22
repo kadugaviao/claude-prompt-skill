@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "17 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Revise a função `calcula_frete` em `src/fretes/frete.py` atrás de problemas de segurança."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- Lib de frete da loja, Python 3.12 (...)\" / \"- O `cupom` vem do usuário.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"1. Tabela: linha | problema | entrada que quebra | como corrigir.\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Fora do escopo: `src/fretes/relatorio.py`, `tests/` e qualquer outro arquivo, porque o pedido limita a revisão a `src/fretes/frete.py`.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"monte uma entrada concreta que o explore ou faça a função quebrar\" (Tarefa) vs \"Pronto quando\""
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "\"O arquivo tem 13 linhas\""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 1,
+  "total": 15,
+  "pass_rate": 0.93
+ }
+}

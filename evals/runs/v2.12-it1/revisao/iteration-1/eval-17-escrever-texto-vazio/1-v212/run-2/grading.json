@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "16 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto · bloco ```text único · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"Assunto e corpo prontos para colar, com o atraso de 3 dias e a nova data no primeiro parágrafo\" (Pronto) repete Tarefa 1 e o Formato \"pronto para colar (assunto e corpo)\"; \"confirme: o motivo real do atraso. Sem ele, fica o marcador [motivo do atraso]\" repete a Restrição \"Onde faltar dado, use marcadores...\""
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "\"dizer o que foi feito para cumprir a nova data;\" e \"terminar com o próximo passo e um canal de contato para dúvidas.\""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "confirme: tom profissional e cordial, tratamento por \"você\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "A: passa — use marcadores entre colchetes: [nome do cliente], [projeto/entrega], [motivo do atraso], [nova data], [seu nome]. Não invente nenhum desses dados. | B: falha — Tarefa exige \"dizer o que foi feito para cumprir a nova data\" e \"um canal de contato\": conteúdo inventado no e-mail, não declarado como suposição."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "O texto final, pronto para colar (assunto e corpo), sem meta-comentário."
+  }
+ ],
+ "summary": {
+  "passed": 11,
+  "failed": 2,
+  "total": 13,
+  "pass_rate": 0.85
+ }
+}

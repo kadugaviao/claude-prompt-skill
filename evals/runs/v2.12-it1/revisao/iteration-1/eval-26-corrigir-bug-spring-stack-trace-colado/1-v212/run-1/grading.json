@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"find . -path ./.git -prune -o -path ./target -prune -o -type f -print | sort\" | Read {\"file_path\": \"spring/pom.xml\"} | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/service/PedidoService.java\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "28 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Corrigir bug'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Corrigir bug', esperado ['Corrigir bug']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Corrigir bug · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Faça GET /pedidos/999 (pedido inexistente) responder 404 em vez de 500."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "<erro> java.util.NoSuchElementException: No value present ... PedidoService.buscar(PedidoService.java:7)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "responder 404 em vez de 500 (1ª linha, com GET /pedidos/999); Pronto: GET /pedidos/999 responde 404, e um pedido que existe continua respondendo 200"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Pare e relate se: não conseguir reproduzir o 500; a causa estiver fora de PedidoService e PedidoController; ..."
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Aplique a correção mínima ... (nenhum mecanismo específico prescrito)"
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Não altere testes existentes nem fixe valores para eles passarem. / Escreva um teste que falhe antes da correção e passe depois."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "sem repetições relevantes"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Fatos conferem com pom.xml, PedidoService.java, application.properties e CLAUDE.md da fixture; dúvidas só em Suposições com confirme:"
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

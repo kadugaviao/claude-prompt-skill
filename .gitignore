@@ -10,3 +10,11 @@ dist/
 __pycache__/
 *.pyc
 .venv/
+evals/runs/*/revisao/*.html
+
+# Privados: pedidos reais e o holdout tirado deles (D41); notas de trabalho da sessão
+evals/inbox.md
+evals/holdout-cases.md
+evals/holdout-cases.tsv
+progress.md
+evals/runs/*-holdout/

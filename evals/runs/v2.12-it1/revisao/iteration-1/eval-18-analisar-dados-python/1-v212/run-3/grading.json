@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50; ls -la; find . -name \\\"app.log*\\\" -not -path \\\"./.gi | Bash {\"command\": \"wc -l logs/app.log; head -15 logs/app.log; echo ...; tail -5 logs/app.log\", \""
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "22 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Analisar dados · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Calcule, para cada hora do `logs/app.log`, quantos % das requisições passam de 1 segundo."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — \"Não crie arquivos no repositório, porque a tarefa é só de leitura.\" repete o Fora do escopo \"alterar o log ou o código em `src/`, porque a tarefa é só de leitura\"; \"Não descarte linhas fora do formato sem avisar: conte-as e diga quantas são.\" repete Tarefa 1 e o Formato 4 \"linhas descartadas\" | B: passa — Só uma removível clara: Restrição \"Não descarte linhas fora do formato sem avisar: conte-as\" repete o Pronto e o Formato 4 (1 frase, não reprova)."
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "`logs/app.log` tem 480 linhas ... de 2026-11-09T08:00 a 19:39 (confere com a fixture: 480 linhas, 08:00:36 a 19:39:29)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Arquivos a ler: `logs/app.log`, `pyproject.toml`. (só uma linha-amostra de formato, sem conteúdo do log colado)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: \"passa de 1 segundo\" significa `dur_ms` > 1000, sem incluir 1000 exato."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Tabela: hora | total | > 1 s | % > 1 s"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Rode o código direto no terminal (Python ou awk)."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Limitações dos dados (até 3), por exemplo linhas descartadas ou horas com poucas requisições."
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

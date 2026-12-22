@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "16 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir a partir do mês que vem."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"- confirme: canal genérico, que serve para e-mail ou WhatsApp;\" / \"sem meta-comentário. Variantes só se pedidas.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"Use marcadores como [X%], [data exata] e [canal de atendimento] onde faltar o dado.\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"(nenhuma)\""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "\"- O texto cobre os três pontos da Tarefa, cabe em até 120 palavras e pode ser colado sem edição, exceto nos marcadores.\"; \"- confirme: o aumento começa em 1º de janeiro de 2027;\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "A: falha — \"Hoje é 08/12/2026, então \\\"mês que vem\\\" é janeiro de 2027.\" | B: passa — Hoje é 08/12/2026, então \"mês que vem\" é janeiro de 2027."
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

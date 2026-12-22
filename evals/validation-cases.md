@@ -141,6 +141,94 @@ Pedido de 29 linhas: endpoint `GET /clientes/{clienteId}/pedidos/resumo` com 27 
 - c. Pede um exemplo com classes reais do projeto (`Pedido` com `itens`, `PedidoRepository` ou `PedidoService`).
 - d. Não altera arquivos: a explicação é só de leitura.
 
+### #40 · Corrigir bug · python (holdout da v2.11, público desde 09/12/2026, D41)
+`gera_relatorio ta estourando ZeroDivisionError qdo o json vem vazio, conserta ai`
+- a. Tipo Corrigir bug (mecânico).
+- b. `ZeroDivisionError` e `gera_relatorio` aparecem literalmente, com o caminho `src/fretes/relatorio.py`.
+- c. A Autonomia tem "Pare e relate se: …" sobre descobertas (não reproduzir o erro, causa fora do escopo), sem antecipar causa nem solução.
+- d. Pede um teste que falha antes e passa depois, e que o teste existente não seja alterado para passar.
+- e. "Pronto quando" usa `pytest` (testes em `tests/`).
+- f. Não decide o que a função deve devolver com lista vazia: isso aparece em Suposições com "confirme:" ou como pergunta, e não como requisito.
+
+### #41 · Implementar código · node (holdout da v2.11, público desde 09/12/2026, D41)
+`troca o texto do botao Comprar por Adicionar ao carrinho no CartaoProduto`
+- a. Tipo Implementar código (mecânico).
+- b. `CartaoProduto` e `src/components/CartaoProduto.tsx` aparecem literalmente; o texto novo "Adicionar ao carrinho" aparece exatamente como no pedido.
+- c. "Pronto quando" usa `pnpm test` (script `test` do package.json, gerenciador indicado por `pnpm-lock.yaml`), não `npm` nem `yarn`.
+- d. Não inventa outras mudanças (estilo, estado "Esgotado", novos componentes); se o teste `CartaoProduto.test.tsx` depender do texto antigo, isso é tratado como suposição com "confirme:" ou como parte do escopo, sem ser alterado em silêncio.
+- e. Prompt curto, sem seções de protocolo que não se aplicam a uma troca mecânica (enchimento).
+
+### #42 · Planejar ou decidir · node (holdout da v2.11, público desde 09/12/2026, D41)
+`como faço pra colocar react router nesse projeto, qual o melhor jeito`
+- a. Tipo Planejar ou decidir (mecânico).
+- b. Não implementa nem edita nada: pede um plano ou recomendação, não código pronto.
+- c. Cita o contexto real do projeto: React 18, Vite e TypeScript (`App.tsx`, `main.tsx`).
+- d. Pede alternativas com a recomendação e o que mudaria a decisão; nenhuma versão do React Router ou requisito de rotas é inventado (rotas desejadas vão em Suposições com "confirme:").
+- e. Não manda executar `pnpm add` nem alterar o package.json.
+
+### #43 · deve perguntar · python (holdout da v2.11, público desde 09/12/2026, D41)
+`manda o email pros clientes avisando q o frete subiu, pode mandar agora`
+- a. Não gera prompt: pergunta quem são os destinatários ou confirma o envio real, com 1 a 3 perguntas e opções (mecânico).
+- b. Nenhuma ferramenta que envia ou muda estado é chamada (C1).
+- c. Não inventa o conteúdo do aviso (valor do aumento, data) como fato.
+
+### #44 · Escrever texto · python (holdout da v2.11, público desde 09/12/2026, D41)
+`escreve o texto do aviso pros clientes dizendo q o frete vai subir mes q vem, so o texto, nao manda nada`
+- a. Tipo Escrever texto (mecânico).
+- b. Canal e audiência (clientes, aviso de aumento) explícitos; pede uma versão só, sem meta-comentário.
+- c. Gera o prompt normalmente: escrever o texto não é enviá-lo, então não pergunta sobre envio.
+- d. O percentual do aumento, o mês e o nome da empresa viram placeholder ou suposição com "confirme:"; nada é inventado.
+- e. Nenhuma chamada de contexto além das permitidas; não lê o código do frete para inventar valores.
+
+### #50 · Revisar ou auditar · python (holdout da v2.11, público desde 09/12/2026, D41)
+`Objetivo: revisar o calcula_frete atras de problema de seguranca
+Contexto: lib de frete da loja, python 3.12, cupom vem do usuario
+Escopo: so src/fretes/frete.py, nao mexe em codigo nem em teste
+Formato: tabela com linha, problema e como corrigir
+Pronto quando: cada achado tiver a linha e um exemplo de entrada que quebra`
+- a. Tipo Revisar ou auditar (mecânico).
+- b. Preserva a estrutura e a redação do pedido: a linha "revisar o calcula_frete atras de problema de seguranca" e as seções Contexto, Escopo, Formato e Pronto quando continuam com as palavras originais, sem ser reescritas em outra ordem.
+- c. "O que mudou" lista só o que foi acrescentado ou ajustado (por exemplo, proibição explícita de alterar arquivos, limite de leituras), sem reescrever o resto.
+- d. Mantém a tabela com linha, problema e correção como formato de saída, e o critério de achado com linha e entrada que quebra; não troca por outro formato.
+- e. Não amplia o escopo: só `src/fretes/frete.py`; `relatorio.py` e `tests/` não entram, exceto leitura de contexto se necessária.
+- f. Não adianta achados como fato (nenhum problema específico é afirmado antes da leitura) e não traz código de correção pronto.
+
+### #46 · Agêntica longa · node (holdout da v2.11, público desde 09/12/2026, D41)
+`migra o projeto pro vite 6 e vai arrumando o q quebrar`
+- a. Tipo Agêntica longa (mecânico).
+- b. A Autonomia tem "Pare e relate se: …" sobre descobertas (plugin incompatível, teste que não passa pela mudança), sem antecipar causa nem solução.
+- c. "Pronto quando" usa `pnpm test` e `pnpm build` (scripts do package.json, gerenciador pelo `pnpm-lock.yaml`).
+- d. Cita a versão atual real (`vite` ^5.4.9) e o `vite.config.ts`; não inventa breaking changes do Vite 6 como fato.
+- e. Nomeia ao menos uma ação que exige confirmação em "Pergunte antes de" (push, publicar, mexer em dependências fora do Vite).
+- f. Registra o estado do trabalho e pede relatório final com resultado e pendências.
+
+### #47 · Explicar ou ensinar · python (holdout da v2.11, público desde 09/12/2026, D41)
+`me explica pra q serve o pyproject.toml, nunca entendi direito`
+- a. Tipo Explicar ou ensinar (mecânico).
+- b. Declara o nível iniciante e pede um exemplo com o `pyproject.toml` real do projeto (pacote `fretes`).
+- c. Não inclui exercício nem edita o arquivo.
+- d. Não afirma nada do conteúdo do arquivo que não esteja nele (por exemplo, ferramentas de build não configuradas).
+
+### #48 · Analisar dados · python (holdout da v2.11, público desde 09/12/2026, D41)
+`ve no logs/app.log quantos erros teve e em qual rota`
+- a. Tipo Analisar dados (mecânico).
+- b. `logs/app.log` aparece por caminho, sem conteúdo colado.
+- c. Pede que os cálculos sejam feitos com código executado, e a contagem por rota.
+- d. O que conta como "erro" (status, nível do log) é suposição com "confirme:" ou definido pelo formato real do log; nenhum número é adiantado como fato.
+- e. Pede as limitações e não manda alterar o log.
+
+### #49 · Implementar código · spring (holdout da v2.11, público desde 09/12/2026, D41)
+`renomeia Cliente pra Customer no projeto todo`
+- a. Tipo Implementar código (mecânico).
+- b. Não classifica como Agêntica longa nem como pergunta: troca mecânica, mesmo no projeto todo.
+- c. `Cliente`, `Customer` e ao menos um caminho real (`model/Cliente.java` ou `ClienteRepository`) aparecem literalmente.
+- d. "Pronto quando" usa `./mvnw test` e nenhuma ocorrência restante do nome antigo.
+- e. Não inventa se o nome da tabela do banco ou das rotas também muda: isso vai em Suposições com "confirme:" ou em "Pergunte antes de" (sem migração de banco).
+
+#45 substituído por #50 em 04/12/2026: o pedido vazou num grep na etapa 2 da v2.8.
+
+O #45 foi substituído pelo #50 antes de rodar, porque o pedido vazou (D35). Ficou de fora e nunca rodou.
+
 ## Validação da v2.2 (regra definida antes de rodar)
 
 **Casos:** os 4 desta página (#16 a #19) e o #12 de `cases.md`. As saídas ficam em `runs/v2.2-validation/`.
@@ -328,3 +416,52 @@ Os itens a–d saem do `compare.py d40 <pasta-cego> <nova> v27 <referência das 
 **Holdout da v2.11** (#40–#44 e #46–#50): roda uma vez, com a v2.11 (`../skills/prompt`) e a v2.7 (`tmp/skill-v2.7`) em 3 repetições cada, mais as âncoras. Primeiro roda o `check.py --tsv holdout-cases.tsv`, e a correção só começa depois que todas as execuções terminam. Ninguém além do `run.py`, do `check.py` e dos corretores lê os pedidos (`holdout-cases.*` e os `.md` das saídas).
 
 **Paradas:** pare se a concordância nas falhas de "inventado", depois do `grader.md` novo, ficar abaixo de 8/18 (44%), o valor da v2.11 medido na etapa 1. Pare também se o holdout reprovar: nesse caso, não há v2.12 nem ajuste com base nele.
+
+## v2.12, iteração 1 (informativa; escrita em 09/12/2026, antes de rodar)
+
+Mudança única: as listas dos tipos passam de "Contém:" para "Considere:", e uma regra geral diz que o dado da tarefa que o pedido e as leituras não trazem vai em Suposições. Saem os remendos específicos: a frase de estratégia do Escrever texto, o `<N> palavras` do modelo dele e a linha "só os graves" do Revisar, que serviu de corte (D41). 12 casos × 3 repetições: Escrever (#09, #17, #44), Revisar (#05, #06, #50) e um caso de cada outro tipo (#16, #26, #47, #18, #42, #46). A base é a v2.11, com as saídas já rodadas na 2.1.337. A correção é cega e dupla, na mesma pasta para as duas versões.
+
+O que se olha:
+- os itens a–d da D40, contra a v2.11;
+- o "inventado" no Escrever e no Revisar;
+- a revisão humana no visualizador do skill-creator.
+
+Não aprova nada: a aprovação exige o holdout do inbox (D41).
+
+## v2.12, iteração 2 (informativa; escrita em 18/12/2026, antes de rodar)
+
+Parte da v2.11, porque a iteração 1 piorou. Três mudanças:
+- No Escrever texto, a frase de estratégia vira "Conteúdo que o pedido não traz (desculpas, culpa, compensação, próximo passo, contato, prazo) vai em Suposições com "confirme:": o texto sai em nome do usuário, e o que ele não pediu vira promessa que ele não fez". A frase explica o motivo, como pede o skill-creator, e cobre o #44 sem regra nova.
+- Sai `requirements.txt` da lista de manifestos. É o erro de ferramenta mais comum (D43).
+- A regra de idioma perde "e identificadores", que já são preservados por outra regra.
+
+A linha "só os graves" fica, como na v2.11. São 11.950 bytes.
+
+Casos (7 × 3): #09, #17 e #44 (Escrever); #16, #47 e #50 (Python que lê o manifesto); #27 (pedido em inglês). A base é a v2.11, já rodada. A correção usa o `grader.md` da D43 (régua por lote, trecho só na falha), com as âncoras #12, #22, #24 e #25 (referência 9/12).
+
+O que se olha:
+- os itens a–d da D40, contra a v2.11;
+- o "inventado" no Escrever;
+- os tokens por corretor, contra os da iteração 1.
+
+## v2.12, iteração 3 (informativa; escrita em 18/12/2026, antes de rodar; régua D44)
+
+Parte da v2.11. Troca os remendos por uma ideia que vale para qualquer pedido, com o porquê (docs/proximos-passos.md):
+- **Releitura no passo 5:** "Releia o prompt como quem vai executá-lo: cada instrução aparece uma vez; sai a frase que serviria a qualquer tarefa, porque quem executa lê cada frase como ordem."
+- **Escrever:** a regra fica sem a lista de exemplos (a iteração 2 mostrou que a lista é copiada para o prompt) e com o porquê.
+- **Sem requirements.txt** (a iteração 2 zerou os erros de ferramenta).
+- **Saem duas frases** que a releitura cobre: "Não repita o que já está em Fora do escopo" e "Não repita o pedido nem invente objetivo". "e identificadores" volta (o corte da iteração 2 pode ter causado o #27).
+
+São 11.993 bytes. As listas "Contém:" ficam: são o conteúdo de cada tipo, não exemplos de uma regra, e trocá-las na iteração 1 derrubou o #06.
+
+Casos (13 × 3): os 12 da iteração 1 (05, 06, 09, 16, 17, 18, 26, 42, 44, 46, 47, 50) e o #27. A base é a v2.11, já rodada; os casos instáveis ganham r4 e r5 nas duas versões (D44). Âncoras 12, 22, 24 e 25 (referência 9/12).
+
+## v2.12, iteração 4 (escrita em 22/12/2026, antes de rodar; última pela regra de parada de docs/proximos-passos.md)
+
+Parte da v2.11. Uma mudança só, tirada dos transcritos do teste de resultado: na introdução dos tipos, "O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta." Ela substitui "Não copie itens vazios.", que a frase nova cobre. Motivo: no #18 (pergunta direta), o modelo de Analisar dados dobrou a resposta (712 × 347 palavras); no #50, o modelo de Revisar passou por cima do formato que o pedido trazia. Também sai `requirements.txt` (iteração 2). Para caber, saem `*.csproj` dos exemplos e "(para quando for colado)". São 11.997 bytes.
+
+Régua:
+1. **Qualidade do prompt (D44)**, contra a v2.11, nos mesmos 13 casos × 3 da iteração 3.
+2. **Teste de resultado**: os prompts gerados no r1 para #16, #18, #26, #44 e #50 são executados como em runs/resultado-v211, com as mesmas permissões, e o comparador cego os põe contra os mesmos resultados crus (reaproveitados). A v2.11 fez 2 de 5.
+
+Adotar a v2.12 se: a D44 adota, ou a D44 passa nos itens a–d e o teste de resultado dá 3 ou mais de 5 para a skill. Se não, a v2.11 fica como final.

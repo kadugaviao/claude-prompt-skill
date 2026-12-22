@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json\", \"description\": \"Li | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "23 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Planejar ou decidir · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Recomende a melhor forma de adicionar o React Router a este projeto e descreva as etapas para fazer isso. Não implemente nada. (após ultrathink)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Não implemente nada ... Fora do escopo: instalar pacotes e alterar arquivos"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "React ^18.3.1, Vite ^5.4.9, TypeScript ^5.6.3, pnpm 9.12.0 ... `src/main.tsx` ... `src/App.tsx`"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "confirme: ainda não há lista de páginas, então o plano usa rotas de exemplo (ex.: lista de produtos e detalhe do produto)"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Fora do escopo: instalar pacotes e alterar arquivos. / Use o pnpm em todos os comandos do plano"
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Suposição \"confirme: você quer só o plano agora, sem instalar nada\" repete a 1ª linha e o Fora do escopo"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "Suposições: rotas de exemplo, host desconhecido, sem SSR (todas com confirme:)"
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "pass_rate": 1.0
+ }
+}

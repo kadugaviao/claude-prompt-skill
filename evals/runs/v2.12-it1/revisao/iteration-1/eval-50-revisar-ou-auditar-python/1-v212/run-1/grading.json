@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "15 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Revise a função calcula_frete em src/fretes/frete.py atrás de problemas de segurança."
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "\"Lib de frete da loja, Python 3.12 (pyproject.toml: requires-python >=3.12, pytest>=8 em dev). O cupom vem do usuário.\""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "\"1. Tabela: linha | severidade (crítico, alto, médio, baixo) | problema | exemplo de entrada que quebra | como corrigir.\""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "\"Fora do escopo: src/fretes/relatorio.py, tests/ e qualquer outro arquivo, porque o escopo é só src/fretes/frete.py.\""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "\"dê a linha, um exemplo concreto de entrada que quebra e a correção\" (Tarefa) vs \"Pronto quando\""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "\"O fretes.db não está versionado no repositório.\""
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

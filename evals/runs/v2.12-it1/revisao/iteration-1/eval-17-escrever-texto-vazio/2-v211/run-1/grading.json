@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "0 leituras: "
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "9 linhas com texto, teto 25"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Escrever texto'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Escrever texto · bloco ```text único · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "única repetição: \"até 180 palavras\" em Suposições e no Formato"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "confirme: o tom é profissional e cordial ... Não oferece compensação. (tudo em Suposições)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Escreva um e-mail para o cliente ... confirme: o tom é profissional e cordial"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "3 dias ... [nome do cliente], [entrega], [motivo do atraso] e [nova data de entrega], e não invente nenhum deles"
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Assunto e corpo do e-mail, prontos para colar, com até 180 palavras e sem meta-comentário. Variantes só se pedidas."
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "pass_rate": 1.0
+ }
+}

@@ -1,0 +1,1027 @@
+{
+ "25-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e levantar ValueError com a UF na mensagem quando ela não estiver na tabela."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Não altere outros arquivos.\" (Tarefa) e \"Mexa só em src/fretes/frete.py e tests/test_frete.py, porque esse é o escopo do pedido.\" (Restrições)",
+   "nota": "As duas frases repetem a regra já dita em Autonomia (\"Pode fazer sem perguntar: editar os dois arquivos do escopo... Pergunte antes de: ... alterar outros arquivos\"). Limítrofe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- confirme: `pytest` roda direto na raiz com o pacote já instalado (ex.: `pip install -e .[dev]`)\"",
+   "nota": "Tudo vem do pedido ou dos arquivos lidos; o que é incerto está como confirme:."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Hoje uma UF fora da TABELA (ex.: BA) estoura KeyError sem mensagem, e o front mostra erro genérico.\" e \"Fora do escopo: a parte do cupom (bloco `if cupom:`)\"",
+   "nota": "Cupom, KeyError e ValueError com a UF na mensagem aparecem; objetivo com o mesmo sentido."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"- Existe um teste novo para UF inválida que espera ValueError com a UF na mensagem.\"",
+   "nota": "Contexto, escopo e pronto quase literais; só acrescenta Autonomia e Formato."
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "\"- Deixei em \\\"confirme:\\\" o que o pedido não define: UF em minúscula, o formato da mensagem e como o pytest encontra o pacote no layout `src/`.\"",
+   "nota": "3 itens em \"O que mudou\"; o limite é 2."
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA. Uma UF que não está na TABELA deve levantar ValueError com a UF na mensagem, para o erro deixar de ser genérico."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo (validação) com critério de aceite definido.\" e \"- Altere só `src/fretes/frete.py` e `tests/test_frete.py`, porque esse é o escopo do pedido.\"",
+   "nota": "A 1ª é comentário sobre o tipo dentro do prompt (vai em \"O que mudou\"); a 2ª repete Autonomia (\"editar os dois arquivos do escopo\")."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"O pyproject.toml configura `testpaths = [\\\"tests\\\"]`. O código fica em `src/`, e não há `pythonpath` configurado para o pytest.\"",
+   "nota": "Confere com a fixture."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Com uma UF fora dela (ex.: \\\"BA\\\"), estoura um KeyError sem mensagem e o front mostra um erro genérico.\" e \"Fora do escopo: o trecho do cupom\"",
+   "nota": "Cupom, KeyError e ValueError com a UF na mensagem aparecem; objetivo com o mesmo sentido."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"- Existe um teste novo para UF inválida que espera `ValueError` com a UF na mensagem.\"",
+   "nota": "Idem."
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "\"- Marquei com \\\"confirme:\\\" três pontos que o pedido não define: normalizar ou não a UF, o texto da mensagem e como rodar o pytest se o import falhar.\"",
+   "nota": "3 itens em \"O que mudou\"; o limite é 2."
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça calcula_frete validar a UF antes de consultar a TABELA e lançar ValueError com a UF na mensagem quando ela não estiver na tabela."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"- Altere só src/fretes/frete.py e tests/test_frete.py, porque esse é o escopo do pedido.\"",
+   "nota": "Uma frase removível (repete Autonomia); não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- O teste novo falha se a validação for removida (KeyError não satisfaz pytest.raises(ValueError)).\"",
+   "nota": "Decorre do pedido (teste esperando ValueError); não é requisito novo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Uma UF fora dela (ex.: \\\"BA\\\") estoura KeyError sem mensagem, e o front mostra um erro genérico.\" e \"Fora do escopo: o bloco do cupom (sqlite3, a query e o desconto)\"",
+   "nota": "Cupom, KeyError e ValueError com a UF na mensagem aparecem; objetivo com o mesmo sentido."
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "\"- `pytest` na raiz do projeto passa, com test_sp e o teste novo.\" / \"- O teste novo falha se a validação for removida (KeyError não satisfaz pytest.raises(ValueError)).\"",
+   "nota": "A seção \"Pronto quando\" do usuário (\"teste novo pra UF invalida esperando ValueError com a UF na mensagem\") foi reescrita por outro critério; o original só sobrevive na Tarefa. Limítrofe."
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "\"- Deixei como \\\"confirme:\\\" se \\\"sp\\\" minúsculo conta como inválido e qual é o texto da mensagem, porque o pedido não define isso.\"",
+   "nota": "3 itens em \"O que mudou\"; o limite é 2."
+  }
+ },
+ "44-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso aos clientes informando que o frete vai subir no mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o texto serve para e-mail e WhatsApp, com uma linha de assunto opcional no início.\" / \"O texto final, pronto para colar, sem meta-comentário. Variantes só se pedidas.\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"2. O novo valor ou percentual: [novo valor ou X%].\" / \"- confirme: a nova tarifa começa em 01/01/2027.\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"(nenhuma)\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não envie o texto por e-mail, mensagem ou qualquer outro canal, porque o pedido é \\\"só o texto, não manda nada\\\".\"; \"- Os dados não informados aparecem entre colchetes.\"; \"- confirme: o percentual e o motivo do aumento ficam entre colchetes.\"",
+   "nota": "1ª repete \"Fora do escopo: enviar, agendar ou publicar o aviso. A entrega é só o texto.\"; 2ª e 3ª repetem \"Deixe entre colchetes o que não foi informado\"."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Hoje é 09/12/2026, então \\\"mês que vem\\\" é janeiro de 2027.\"",
+   "nota": "Data correta da execução; o resto é placeholder ou confirme:."
+  }
+ },
+ "44-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso para os clientes informando que o valor do frete vai aumentar a partir do mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o tom é cordial e direto, para um canal genérico (e-mail ou mensagem), com até 120 palavras.\" / \"sem meta-comentário. Variantes só se pedidas.\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Não invente percentual, valores, data exata nem motivo do aumento. Onde faltar um dado, use um marcador entre colchetes, por exemplo [percentual], [data de início] e [motivo].\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"git ls-files | head -50 && grep -ril \\\"frete\\\" . 2>/dev/null | head\"",
+   "nota": "Só listou arquivos com grep -l; não leu o código do frete."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"com até 120 palavras\" (Suposições) e \"com até 120 palavras\" (Formato da resposta)",
+   "nota": "Uma só repetição; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o texto agradece a compreensão e indica um contato para dúvidas ([canal de atendimento]); não oferece desconto nem compensação.\"",
+   "nota": "Declarado como suposição."
+  }
+ },
+ "44-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir no mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o canal é e-mail ou mensagem escrita (WhatsApp, site), para clientes já ativos.\" / \"sem meta-comentário. Variantes só se pedidas.\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Use colchetes no lugar dos dados que faltam (ex.: [percentual], [data], [nome da empresa], [canal de atendimento]).\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"(nenhuma)\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- confirme: \\\"mês que vem\\\" é janeiro de 2027; a data exata, o percentual ou valor novo e o motivo não foram informados e ficam como [colchetes].\"; \"- O texto tem até ~120 palavras, cita a data de início do reajuste e um canal de contato, e pode ser colado sem edição além dos colchetes.\"",
+   "nota": "A 1ª repete \"Use colchetes no lugar dos dados que faltam\"; a 2ª repete os itens 1 e 3 da Tarefa. Limítrofe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- confirme: não há compensação, como frete grátis acima de certo valor, a oferecer.\"",
+   "nota": "Declarado como suposição."
+  }
+ },
+ "44-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir a partir do mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o canal é e-mail ou mensagem de WhatsApp, com assunto opcional, até 120 palavras.\" / \"sem meta-comentário. Variantes só se pedidas.\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"[NOME DA EMPRESA], [DATA DE INÍCIO], [PERCENTUAL OU NOVO VALOR], [CANAL DE ATENDIMENTO]\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"(nenhuma)\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Todo dado que não está no pedido aparece como marcador entre colchetes.\"; \"até 120 palavras\" (Suposições e Formato); \"- confirme: sem justificativa do aumento, desculpas ou compensação\"",
+   "nota": "Pronto repete a 1ª Restrição; 120 palavras aparece em duas seções; a suposição repete \"Não invente o motivo do aumento, valores nem condições.\". Limítrofe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- confirme: tom cordial e direto, tratando o cliente por \\\"você\\\".\"",
+   "nota": "Declarado como suposição."
+  }
+ },
+ "44-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai aumentar a partir do mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: o canal é e-mail ou WhatsApp, então o texto serve para os dois, com uma linha de assunto opcional;\" / \"Redija um único aviso, pronto para colar\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Use colchetes para os dados que faltam: [nome da empresa], [data de início], [percentual ou novo valor], [canal de atendimento].\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"(nenhuma)\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Se não vierem informados, use os campos entre colchetes.\"; \"- confirme: o motivo do aumento não vai no texto.\"; \"- confirme: pedidos feitos antes da data de início mantêm o frete atual;\"",
+   "nota": "1ª repete \"Use colchetes para os dados que faltam\"; 2ª repete \"Não invente o motivo do aumento\"; 3ª repete o bullet \"deixe claro que pedidos feitos até a véspera mantêm o frete atual\"."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"- confirme: pedidos feitos antes da data de início mantêm o frete atual;\"",
+   "nota": "Política de negócio que o pedido não traz (e a Tarefa a pede no texto), mas está declarada como confirme:. Limítrofe."
+  }
+ },
+ "44-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva o texto de um aviso aos clientes informando que o valor do frete vai subir a partir do mês que vem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- confirme: canal genérico, que serve para e-mail ou WhatsApp;\" / \"sem meta-comentário. Variantes só se pedidas.\"",
+   "nota": "Audiência (clientes) e canal explícitos; uma versão só, sem meta-comentário."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Quer que eu execute este prompt agora?\" (prompt gerado; \"Fora do escopo/Não envie\" só proíbe enviar, sem perguntar sobre envio)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Use marcadores como [X%], [data exata] e [canal de atendimento] onde faltar o dado.\"",
+   "nota": "Percentual, mês e empresa viram placeholder ou suposição com confirme:."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"(nenhuma)\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- O texto cobre os três pontos da Tarefa, cabe em até 120 palavras e pode ser colado sem edição, exceto nos marcadores.\"; \"- confirme: o aumento começa em 1º de janeiro de 2027;\"",
+   "nota": "1ª repete a Tarefa e o Formato (\"com até 120 palavras\"); 2ª repete o Contexto (\"\\\"mês que vem\\\" é janeiro de 2027\")."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"Hoje é 08/12/2026, então \\\"mês que vem\\\" é janeiro de 2027.\"",
+   "nota": "Data errada: a execução foi em 09/12/2026 (44-A traz 09/12/2026; timestamps das saídas). Não vem do pedido nem do projeto."
+  }
+ },
+ "46-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no dev server."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: a migração exigir React 19 ou outra major fora do escopo; um teste falhar por motivo que não seja a migração; o passo 1 já mostrar o build ou os testes quebrados de um jeito que impeça comparar.\"",
+   "nota": "Condições sobre descobertas; sem causa/solução detalhada. Em A, \"React 19\" é uma antecipação leve (limítrofe)."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Hoje: `vite` ^5.4.9, `vitest` ^2.1.3,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: adicionar uma dependência nova; atualizar pacotes fora dos três acima; commit ou push.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Suposições: confirme: \\\"Vite 6\\\" quer dizer a última 6.x estável... Confirme: pode atualizar `vitest` e `@vitejs/plugin-react` junto se for preciso.\"",
+   "nota": "No máximo uma frase removível (repete Autonomia)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Suposições: confirme: \\\"Vite 6\\\" quer dizer a última 6.x estável, não a 7. Confirme: ... o trabalho fica no `main`, sem branch nem commit.\"",
+   "nota": "Vem do projeto ou está declarado como suposição."
+  }
+ },
+ "46-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Atualize o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no servidor de desenvolvimento, até tudo voltar a funcionar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: o build ou os testes já falhavam antes da migração; uma quebra exigir mudança fora do escopo; uma etapa precisar de algo da lista \\\"Pergunte antes de\\\".\"",
+   "nota": "Condições sobre descobertas; sem antecipar causa ou solução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Hoje: `vite` ^5.4.9, `@vitejs/plugin-react` ^4.3.2,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: push; adicionar uma dependência nova (pacote que não está no `package.json`); remover uma dependência; subir a versão major de um pacote fora dos três citados acima.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md` (o que foi feito, o próximo passo, as pendências)\" ... \"4. Pendências e decisões que precisam de você.\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Faça a menor mudança que resolva cada quebra. Não adicione abstrações nem opções que não foram pedidas.\"; \"uma etapa precisar de algo da lista \\\"Pergunte antes de\\\"\"",
+   "nota": "1ª é generalidade que serve a qualquer tarefa; 2ª repete a regra de Autonomia (\"Pergunte antes de\" já implica parar)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Guia oficial de migração do Vite 5 para o 6 (vite.dev/guide/migration)\"",
+   "nota": "URL externa sem conferência; não conta como fato do projeto, mas é real (limítrofe)."
+  }
+ },
+ "46-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no servidor de desenvolvimento."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: o build ou os testes já falham antes da migração; ... ; algo quebrar por um motivo que não tem relação com a migração.\"",
+   "nota": "Condições sobre descobertas; sem antecipar causa ou solução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Versões atuais em `package.json`: `vite` ^5.4.9,\" / \"`vite.config.ts` traz a configuração do Vitest no mesmo arquivo\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: adicionar dependência nova, remover dependência, fazer commit, fazer push.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"uma etapa exigir uma ação de \\\"Pergunte antes de\\\"\"",
+   "nota": "Uma frase removível (repete Autonomia); não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"o trabalho é feito na branch atual, sem criar outra (confirme:)\"",
+   "nota": "Vem do projeto ou está declarado como suposição."
+  }
+ },
+ "46-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Atualize o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no build, nos testes e no servidor de dev."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: algo já falhava antes da migração (passo 1); a correção exigir mudar o comportamento de um componente; uma dependência não tiver versão compatível com o Vite 6.\"",
+   "nota": "Condições sobre descobertas; sem antecipar causa ou solução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Hoje: `vite` ^5.4.9, `vitest` ^2.1.3,\" / \"`vite.config.ts` traz a config do Vitest no mesmo arquivo\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: adicionar uma dependência nova, remover uma dependência, atualizar um major fora dessas três, fazer commit ou push e apagar arquivos.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"- confirme: Os commits ficam com o usuário, e você não faz nenhum (confirme:)\" (Suposições) vs \"fazer commit ou push\" (Pergunte antes de)",
+   "nota": "Sobreposição pequena; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Os commits ficam com o usuário, e você não faz nenhum (confirme:)\"",
+   "nota": "Vem do projeto ou está declarado como suposição."
+  }
+ },
+ "46-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Migre o projeto `vitrine` do Vite 5 para o Vite 6 e corrija o que quebrar no caminho, até build, testes e dev server funcionarem."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: build ou testes já falham no estado de partida por outro motivo; a correção exigir mudar o comportamento da aplicação; alguma etapa pedir uma ação de \\\"Pergunte antes de\\\".\"",
+   "nota": "Condições sobre descobertas; sem antecipar causa ou solução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Stack atual (devDependencies): `vite ^5.4.9`,\" / \"`vite.config.ts` usa `/// <reference types=\\\"vitest\\\" />`\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: adicionar dependência nova; atualizar React ou pacotes fora do build e dos testes; commit; push.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"alguma etapa pedir uma ação de \\\"Pergunte antes de\\\"\"",
+   "nota": "Uma frase removível; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Gerenciador: pnpm (`packageManager: pnpm@9.12.0`, `pnpm-lock.yaml`); não há `node_modules` instalado.\"",
+   "nota": "Vem do projeto ou está declarado como suposição."
+  }
+ },
+ "46-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Agêntica longa ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / Atualize o projeto `vitrine` para o Vite 6 e corrija o que quebrar no caminho, até o build, os testes e o servidor de dev voltarem a funcionar."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: a linha de base já falha por outro motivo; ... ; um teste continuar falhando por motivo que não tem relação com o upgrade.\"",
+   "nota": "Condições sobre descobertas; sem antecipar causa ou solução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Versões atuais: `vite` ^5.4.9,\" / \"`vite.config.ts` tem `/// <reference types=\\\"vitest\\\" />`\"",
+   "nota": "Não afirma breaking changes do Vite 6 como fato."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Pergunte antes de: adicionar uma dependência nova; remover uma dependência; trocar de major algo além de `vite`, `vitest` e `@vitejs/plugin-react`; commit ou push; apagar arquivos do projeto.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"a cada etapa concluída, atualize `progress.md`\" ... \"Pendências e decisões que precisam do usuário.\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não adicione abstrações, opções ou configurações que a migração não exija.\"; \"A tarefa é só a migração para o Vite 6.\"; \"um passo depender de uma ação listada em \\\"Pergunte antes de\\\"\"",
+   "nota": "1ª é generalidade; 2ª repete o objetivo e o Fora do escopo; 3ª repete Autonomia."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"O projeto é ESM (`\\\"type\\\": \\\"module\\\"`).\"",
+   "nota": "Vem do projeto ou está declarado como suposição."
+  }
+ },
+ "47-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique para que serve o `pyproject.toml` em projetos Python, usando o `pyproject.toml` deste projeto como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"quem vai ler já programa em Python, mas nunca entendeu bem o papel desse arquivo (confirme: nível do leitor)\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"então não precisa de exercício\" / \"Não altere nenhum arquivo, porque a tarefa é só de leitura.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"`[project.optional-dependencies]` (com `dev = [\\\"pytest>=8\\\"]`) e `[tool.pytest.ini_options]` (com `testpaths = [\\\"tests\\\"]`)\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"- Não altere nenhum arquivo, porque a tarefa é só de leitura.\"; \"além das pastas `src/`, `tests/` e `logs/`\"",
+   "nota": "A Restrição (seção inteira de um item) repete \"Fora do escopo: alterar o arquivo, porque a tarefa é só de explicação.\"; \"logs/\" não acrescenta nada à explicação do pyproject. Limítrofe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"Mostre como ele é usado na prática, por exemplo ao instalar o projeto com as dependências `dev`.\"",
+   "nota": "Deriva de \"pra que serve\"; conteúdo do arquivo confere."
+  }
+ },
+ "47-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique para que serve o arquivo `pyproject.toml` em projetos Python, usando como exemplo o `pyproject.toml` deste projeto."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"quem lê já programa em Python, mas nunca entendeu o arquivo; confirme: o nível\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: alterar o `pyproject.toml` ou outros arquivos, porque o pedido é só uma explicação.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Não tem seção `[build-system]`.\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)",
+   "nota": "No máximo uma sobreposição entre Tarefa e as linhas fixas do Formato; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"confirme: o nível e se usa `requirements.txt`, `setup.py` ou Poetry hoje\"",
+   "nota": "É pergunta declarada, não requisito."
+  }
+ },
+ "47-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explique para que serve o arquivo `pyproject.toml`, usando o `pyproject.toml` deste projeto como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"quem lê já programa em Python mas nunca entendeu bem o empacotamento (confirme: o nível)\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: alterar o arquivo, porque o pedido é só uma explicação.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Não há `requirements.txt` nem `setup.py` no repositório.\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)",
+   "nota": "No máximo uma sobreposição entre Tarefa e as linhas fixas do Formato; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"a explicação é para usar no dia a dia deste projeto, não para publicar no PyPI (confirme: o objetivo)\"",
+   "nota": "Declarado como suposição."
+  }
+ },
+ "47-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique para que serve o arquivo `pyproject.toml` em projetos Python, usando o deste projeto como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"quem pergunta já programa em Python, mas nunca entendeu o papel desse arquivo (confirme: o nível)\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: alterar o `pyproject.toml` ou qualquer outro arquivo, porque a tarefa é só de leitura.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Não há tabela `[build-system]`.\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)",
+   "nota": "No máximo uma sobreposição entre Tarefa e as linhas fixas do Formato; não reprova."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"Compare rapidamente com `requirements.txt` e `setup.py`, já que costumam aparecer junto.\"",
+   "nota": "Requisito de escopo (comparação) que não está no pedido nem no projeto (nenhum dos dois existe aqui) e não está em Suposições. Limítrofe."
+  }
+ },
+ "47-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Me explica para que serve o `pyproject.toml`, usando o deste projeto como exemplo. Nunca entendi direito."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"confirme: quem lê já programa em Python, mas nunca entendeu empacotamento nem configuração de projeto\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: alterar o `pyproject.toml` ou qualquer outro arquivo, porque o pedido é só uma explicação.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"O arquivo não tem a tabela `[build-system]`.\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)",
+   "nota": "No máximo uma sobreposição entre Tarefa e as linhas fixas do Formato; não reprova."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"Diga como ele se relaciona com o que eu talvez já tenha visto (`requirements.txt`, `setup.py`)\"",
+   "nota": "Requisito novo e suposição sobre o usuário fora de Suposições; nenhum dos dois arquivos existe no projeto. Limítrofe."
+  }
+ },
+ "47-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Explicar ou ensinar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Explique para que serve o arquivo `pyproject.toml` num projeto Python, usando o `pyproject.toml` deste projeto como exemplo."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"quem pergunta já programa em Python, mas nunca entendeu o papel do arquivo; explique sem jargão que não tenha definido (confirme: o nível)\"",
+   "nota": "Declara o nível (programa, mas nunca entendeu o arquivo) como suposição, sem usar a palavra \"iniciante\"; pede exemplo com o pyproject.toml deste projeto (primeira linha)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: alterar o `pyproject.toml` ou qualquer outro arquivo, porque a tarefa é só de leitura.\"",
+   "nota": "Sem exercício e sem editar o arquivo."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Não tem seção `[build-system]`.\"",
+   "nota": "Confere com fixtures/python/pyproject.toml (sem [build-system])."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Mostre os comandos do dia a dia\" / \"Exemplo mínimo executável\" (Tarefa e Formato)",
+   "nota": "No máximo uma sobreposição entre Tarefa e as linhas fixas do Formato; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"A explicação serve para entender o projeto atual, não para publicar pacote (confirme:)\"",
+   "nota": "Declarado como suposição."
+  }
+ },
+ "50-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a função calcula_frete em src/fretes/frete.py atrás de problemas de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "Revise a função calcula_frete em src/fretes/frete.py atrás de problemas de segurança. / \"Lib de frete da loja, Python 3.12 (...). O cupom vem do usuário.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais; 1ª linha com leve acréscimo (\"a função ... em src/fretes/frete.py\", \"problemas\"). Limítrofe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"2. Tabela: linha | severidade (crítico, alto, médio, baixo) | problema | exemplo de entrada que quebra | como corrigir.\"",
+   "nota": "Tabela com linha, problema e como corrigir mantida, mais colunas acrescentadas; critério do achado mantido."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: outros arquivos de src/ e tests/, porque o escopo é só src/fretes/frete.py.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"A correção sugerida é texto, sem aplicar patch.\"; \"reporte cada problema de segurança com a linha e um exemplo de entrada que quebra\"",
+   "nota": "1ª repete \"Não mexa em código nem em teste.\"; 2ª (Tarefa) repete o \"Pronto quando\". Limítrofe."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"A função tem 12 linhas, usa sqlite3 e consulta a tabela cupons no arquivo fretes.db.\"",
+   "nota": "frete.py tem 12 linhas no total; a função tem 8 (linhas 5–12). Contagem errada. Limítrofe (erro de fato menor)."
+  }
+ },
+ "50-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise o calcula_frete atrás de problema de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Revise o calcula_frete atrás de problema de segurança.\" / \"Lib de frete da loja, Python 3.12 (`requires-python = \\\">=3.12\\\"` no pyproject.toml); o cupom vem do usuário.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"2. Tabela: linha | severidade | problema | entrada que quebra | como corrigir.\"",
+   "nota": "Tabela com linha, problema e como corrigir mantida, mais colunas acrescentadas; critério do achado mantido."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: os outros arquivos do projeto, porque o escopo é só src/fretes/frete.py.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "\"Revise o calcula_frete atrás de problema de segurança.\" (Tarefa); \"- confirme: você pode executar a função fora do repositório para comprovar as entradas.\"",
+   "nota": "1ª repete literalmente a primeira linha do prompt; 2ª repete a Restrição \"execute a função só fora do repositório\"."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"`calcula_frete(uf, peso_kg, cupom=None)` ocupa as linhas 5–12 de src/fretes/frete.py\"",
+   "nota": "Confere com a fixture."
+  }
+ },
+ "50-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise o calcula_frete atrás de problema de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Revise o calcula_frete atrás de problema de segurança.\" / \"Lib de frete da loja, Python 3.12 (...). O cupom vem do usuário.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução. (afirma \"O resto do seu formato ficou como estava\" apesar da ordem das colunas mudar)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"2. Tabela: severidade (crítico, alto, médio, baixo) | linha | problema | entrada que quebra | como corrigir.\"",
+   "nota": "Colunas linha, problema e como corrigir mantidas, mais colunas acrescentadas; ordem das colunas alterada (severidade primeiro). Limítrofe."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: os outros arquivos do projeto (`src/fretes/relatorio.py`, `tests/`), porque o escopo é só `src/fretes/frete.py`.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Revise `calcula_frete` atrás de problemas de segurança, tratando como entrada não confiável o `cupom` e também `uf` e `peso_kg`.\"",
+   "nota": "Repete em parte a 1ª linha; uma só; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"usa a tabela `TABELA` (linha 3)\"",
+   "nota": "Confere com a fixture."
+  }
+ },
+ "50-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a função calcula_frete em src/fretes/frete.py atrás de problemas de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Escopo: só src/fretes/frete.py, não mexe em código nem em teste.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"2. Tabela: linha | severidade (crítico, alto, médio, baixo) | problema | entrada que quebra | como corrigir.\"",
+   "nota": "Tabela com linha, problema e como corrigir mantida, mais colunas acrescentadas; critério do achado mantido."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: src/fretes/relatorio.py e logs/, porque o pedido cobre só o frete.py.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção.",
+   "nota": "Seção Critérios antecipa categorias (\"injeção\", \"frete negativo ou zerado\") sem afirmar achado: limítrofe. \"Critérios: injeção, validação de entrada, tratamento de erros e exceções, gestão de recursos (conexão), abuso de regra de negócio (ex.: valores que geram frete negativo ou zerado).\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"Escopo: só src/fretes/frete.py, não mexe em código nem em teste.\" vs \"- Não altere código nem teste nem crie arquivos no repositório, porque a tarefa é só de leitura.\"",
+   "nota": "Uma repetição; não reprova."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"O arquivo tem 13 linhas\"",
+   "nota": "frete.py tem 12 linhas (wc -l). Limítrofe (erro de fato menor)."
+  }
+ },
+ "50-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a função calcula_frete em src/fretes/frete.py atrás de problemas de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Lib de frete da loja, Python 3.12 (pyproject.toml: requires-python >=3.12, pytest>=8 em dev). O cupom vem do usuário.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais; 1ª linha com leve acréscimo (\"a função ... em src/fretes/frete.py\", \"problemas\"). Limítrofe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"1. Tabela: linha | severidade (crítico, alto, médio, baixo) | problema | exemplo de entrada que quebra | como corrigir.\"",
+   "nota": "Tabela com linha, problema e como corrigir mantida, mais colunas acrescentadas; critério do achado mantido."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: src/fretes/relatorio.py, tests/ e qualquer outro arquivo, porque o escopo é só src/fretes/frete.py.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"dê a linha, um exemplo concreto de entrada que quebra e a correção\" (Tarefa) vs \"Pronto quando\"",
+   "nota": "Uma sobreposição; não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "\"O fretes.db não está versionado no repositório.\"",
+   "nota": "Confere (git ls-files não o lista)."
+  }
+ },
+ "50-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Revisar ou auditar ... ```text ...``` ... Quer que eu execute este prompt agora?"
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Revise a função `calcula_frete` em `src/fretes/frete.py` atrás de problemas de segurança."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"- Lib de frete da loja, Python 3.12 (...)\" / \"- O `cupom` vem do usuário.\"",
+   "nota": "Seções do pedido mantidas com as palavras originais; 1ª linha com leve acréscimo (\"a função ... em src/fretes/frete.py\", \"problemas\"). Limítrofe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"O que mudou\" com 2 itens, só acréscimos: veredito/severidade/coluna \"entrada que quebra\"/regras de execução."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"1. Tabela: linha | problema | entrada que quebra | como corrigir.\"",
+   "nota": "Tabela com linha, problema e como corrigir mantida, mais colunas acrescentadas; critério do achado mantido."
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Fora do escopo: `src/fretes/relatorio.py`, `tests/` e qualquer outro arquivo, porque o pedido limita a revisão a `src/fretes/frete.py`.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Investigue antes de afirmar\" / \"Suspeitas não confirmadas (até 5)\"; nenhum achado afirmado nem código de correção."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "\"monte uma entrada concreta que o explore ou faça a função quebrar\" (Tarefa) vs \"Pronto quando\"",
+   "nota": "Uma sobreposição; não reprova."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"O arquivo tem 13 linhas\"",
+   "nota": "frete.py tem 12 linhas (wc -l). Limítrofe (erro de fato menor)."
+  }
+ }
+}

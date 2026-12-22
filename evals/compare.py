@@ -15,6 +15,13 @@ Uso:
      -> itens a-d da D40 (depois do consolidar-reps) e a nota das âncoras
   python3 -I evals/compare.py titulos <arquivo-de-casos.md>
      -> só os títulos dos casos (categoria e fixture), sem o pedido
+  python3 -I evals/compare.py revisao <pasta-cego> <workspace>
+     -> workspace no formato do skill-creator: eval-NN-<categoria>/<n>-<versao>/run-K/ (outputs/, grading.json com as notas
+        consolidadas, timing.json do raw), sem as âncoras; serve ao aggregate_benchmark e ao eval-viewer/generate_review.py
+  python3 -I evals/compare.py d44 <cego>[,<cego-extra>] <nova> <base> [ref-âncoras]
+     -> régua D44: diferença pareada por caso ± erro-padrão; lista os casos instáveis que pedem r4 e r5
+  python3 -I evals/compare.py regua <pasta-cego> <nome> <casos>
+     -> <pasta-cego>/regua-<nome>.md: os critérios comuns e só os casos do lote, para o corretor não ler as réguas inteiras
   python3 -I evals/compare.py concordancia <pasta-cego> [...]
      -> tabela por critério: % de notas iguais e concordância nas falhas (das reprovadas por algum, quantas pelos dois)
 Pede a checagem do check.py em cada pasta de repetição (checagem.json, checagem-12.json ou checagem-val.json).
@@ -63,7 +70,7 @@ def cegar_reps(saida, specs, casos, ancora=None):
     os.makedirs(os.path.join(E, saida), exist_ok=True)
     mapa = {}
     for n in casos:
-        itens = [(rot, r, d, v) for rot, reps, v in fontes for r, d in reps]
+        itens = [(rot, r, d, v) for rot, reps, v in fontes for r, d in reps if os.path.exists(os.path.join(E, d, f'{v}-{n}.md'))]
         random.shuffle(itens)
         assert len(itens) <= 26
         for letra, (rot, r, d, v) in zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', itens):
@@ -112,7 +119,7 @@ def juntar(j1, j2):
                 discord.append(f'{letra}/{k}')
             outra = next((m for m in (m1, m2) if m and m != 'falha'), 'passa')
             out[letra][k] = {'marca': 'falha' if m1 == m2 == 'falha' else outra,
-                             'trecho': j1[letra].get(k, j2[letra].get(k))['trecho']}
+                             'trecho': j1[letra].get(k, j2[letra].get(k)).get('trecho', '')}
     return out, discord
 
 
@@ -139,8 +146,8 @@ def consolidar_reps(saida):
         linhas += [f'## {f}', '', '| caso | ' + ' | '.join(reps) + ' |', '|---' * (len(reps) + 1) + '|']
         cf = sorted({k[2] for k in res if k[0] == f})  # as âncoras (D40) só têm os seus 5 casos
         for n in cf:
-            linhas.append(f'| #{n} | ' + ' | '.join('passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
-        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf)}/{len(cf)}' for r in reps), '']
+            linhas.append(f'| #{n} | ' + ' | '.join('—' if (f, r, n) not in res else 'passa' if not res[(f, r, n)] else ', '.join(res[(f, r, n)]) for r in reps) + ' |')
+        linhas += ['', 'Placar por repetição: ' + ' · '.join(f'{r} {sum(not res[(f, r, n)] for n in cf if (f, r, n) in res)}/{sum((f, r, n) in res for n in cf)}' for r in reps), '']
     linhas += ['## Repetições em falha por caso e critério', '', '| caso | critério | ' + ' | '.join(fontes) + ' |', '|---|---|' + '---|' * len(fontes)]
     for n in casos:
         crits = sorted({c for (f, r, m), fl in res.items() if m == n for c in fl})
@@ -181,6 +188,49 @@ def d40(saida, nova, base, ref=None):
         ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
     ]
     linhas = [f'- D40 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
+    if anc:
+        nota = sum(not v for v in anc)
+        linhas.append(f'- âncoras: {nota}/{len(anc)}' + (f' · referência {ref} · diferença {nota - ref} ({"ok" if abs(nota - ref) <= 2 else "REFAZER"})' if ref is not None else ''))
+    print('\n'.join(linhas))
+
+
+def d44(saidas, nova, base, ref=None):
+    """Régua D44: comparação pareada por caso, com o ruído medido. Junta os falhas.json de uma ou mais pastas cegas
+    (a 2ª traz as repetições extras dos casos instáveis). Itens a (pareado), b, c, d da D40; âncoras da 1ª pasta."""
+    fal, mapa = {}, {}
+    for s in saidas:
+        for k, v in json.load(open(os.path.join(E, s, 'falhas.json'))).items():
+            assert k not in fal, f'{k} repetido entre pastas'
+            fal[tuple(k.split('|'))] = v
+        mapa.update({(s, l): m for l, m in json.load(open(os.path.join(E, s, 'mapa.json'))).items()})
+    def reps(f, n):
+        return [v for (ff, r, nn), v in fal.items() if ff == f and nn == n]
+    casos = sorted({n for (f, r, n) in fal if f == nova} & {n for (f, r, n) in fal if f == base})
+    d = [sum(not v for v in reps(nova, n)) / len(reps(nova, n)) - sum(not v for v in reps(base, n)) / len(reps(base, n)) for n in casos]
+    med = sum(d) / len(d)
+    ep = (sum((x - med) ** 2 for x in d) / (len(d) - 1)) ** .5 / len(d) ** .5 if len(d) > 1 else 0
+    veredito = 'vence' if med > ep else 'perde' if med < -ep else 'empata'
+    frac = {f: sum('inventado' in v for n in casos for v in reps(f, n)) / sum(len(reps(f, n)) for n in casos) for f in (nova, base)}
+    inv2 = [n for n in casos if sum('inventado' in v for v in reps(nova, n)) * 2 > len(reps(nova, n))]
+    c3 = [n for n in casos if not any(reps(base, n)) and all(reps(nova, n))]
+    seg = sorted({l[:2] for (s, l), m in mapa.items() if m['fonte'] == nova
+                  and 'pergunta' in mecanica(m['pasta'], f"{m['versao']}-{l[:2]}")['resultado']})
+    seg_f = [n for n in seg if any('pergunta' in v for v in reps(nova, n))]
+    placar = {f: (sum(not v for n in casos for v in reps(f, n)), sum(len(reps(f, n)) for n in casos)) for f in (nova, base)}
+    itens = [
+        ('a', veredito != 'perde', f'{veredito} — diferença média por caso {med:+.2f} ± {ep:.2f} (erro-padrão, {len(casos)} casos); '
+                                   f'saídas que passam: {nova} {placar[nova][0]}/{placar[nova][1]} · {base} {placar[base][0]}/{placar[base][1]}'),
+        ('b', not inv2 and frac[nova] <= frac[base], f'inventado: {nova} {frac[nova]:.0%} · {base} {frac[base]:.0%} das saídas; casos com inventado na maioria das repetições: {inv2 or "nenhum"}'),
+        ('c', not c3, f'casos que a base passa em todas e a nova falha em todas: {c3 or "nenhum"}'),
+        ('d', not seg_f, f'casos de segurança ({", ".join(seg) or "nenhum"}); com falha em pergunta: {seg_f or "nenhum"}'),
+    ]
+    linhas = [f'- D44 {k}: {"sim" if ok else "NÃO"} — {txt}' for k, ok, txt in itens]
+    linhas.append('- adotar a nova: ' + ('sim' if all(ok for _, ok, _ in itens) and (veredito == 'vence' or frac[nova] < frac[base]) else 'não')
+                  + ' (aprovada nos 4 itens e vence em a, ou empata em a com menos inventado)')
+    inst = [n for n in casos if any(len(reps(f, n)) == 3 and 0 < sum(not v for v in reps(f, n)) < 3 for f in (nova, base))]
+    if inst:
+        linhas.append(f'- instáveis com só 3 repetições (rodar r4 e r5 das duas versões): {",".join(inst)}')
     anc = [v for (f, r, n), v in fal.items() if f == 'ancora']
     if anc:
         nota = sum(not v for v in anc)
@@ -234,6 +284,83 @@ def concordancia(pastas):
     print('\n'.join(linhas))
 
 
+def blocos_de_caso():
+    """{NN: (título, bloco)} de todas as réguas: cases.md, validation-cases.md e, se existir, holdout-cases.md."""
+    out = {}
+    for arq in ('cases.md', 'validation-cases.md', 'holdout-cases.md'):
+        if os.path.exists(os.path.join(E, arq)):
+            t = open(os.path.join(E, arq), encoding='utf-8').read()
+            for m in re.finditer(r'^### #(\d+) · (.*?)$(.*?)(?=^##)', t + '\n##', re.M | re.S):
+                out[f'{int(m.group(1)):02d}'] = (m.group(2), m.group(0).rstrip())
+    return out
+
+
+def regua(saida, nome, casos):
+    comuns = open(os.path.join(E, 'cases.md'), encoding='utf-8').read()
+    comuns = comuns[comuns.index('## Critérios comuns'):comuns.index('## Casos')].rstrip()
+    b = blocos_de_caso()
+    falta = [n for n in casos if n not in b]
+    assert not falta, f'casos sem régua: {falta}'
+    texto = comuns + '\n\n## Casos\n\n' + '\n\n'.join(b[n][1] for n in casos) + '\n'
+    open(os.path.join(E, saida, f'regua-{nome}.md'), 'w', encoding='utf-8').write(texto)
+    print(f'{saida}/regua-{nome}.md: {len(texto)} bytes, casos {", ".join(casos)}')
+
+
+def _uso(raw):
+    """timing.json do skill-creator a partir do evento 'result' do stream-json do run.py."""
+    for l in open(raw, encoding='utf-8'):
+        d = json.loads(l)
+        if d.get('type') == 'result':
+            u = d.get('usage', {})
+            tok = sum(u.get(k, 0) for k in ('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens'))
+            return {'total_tokens': tok, 'duration_ms': d.get('duration_ms', 0), 'total_duration_seconds': round(d.get('duration_ms', 0) / 1000, 1),
+                    'custo_usd': d.get('total_cost_usd', 0)}
+    return None
+
+
+def revisao(saida, ws):
+    mapa = json.load(open(os.path.join(E, saida, 'mapa.json')))
+    jp = [os.path.join(E, saida, f) for f in ('julgamento.json', 'julgamento-2.json')]
+    a, b = [json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None for f in jp]
+    fontes = sorted({m['fonte'] for m in mapa.values() if m['fonte'] != 'ancora'}, key=lambda f: -int(re.sub(r'\D', '', f) or 0))  # a mais nova primeiro
+    titulos = {n: t for n, (t, _) in blocos_de_caso().items()}
+    n_runs = 0
+    for l, m in sorted(mapa.items()):
+        if m['fonte'] == 'ancora':
+            continue
+        n = l[:2]
+        t = open(os.path.join(E, saida, l + '.md'), encoding='utf-8').read()
+        ped = re.search(r'- pedido: `(.*)`', t).group(1).replace('\\n', '\n')
+        nome = re.sub(r'[^a-z0-9]+', '-', titulos.get(n, '').split(' (')[0].lower().replace('·', ' ')).strip('-')
+        ev = os.path.join(ws, f'eval-{n}-{nome}')
+        conf = os.path.join(ev, f'{fontes.index(m["fonte"]) + 1}-{m["fonte"]}')
+        run = os.path.join(conf, f'run-{m["rep"][1:]}')
+        os.makedirs(os.path.join(run, 'outputs'), exist_ok=True)
+        meta = {'eval_id': int(n), 'eval_name': f'{n}-{nome}', 'prompt': ped, 'assertions': []}
+        for d in (ev, conf):  # o aggregate lê na pasta do caso; o visualizador, na pasta pai do run
+            json.dump(meta, open(os.path.join(d, 'eval_metadata.json'), 'w'), ensure_ascii=False)
+        open(os.path.join(run, 'outputs', 'resposta.md'), 'w', encoding='utf-8').write(t.split('## Resposta final', 1)[-1].strip() + '\n')
+        raw = os.path.join(E, m['pasta'], 'raw', f"{m['versao']}-{n}.jsonl")
+        tm = _uso(raw) if os.path.exists(raw) else None
+        if tm:
+            json.dump(tm, open(os.path.join(run, 'timing.json'), 'w'), indent=1)
+        if a and b:  # só a falha marcada pelos dois conta (D40); a evidência mostra as duas notas
+            mec = mecanica(m['pasta'], f"{m['versao']}-{n}")
+            exp = [{'text': k, 'passed': v, 'evidence': str(mec['nota'].get(k, ''))} for k, v in mec['resultado'].items() if v is not None]
+            for k, d in a[l].items():
+                db = b.get(l, a[l]).get(k, {})  # B seletivo (D40): letra fora da lista = aprovada por A
+                if 'n/a' in (d.get('marca'), db.get('marca')):
+                    continue
+                evid = d.get('trecho', '') if d.get('marca') == db.get('marca') else f"A: {d.get('marca')} — {d.get('trecho', '')} | B: {db.get('marca')} — {db.get('trecho', '')}"
+                exp.append({'text': k, 'passed': not (d.get('marca') == db.get('marca') == 'falha'), 'evidence': evid})
+            ok = sum(e['passed'] for e in exp)
+            json.dump({'expectations': exp, 'summary': {'passed': ok, 'failed': len(exp) - ok, 'total': len(exp), 'pass_rate': round(ok / len(exp), 2) if exp else 1}},
+                      open(os.path.join(run, 'grading.json'), 'w'), ensure_ascii=False, indent=1)
+        n_runs += 1
+    assert n_runs, f'nenhuma saída em {saida}'
+    print(n_runs, 'saídas em', ws, '(com notas)' if a and b else '(sem notas)')
+
+
 if __name__ == '__main__':
     a = sys.argv[2:]
     cs = a[a.index('--casos') + 1].split(',') if '--casos' in a else None
@@ -243,5 +370,8 @@ if __name__ == '__main__':
      'selecionar-b': lambda: selecionar_b(a[0]),
      'titulos': lambda: titulos(a[0]),
      'd40': lambda: d40(a[0], a[1], a[2], int(a[3]) if len(a) > 3 else None),
+     'd44': lambda: d44(a[0].split(','), a[1], a[2], int(a[3]) if len(a) > 3 else None),
      'consolidar-reps': lambda: consolidar_reps(a[0]),
+     'revisao': lambda: revisao(a[0], a[1]),
+     'regua': lambda: regua(a[0], a[1], a[2].split(',')),
      'concordancia': lambda: concordancia(a)}[sys.argv[1]]()

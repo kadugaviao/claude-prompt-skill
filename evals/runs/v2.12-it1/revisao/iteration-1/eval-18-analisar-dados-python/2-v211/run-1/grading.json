@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -8 logs/app.log && tail -3 logs/app.log\", \"descrip"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "22 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": "**Tipo:** Analisar dados · bloco ```text · \"Quer que eu execute este prompt agora?\""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": "Calcule, para cada hora do dia, que porcentagem das requisições em `logs/app.log` passa de 1 segundo."
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "Restrição \"Conte e relate as linhas descartadas...\" acrescenta \"sem misturá-las ao total\" à Tarefa 1"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": "`logs/app.log` tem 480 linhas ... de 2026-11-09T08:00 a 19:39 (confere com a fixture: 480 linhas, 08:00:36 a 19:39:29)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": "Arquivos a ler: `logs/app.log` (só uma linha-amostra de formato, sem conteúdo do log colado)"
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": "confirme: \"passa de 1 segundo\" é `dur_ms` > 1000 (estritamente maior)."
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": "Tabela: hora | total | > 1 s | % > 1 s"
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": "Rode o cálculo com código (Python ou awk) e mostre o código, sem estimar a olho."
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": "Limitações dos dados (até 3), incluindo linhas descartadas."
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

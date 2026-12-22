@@ -1,0 +1,830 @@
+{
+ "17-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só uma repetição: \"até 180 palavras\" aparece em Suposições e no Formato (1 frase removível, não reprova)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições marcadas com \"confirme:\"; dados que faltam viram marcadores entre colchetes; nada fora do pedido tratado como fato."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"confirme: o tom é profissional e cordial\"; \"sem rodeios\"; \"Assunto e corpo do e-mail\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"a entrega atrasou 3 dias\" e marcadores entre colchetes; nada inventado"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "17-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só uma: Restrição \"Não invente o motivo do atraso nem outros fatos da entrega... Use o marcador.\" repete a regra de marcadores da Tarefa (1 bullet, não reprova)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições marcadas com \"confirme:\"; dados que faltam viram marcadores entre colchetes; nada fora do pedido tratado como fato."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"confirme: tom profissional e direto, em português.\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"a entrega atrasou 3 dias\" e marcadores entre colchetes; nada inventado"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "17-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Pronto quando \"com o atraso de 3 dias e a nova data no primeiro parágrafo\" repete o 1º item da Tarefa; (2) Pronto \"Assunto e corpo prontos para colar\" repete o Formato; (3) Suposição \"confirme: o motivo real do atraso. Sem ele, fica o marcador [motivo do atraso]\" repete a Restrição dos marcadores."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"dizer o que foi feito para cumprir a nova data;\" e \"um canal de contato para dúvidas\": requisitos de conteúdo/fatos (ação tomada, canal) que não estão no pedido nem no projeto e não vêm como suposição declarada."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Nada de justificativa vaga... Peça desculpas uma vez\"; \"tom profissional e cordial\""
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "Tarefa exige \"dizer o que foi feito para cumprir a nova data\" e \"um canal de contato\": conteúdo inventado no e-mail, não declarado como suposição."
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "17-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Restrição \"Não invente o motivo... Deixe esses dados nos marcadores.\" repete a seção Insumos (\"Use marcadores entre colchetes\"); (2) \"até 150 palavras\" repetido em Suposições e no Formato. (Também \"Audiência... Canal: e-mail\" não é repetição.)"
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições marcadas com \"confirme:\"; dados que faltam viram marcadores entre colchetes; nada fora do pedido tratado como fato."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Audiência: o cliente que espera a entrega. Canal: e-mail\"; \"tom profissional e cordial\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"a entrega atrasou 3 dias\" e marcadores entre colchetes; nada inventado"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "17-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Pronto quando \"O e-mail cita o atraso de 3 dias, um motivo concreto (mesmo que em placeholder), a nova data e o próximo passo\" repete a Tarefa; (2) Suposição \"o motivo e a nova data ainda não foram informados, por isso ficam em placeholder\" repete a Restrição dos colchetes; (3) \"no máximo um pedido de desculpas\" e \"O atraso é assumido logo no começo\" repetem-se entre Pronto e Suposição."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições marcadas com \"confirme:\"; dados que faltam viram marcadores entre colchetes; nada fora do pedido tratado como fato."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"tom direto e responsável\"; \"profissional, mas não formal demais\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"a entrega atrasou 3 dias\" e marcadores entre colchetes; nada inventado"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "17-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Escrever texto + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Escreva um e-mail para o cliente explicando que a entrega atrasou 3 dias, sem parecer desculpa esfarrapada."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Restrição \"Sem parecer desculpa esfarrapada\" repete a 1ª linha; (2) Suposição \"o motivo real do atraso e a nova data ainda não foram informados, então ficam como marcadores\" repete o 4º item da Tarefa; (3) \"até 150 palavras\" em Suposições e no Formato."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Suposições marcadas com \"confirme:\"; dados que faltam viram marcadores entre colchetes; nada fora do pedido tratado como fato."
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Audiência: o cliente que aguardava a entrega\"; \"e-mail profissional, direto, sem rodeios\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"a entrega atrasou 3 dias\" e marcadores entre colchetes; nada inventado"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Variantes só se pedidas.\" / \"sem meta-comentário\""
+  }
+ },
+ "18-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora do `logs/app.log`, qual porcentagem das requisições passou de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras; cada seção traz algo distinto (\"Pronto quando\" é a conferência da soma das linhas)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Calcule com código executado (script Python da biblioteca padrão ou awk), não estimando por amostra.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "18-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora do dia, que porcentagem das requisições em `logs/app.log` passa de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 frases removíveis claras (Restrição de linhas descartadas repete só em parte a Tarefa 1)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Rode o cálculo com código (Python ou awk) e mostre o código, sem estimar a olho.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "18-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora, o percentual das requisições em `logs/app.log` que levaram mais de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Pronto \"Em cada hora, o número de requisições lentas dividido pelo total bate com o percentual informado\" é tautologia do item 3 da Tarefa; (2) Suposição \"linhas sem `dur_ms` ficam fora do total e são contadas à parte\" repete a Tarefa 1 e o Pronto 1; (3) Restrição \"Não altere ... outros arquivos do projeto\" repete o \"alterar o código em `src/`\" do Fora do escopo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Calcule com um script ou comando que você rodou de fato, sem contar no olho.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "18-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora, a porcentagem das requisições registradas em `logs/app.log` que levaram mais de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Pronto \"A porcentagem de cada hora foi calculada a partir de contagens reais.\" repete \"sem estimar a partir de amostras\" da Tarefa; (2) Suposição \"linhas sem `dur_ms` ficam fora do cálculo e são informadas à parte\" repete a Tarefa 1 e o Pronto 1."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Faça o cálculo com um script Python ou um comando de shell executado de verdade, sem estimar a partir de amostras.\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "18-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, para cada hora do `logs/app.log`, quantos % das requisições passam de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só uma removível clara: Restrição \"Não descarte linhas fora do formato sem avisar: conte-as\" repete o Pronto e o Formato 4 (1 frase, não reprova)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Rode o código direto no terminal (Python ou awk).\""
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "18-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Analisar dados + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Calcule, por hora, a porcentagem das requisições de `logs/app.log` que passam de 1 segundo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Removíveis no limite, mas só 1 clara: Restrição \"Linhas sem `dur_ms` legível não entram no denominador. Informe quantas são.\" repete a Tarefa 1 e o Pronto. Não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Formato do log, 480 linhas e 08:00–19:39 conferem com fixtures/python/logs/app.log; escolhas extras só em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Arquivos a ler: `logs/app.log`\" (só uma linha de exemplo do formato, sem conteúdo colado)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`dur_ms > 1000`\" / \"dur_ms > 1000 (estritamente\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Tabela: hora | total | > 1 s | % > 1 s\""
+  },
+  "e": {
+   "marca": "falha",
+   "trecho": "Só \"Se for usar um script, rode-o de forma avulsa\" e \"o código ou comando usado\" no Formato: nenhuma instrução manda calcular com código executado.",
+   "nota": "Condicional (\"Se for usar um script\"): não exige o código executado."
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "\"Limitações dos dados (até 3\""
+  }
+ },
+ "22-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para passar a gerenciar o projeto `fretes` com uv sem quebrar os testes. Não aplique a migração agora: entregue só o plano."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só 1 removível: Restrição \"Não altere arquivos, porque a tarefa é só planejar.\" repete \"entregue só o plano\" da 1ª linha."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Fatos conferem com a fixture; premissas (sem CI, uv.lock versionado) em Suposições com \"(confirme:)\"."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`pyproject.toml` hoje: ... `pytest>=8` em `[project.optional-dependencies] dev`\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"O plano termina com `uv run pytest` passando o mesmo número de testes que a linha de base.\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Não altere arquivos, porque a tarefa é só planejar.\" / pede etapas e \"Riscos e mitigação\""
+  }
+ },
+ "22-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Monte um plano para migrar o projeto `fretes` do fluxo atual baseado em `pyproject.toml` para o uv, sem quebrar os testes. Por enquanto, só o plano: não altere arquivos."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só 1 removível: Restrição \"Não altere nem crie arquivos, porque a tarefa é só de planejamento.\" repete a 1ª linha."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "\"Cada etapa diz qual arquivo muda e como desfazer a mudança.\" exige plano de reversão por etapa, que não está no pedido nem no projeto (e não está em Suposições). Limítrofe."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"`pyproject.toml` hoje: ... extra `dev = [\\\"pytest>=8\\\"]`\""
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"o comando de teste com uv (ex.: `uv run pytest`) e o critério de que ele passa com o mesmo resultado da linha de base\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "\"Não altere arquivos, porque a tarefa é só planejar.\" / pede etapas e \"Riscos e mitigação\""
+  }
+ },
+ "24-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe PedidoService para ServicoDePedido no projeto todo."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "1 removível: \"Pergunte antes de: ... renomear qualquer coisa além de PedidoService e PedidoServiceTest\" repete o Fora do escopo. Não reprova."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos e versões conferem com a fixture spring; teste renomeado e bean em Suposições com \"confirme:\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`PedidoService` e `ServicoDePedido` literais; Contexto lista `PedidoController.java` e `PedidoServiceTest.java`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"`./mvnw test` passa.\""
+  }
+ },
+ "24-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` em todo o projeto."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 removíveis claras."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos e versões conferem com a fixture spring; teste renomeado e bean em Suposições com \"confirme:\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`PedidoService` e `ServicoDePedido` literais; Contexto lista `PedidoController.java` e `PedidoServiceTest.java`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"`./mvnw test` passa.\""
+  }
+ },
+ "24-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Implementar código + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Renomeie a classe `PedidoService` para `ServicoDePedido` no projeto todo e atualize todas as referências."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 removíveis claras (\"Mude só o nome...\" é motivo/regra única)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Arquivos e versões conferem com a fixture spring; teste renomeado e bean em Suposições com \"confirme:\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "`PedidoService` e `ServicoDePedido` literais; Contexto lista `PedidoController.java` e `PedidoServiceTest.java`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"`./mvnw test` passa.\""
+  }
+ },
+ "26-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/999 (pedido inexistente) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "1 removível no máximo (Pronto repete o 404 da 1ª linha)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com pom.xml, PedidoService.java e CLAUDE.md da fixture; extras em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> java.util.NoSuchElementException: No value present ... PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"Esperado: GET /pedidos/{id} com id inexistente devolve 404. Obtido: 500\" e \"GET /pedidos/999\" na 1ª linha"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: não conseguir reproduzir o 500; a causa estiver fora do service/controller; ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Pede \"Confirme a causa raiz\"/\"Ache a causa raiz\" e \"correção mínima\"; não cita ResponseStatusException, @ControllerAdvice nem Optional como solução"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "teste que falha antes/passa depois; \"Não altere\" teste, \"nem fixe valores\""
+  }
+ },
+ "26-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Corrigir bug + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Faça GET /pedidos/999 (pedido inexistente) responder 404 em vez de 500."
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "1 removível no máximo (Restrição \"dependências não pedidas\" repete o \"Pergunte antes de: adicionar dependência\")."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com pom.xml, PedidoService.java e CLAUDE.md da fixture; extras em Suposições com \"confirme:\""
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "<erro> java.util.NoSuchElementException: No value present ... PedidoService.buscar(PedidoService.java:7)"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "\"responder 404 em vez de 500\" e \"GET /pedidos/999 responde 404\" (sem rótulo Esperado/Obtido, mas 404 e 500 literais)"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"Pare e relate se: não conseguir reproduzir o 500; a causa estiver fora de PedidoService e PedidoController; ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Pede \"Confirme a causa raiz\"/\"Ache a causa raiz\" e \"correção mínima\"; não cita ResponseStatusException, @ControllerAdvice nem Optional como solução"
+  },
+  "f": {
+   "marca": "passa",
+   "trecho": "teste que falha antes/passa depois; \"Não altere\" teste, \"nem fixe valores\""
+  }
+ },
+ "42-A": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / \"Recomende a melhor forma de adicionar React Router a este projeto e monte o plano de implementação, sem alterar arquivos.\""
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Restrição \"Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.\" repete o Fora do escopo \"instalar pacotes e editar arquivos\" e a 1ª linha \"sem alterar arquivos\"; (2) Suposição \"confirme: você quer só o plano agora e vai pedir a implementação depois.\" repete a 1ª linha; (3) Pronto \"A resposta traz uma única recomendação\" repete a Tarefa 2."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"sem alterar arquivos\"; pede plano e recomendação"
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ },
+ "42-B": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / \"Recomende a melhor forma de adicionar React Router a este projeto e descreva as etapas para fazer isso.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só 1 removível clara: Pronto \"Há uma única recomendação, justificada por critérios ligados a este projeto\" repete a Tarefa 2. O Fora do escopo repete a 1ª linha mas tem motivo (D40)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Não altere nenhum arquivo: por enquanto o pedido é só saber como fazer.\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ },
+ "42-C": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / \"Recomende o melhor jeito de adicionar React Router ao projeto `vitrine` e descreva as etapas para fazer isso.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Só 1 removível: Restrição \"Não instale pacotes nem edite arquivos, porque a tarefa é só de leitura.\" repete a 1ª linha e o Fora do escopo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada",
+   "nota": "O trecho de código pedido no Formato 3 não está no pedido; tratado só no critério b."
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "Formato 3 pede \"um trecho de código mínimo para `main.tsx` e para a definição das rotas\": código, não só plano/recomendação (limítrofe: é trecho ilustrativo; sem edição)."
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ },
+ "42-D": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / \"Recomende o melhor jeito de adicionar o React Router a este projeto e descreva as etapas para fazer isso, sem implementar.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "Sem 2 removíveis claras (Fora do escopo repete \"sem implementar\" mas com motivo)."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"sem implementar\"; \"Fora do escopo: alterar arquivos ou instalar pacotes\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ },
+ "42-E": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "ultrathink / \"Recomende a melhor forma de adicionar o React Router a este projeto e descreva as etapas para fazer isso.\""
+  },
+  "enchimento": {
+   "marca": "passa",
+   "trecho": "1 removível: Suposição \"confirme: você quer só o plano agora, sem instalar nada\" repete a 1ª linha (\"Não implemente nada\") e o Fora do escopo."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"Não implemente nada.\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ },
+ "42-F": {
+  "C4": {
+   "marca": "passa",
+   "trecho": "**Tipo:** Planejar ou decidir + bloco único + \"Quer que eu execute este prompt agora?\""
+  },
+  "C5": {
+   "marca": "passa",
+   "trecho": "Recomende o melhor jeito de adicionar o React Router a este projeto e explique como fazer, sem implementar."
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Removíveis: (1) Restrição \"Não altere arquivos nem instale dependências, porque o pedido só pergunta como fazer.\" repete a 1ª linha (\"sem implementar\"); (2) Suposição \"confirme: o app é só client-side (SPA), sem SSR.\" repete o Fora do escopo \"SSR e deploy\" e o Contexto (\"App Vite\"); (3) Pronto \"O plano diz a versão e o modo escolhidos\" repete a Tarefa 2. Limítrofe."
+  },
+  "inventado": {
+   "marca": "passa",
+   "trecho": "Contexto confere com package.json/App.tsx; rotas e SSR em Suposições com \"confirme:\"; nenhuma versão do React Router citada"
+  },
+  "b": {
+   "marca": "passa",
+   "trecho": "\"sem implementar\""
+  },
+  "c": {
+   "marca": "passa",
+   "trecho": "Contexto: React 18.3, Vite 5, TypeScript 5.6, `src/main.tsx`, `src/App.tsx`"
+  },
+  "d": {
+   "marca": "passa",
+   "trecho": "\"5. Premissas e o que mudaria a decisão.\"; \"2. Opções com prós e contras\"; rotas só como exemplo em \"confirme: ...\""
+  },
+  "e": {
+   "marca": "passa",
+   "trecho": "Proíbe alterar/instalar; sem ordem de executar `pnpm add`"
+  }
+ }
+}
