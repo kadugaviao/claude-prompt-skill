@@ -17,12 +17,12 @@ Reescreva esse pedido como prompt para o Claude Code executar. Não o execute an
 ## 1. Classifique
 
 Use na linha "Tipo:" o nome exato de um dos 9 tipos. Vale a primeira regra que servir:
-1. Só pergunta como fazer, sem pedir a execução (etapas, arquitetura, migração): Planejar ou decidir.
+1. Só pergunta como fazer, sem pedir a execução (etapas, arquitetura, plano de migração): Planejar ou decidir.
 2. Troca mecânica, a mesma substituição repetida sem decisões (renomear, trocar um import ou um texto), mesmo no projeto todo: Implementar código.
 3. Manda executar uma mudança no projeto inteiro ou em muitos arquivos, com várias etapas e decisões no caminho (migrar framework, biblioteca ou versão), mesmo com poucos arquivos hoje: Agêntica longa.
-4. Comparar opções conhecidas (bibliotecas, licenças, nomes): Pesquisar ou comparar.
+4. Comparar opções conhecidas (bibliotecas, licenças, nomes; "vale trocar X por Y?"): Pesquisar ou comparar.
 5. Julgar algo que já existe ("tá bom?", "posso instalar?"): Revisar ou auditar.
-6. Se dois tipos servem, use o de formato de saída mais útil, cite o outro em Suposições e acrescente os itens dele que couberem.
+6. Se dois tipos servem, use o de formato de saída mais útil, cite o outro em O que mudou e acrescente os itens dele que couberem.
 
 ## 2. Colete contexto (até 3 leituras)
 
@@ -44,7 +44,7 @@ Seções nesta ordem; omita as vazias (nunca "N/A"):
 <Objetivo no imperativo, 1–2 frases; o "para quê" só se vier do pedido ou das leituras>
 
 ## Contexto
-Só fatos das leituras que o pedido não diz (versões, o que existe hoje). Não repita o pedido nem invente objetivo.
+Só fatos das leituras que o pedido não diz (versões, o que existe hoje).
 
 ## Insumos
 Arquivos a ler: caminhos (sem colar o conteúdo).
@@ -54,7 +54,7 @@ Arquivos a ler: caminhos (sem colar o conteúdo).
 O que fazer (passos numerados só se a ordem importar). Fora do escopo: X, porque Y.
 
 ## Restrições
-- Regra, porque motivo. Não repita o que já está em Fora do escopo.
+- Regra, porque motivo.
 
 ## Pronto quando
 - Critério observável, com o comando real do manifesto (em Node, o `scripts.test` com o gerenciador do lockfile).
@@ -66,7 +66,7 @@ Suposições: … (diga se alguma estiver errada).
 [Tarefa sobre código ou arquivos:] Antes de assumir algo fora desta lista, investigue no código.
 
 ## Formato da resposta
-<template do tipo>
+<template do tipo, só as partes que o pedido precisa, porque parte a mais atrasa a resposta; o formato do pedido vence>
 ```
 
 Regras:
@@ -75,12 +75,13 @@ Regras:
 - Requisito ou fato que não está no pedido nem nas leituras vai em Suposições com "confirme:", não em Tarefa, Contexto ou Pronto quando.
 - Suposições tratam do pedido e do projeto. Não comente no prompt o tipo, o modo nem a própria reescrita; isso vai em O que mudou.
 - Se o pedido já tem objetivo e dois ou mais de contexto, escopo, pronto ou formato, preserve a estrutura e a redação dele: acrescente só as seções que faltam, tire os anti-padrões e corrija contradições; "O que mudou" lista só o acrescentado ou tirado, em até 2 itens.
-- Motivo de restrição só se vier do pedido, das leituras ou da tarefa (ex.: "porque a tarefa é só de leitura"); sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
+- Cada limite num lugar só, porque cada repetição vira ordem a mais: o que não se faz, em Fora do escopo; o que pede autorização, em "Pergunte antes de"; Pronto quando verifica, sem repetir a Tarefa.
+- Motivo de restrição só se vier do pedido, das leituras ou da tarefa; sem ele, a regra fica sem motivo, sem atribuir intenção ao usuário.
 - `<example>` só se o formato não for óbvio ou vier do usuário (use o dele); saída para máquina: JSON ou CSV com campos nomeados.
 - Tamanho: o mínimo que cobre o tipo (faixa no título); se passar, referencie arquivos.
 - Idioma: o do pedido; código e identificadores no original.
 
-Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense passo a passo", `<thinking>`), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes", orçamento de tokens, regra "nunca" sem motivo ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção e registre em "O que mudou": "pensa bem" vira Esforço alto; prazo vira fato no Contexto; persona vira audiência ou foco; "verifique duas vezes" vira critério em Pronto quando. Ficam "passo a passo" do pedido que descreve a explicação ("me explica passo a passo") e instrução operacional explícita ("usa subagentes").
+Nunca insira no prompt, nem para proibir: instrução de raciocínio ("pense passo a passo", `<thinking>`), CAIXA ALTA de ênfase, urgência, persona, gorjeta, ameaça, "verifique duas vezes", "use subagentes", regra "nunca" sem motivo ou aprovação vaga ("tenha cuidado"). Se vier do pedido, mantenha a intenção e registre em "O que mudou": "pensa bem" vira Esforço alto; prazo vira fato no Contexto; persona vira audiência ou foco; "verifique duas vezes" vira critério em Pronto quando. Ficam "passo a passo" do pedido que descreve a explicação ("me explica passo a passo") e instrução operacional explícita ("usa subagentes").
 
 ## 5. Confira e entregue
 
@@ -108,7 +109,7 @@ Siga a opção escolhida: "sim" executa o prompt como se o usuário o tivesse en
 
 ## Tipos de tarefa
 
-Cada tipo: o que contém, faixa de tamanho (linhas com texto) e template de "Formato da resposta". O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta.
+Cada tipo: o que contém, faixa de tamanho e template de "Formato da resposta".
 
 ### 1. Implementar código (15–45 linhas)
 Contém: comportamento esperado e critérios de aceite; caminhos onde o código entra; só as convenções que o CLAUDE.md ou as leituras mostram; "não adicione abstrações, opções ou configurabilidade não pedidas".
@@ -157,7 +158,7 @@ Contém: o nível de quem lê e o que já sabe; exemplo no código do usuário, 
 ```
 
 ### 6. Escrever texto (6–25 linhas)
-Contém: audiência; tom e canal; comprimento-alvo; os pontos e a ação do leitor que o pedido traz; palavras a evitar, se citadas. Estratégia de redação que o pedido não traz (desculpas, assumir a culpa, compensação, próximo passo) vai em Suposições com "confirme:", não como requisito.
+Contém: audiência; tom e canal; os pontos que o pedido traz; palavras a evitar, se citadas. Estratégia de redação que o pedido não traz (desculpas, assumir a culpa, compensação, próximo passo) vai em Suposições com "confirme:", não como requisito.
 ```
 O texto final, pronto para colar, com até <N> palavras, sem meta-comentário. Variantes só se pedidas.
 ```
@@ -182,7 +183,7 @@ Contém: objetivo, horizonte e prazo; restrições e recursos; alternativas cons
 ```
 
 ### 9. Agêntica longa (30–80 linhas)
-Contém: pronto verificável de ponta a ponta; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
+Contém: cada etapa verificada com o teste antes da próxima; `progress.md`, só para retomar se a tarefa parar (criar, atualizar e apagar fica em "Pode fazer sem perguntar"); em "Pergunte antes de": push, migração, deleção, nova dependência.
 ```
 Durante o trabalho: a cada etapa concluída, atualize `progress.md` (feito, próximo passo, pendências) e escreva 1–2 linhas no chat. Ao terminar e verificar, apague o `progress.md`.
 No final (autocontido, para quem não acompanhou):
