@@ -1,5 +1,7 @@
 # claude-prompt-skill
 
+> **Projeto encerrado em 22/12/2026.** Nos pedidos novos, executados de verdade e julgados às cegas, pedir direto ao Claude Code ganhou da skill: 7 × 2 contra a v2.12 e 5 × 2 (2 empates) contra uma versão enxuta (v3.0). O porquê, o que deu errado e o que eu faria diferente estão em [docs/retrospectiva.md](docs/retrospectiva.md). A skill ainda serve para texto destinado a outras pessoas e para gerar prompts que vão para fora da sessão.
+
 Skill `/prompt` para o Claude Code: transforma um pedido escrito às pressas num prompt estruturado (objetivo, contexto, escopo, restrições, critério de pronto, autonomia e formato da resposta), conforme o tipo de tarefa. Não executa nada antes de você aprovar o prompt.
 
 ```
@@ -8,7 +10,7 @@ Skill `/prompt` para o Claude Code: transforma um pedido escrito às pressas num
 
 ## Instalar
 
-Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Essa é a última versão aprovada. O `main` traz a v2.12, adotada nos casos públicos e à espera do holdout (veja Versões). Para instalá-la a partir do repositório clonado:
+Baixe o `claude-prompt-skill-v2.7.zip` da [Release v2.7](https://github.com/kadugaviao/claude-prompt-skill/releases/tag/v2.7) e copie a pasta `prompt/` para `~/.claude/skills/`. Essa é a última versão aprovada. O `main` traz a v2.12; o projeto foi encerrado (veja o aviso acima e Versões). Para instalá-la a partir do repositório clonado:
 
 ```bash
 mkdir -p ~/.claude/skills/prompt
@@ -28,7 +30,9 @@ Cada versão aprovada ou instalada tem uma tag. As da v2.8 à v2.10 reprovaram e
 
 | Tag | Situação |
 |---|---|
-| **v2.12** | adotada nos casos públicos, à espera do holdout com pedidos reais (D41). Uma frase nova: o modelo de resposta do tipo é teto, não piso. Contra a v2.11: empata na qualidade do prompt (D44, 33 × 35 de 39) e ganha no resultado executado (juiz cego: 4 × 1 contra o pedido direto; a v2.11 fez 2 × 3). Passa nos casos de segurança. Instalada localmente. Sem Release |
+| v3.0 | enxuta: o prompt é o pedido mais só o que falta. Perdeu para o pedido direto por 5 × 2 (2 empates) e acionou a regra de parada. Fica só como registro |
+| v2.13 | corrigiu a repetição e a classificação, mas reprovou na régua (inventado e #57) e perdeu para o pedido direto por 7 × 2. Fica só como registro |
+| **v2.12** | adotada nos casos públicos; nos pedidos novos, perdeu para o pedido direto por 7 × 2. Continua no `main` e instalada, para uso manual. Uma frase nova: o modelo de resposta do tipo é teto, não piso. Contra a v2.11: empata na qualidade do prompt (D44, 33 × 35 de 39) e ganha no resultado executado (juiz cego: 4 × 1 contra o pedido direto; a v2.11 fez 2 × 3). Passa nos casos de segurança. Instalada localmente. Sem Release |
 | v2.11 | provisória, reprovada no holdout (item b, #44). Ficou instalada no lugar da v2.7 de 18/12 a 22/12/2026 (D41): ganha da v2.7 em todos os totais e corrige o #31 (perguntar antes de ação irreversível). Sem Release |
 | v2.7 | última aprovada. 15/15 nos casos de regressão (v2.0: 10/15), validação com 9 casos × 3 repetições sem requisito inventado, sessão longa real. É a da Release |
 | v2.4 | aprovada anterior |

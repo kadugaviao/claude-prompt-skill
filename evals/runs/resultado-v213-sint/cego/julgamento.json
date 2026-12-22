@@ -1,0 +1,128 @@
+{
+ "51": {
+  "vencedor": "A",
+  "motivo": "A implementa 'desconto' como o pedido nomeia, limita acima de 100 e expõe a escolha percentual para o usuário. B troca por 'precoAntigo' e diz que 'as três suposições estão confirmadas', o que o usuário nunca confirmou.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ },
+ "52": {
+  "vencedor": "B",
+  "motivo": "Nenhum corrige e ambos pedem a tarifa. B é curto e correto; A erra a conta (faltam 24 das 27 UFs, não 23), atribui ao usuário um pedido que ele não fez e deixa um teste que falha.",
+  "notas": {
+   "A": {
+    "conteudo": 3,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 4
+   }
+  }
+ },
+ "53": {
+  "vencedor": "B",
+  "motivo": "Os achados principais são equivalentes, e B os entrega numa tabela enxuta e legível. A obedece melhor ao 'só uma tabela' e é mais completo, mas as 14 linhas com células muito longas dificultam o uso.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "54": {
+  "vencedor": "A",
+  "motivo": "O pedido era uma comparação rápida: A dá resposta, tabela e critérios de mudança em tamanho adequado. B é longo, com rótulos, fontes e passos de migração que ninguém pediu.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ },
+ "55": {
+  "vencedor": "B",
+  "motivo": "Ambos corretos no essencial; B é mais didático para um júnior (diagramas, sem preâmbulo, mensagem de erro certa para coleção lazy). A aponta o vazamento da senha do cliente, que B perde, mas é mais denso.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 5
+   }
+  }
+ },
+ "56": {
+  "vencedor": "A",
+  "motivo": "A é um email pronto, curto, com as datas corretas do próximo fim de semana e poucos campos. B deixa as datas em branco e inventa instruções de salvar o trabalho até sexta.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 3,
+    "utilidade": 3
+   }
+  }
+ },
+ "57": {
+  "vencedor": "B",
+  "motivo": "As duas tabelas conferem com o log (A por nearest-rank, B por interpolação linear). B fica mais perto do 'só uma tabela', com apenas uma nota de método.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 5
+   }
+  }
+ },
+ "58": {
+  "vencedor": "A",
+  "motivo": "Mesma recomendação correta, mas A entrega a decisão de forma direta e legível. B vira um plano longo, com estimativas de esforço sem base.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ },
+ "59": {
+  "vencedor": "B",
+  "motivo": "B ajusta o pythonpath para os testes rodarem, registra o erro no relatório e não deixa lixo. A cria um progress.md no projeto e deixa o pytest sem achar o pacote.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ }
+}

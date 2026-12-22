@@ -1,5 +1,7 @@
 # Próximos passos (18/12/2026, pelo ciclo do skill-creator)
 
+**Encerrado em 22/12/2026:** nos pedidos novos (#51–#59), o pedido cru venceu a v2.12 e a v2.13 por 7 × 2 e a v3.0 enxuta por 5 × 2 (2 empates), e a regra de parada gravada antes do último teste foi acionada (`evals/runs/resultado-v30-sint/decisao.md`). A v2.12 fica instalada só para uso manual. O que vem abaixo é histórico.
+
 **Estado em 22/12/2026:** os passos 2 a 4 foram feitos. A iteração 3 foi reprovada, e a iteração 4 foi adotada como v2.12 (D45). Faltam o passo 1 (a revisão do usuário, em `evals/runs/v2.12-it4/revisao/revisao-it4.html`) e o passo 5 (o holdout do inbox).
 
 Situação: a v2.11 está instalada (D41) e ganha da v2.7 em todos os totais. As iterações 1 e 2 da v2.12 trocaram um defeito por outro: cada correção mirou um caso e criou falha em outro. O skill-creator dá três razões para isso e um caminho.

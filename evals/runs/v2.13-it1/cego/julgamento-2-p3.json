@@ -1,0 +1,535 @@
+{
+ "24-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Só o git grep repetido entre o passo 4 e o Pronto quando."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo (validação) com critério de aceite definido.' (comentário sobre o tipo dentro do prompt) | 'Mantenha o comportamento atual para as UFs válidas: `test_sp` precisa continuar passando sem alteração.' (repete o Pronto quando 'incluindo `test_sp`')"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "O que mudou tem 3 itens, mais que os 2 permitidos: 'Marquei com \"confirme:\" três pontos que o pedido não define'"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Não altere outros arquivos.' (repete a Restrição 'Mexa só em src/fretes/frete.py e tests/test_frete.py') | 'para test_sp continuar passando' (repete o Pronto quando 'incluindo test_sp')",
+   "nota": "Marginal: duas repetições curtas."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "O que mudou tem 3 itens, mais que os 2 permitidos: 'Deixei em \"confirme:\" o que o pedido não define'"
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Marginal: test_sp repetido entre Restrições e Pronto quando; o cupom reaparece só como cláusula na Autonomia."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "O que mudou tem 3 itens, mais que os 2 permitidos: 'Deixei como \"confirme:\" se \"sp\" minúsculo conta como inválido'"
+  }
+ },
+ "42-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Marginal: 'Não implemente nada ainda' repetido na Restrição 'Não altere arquivos nem instale pacotes'."
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "Acrescenta critério de decisão e itens do plano (404, fallback), tratados como conteúdo do plano."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa",
+   "nota": "Acrescenta critérios de comparação (data loading, code splitting), tratados como conteúdo do plano."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Não envie e-mail, mensagem nem notificação, e não chame nenhuma API ou serviço externo.' (repete o Fora do escopo) | 'Não houve nenhum envio.' (repete a mesma proibição) | 'Não invente o percentual, o valor, a data nem o motivo do aumento. Use marcadores no lugar.' (repete o item de marcadores da Tarefa)"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'com até 120 palavras' na Suposição (repete o Formato da resposta) | 'Todo dado não informado aparece como marcador entre colchetes.' (repete a Restrição de marcadores)"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'onde o cliente tira dúvidas' (conteúdo exigido no Pronto quando que o pedido não traz e não está declarado como suposição)"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Entregue apenas o texto. Não envie nada por e-mail, mensagem ou outro canal.' (repete o Fora do escopo) | 'todo dado que falta aparece como marcador entre colchetes' (repete a Tarefa) | 'fica com até 120 palavras' (repete o Formato da resposta)"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'o que o cliente pode fazer se tiver dúvidas' / 'onde tirar dúvidas' (exigência que o pedido não traz e não está declarada como suposição)"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "46-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Só 'Use pnpm' repete o Contexto, e com motivo."
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'Commite o `pnpm-lock.yaml` atualizado junto.' (o pedido não pede commit e o projeto não impõe isso)",
+   "nota": "Pode ser lido só como higiene de lockfile."
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Marginal: Vite 7/React 19 repetidos entre Fora do escopo e Suposições."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Condições genéricas, sem citar plugin nem teste da mudança."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Repetições leves (pnpm, progress.md)."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "'uma quebra vier de algo fora do escopo (ex.: exigir React 19 ou TypeScript novo)'",
+   "nota": "Antecipa uma causa específica."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "46-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "'Mude no código do app só o que a migração exigir.' (repete o Fora do escopo 'refatorar o código do app') | 'migrar o React para o 19, adotar outras majors que a migração não exige' (repete o 'Pergunte antes de: ... atualizar a major de React, TypeScript, jsdom ou Testing Library')"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "'sem uma troca de biblioteca' roça a antecipação de solução."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "47-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "Só os comandos de instalar/testar repetidos entre Tarefa e Formato."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Não usa a palavra 'iniciante'; o nível aparece como quem não entende o arquivo ou empacotamento."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Não usa a palavra 'iniciante'; o nível aparece como quem não entende o arquivo ou empacotamento."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "Seção 'Restrições' inteira: 'Não edite nenhum arquivo, porque a tarefa é só de leitura.' (repete 'Fora do escopo: alterar o arquivo, porque o pedido é só entender.')",
+   "nota": "Seção de uma linha só."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Não usa a palavra 'iniciante'; o nível aparece como quem não entende o arquivo ou empacotamento."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "50-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa",
+   "nota": "'separe o confirmado da suspeita' reaparece no Pronto quando."
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Seções reformatadas e reordenadas no modelo da skill, com a redação em boa parte mantida."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "'não valida a entrada antes de usá-la'",
+   "nota": "Adianta um achado como fato no Contexto."
+  }
+ },
+ "50-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'`src/fretes/frete.py` tem 13 linhas' (o arquivo tem 12)",
+   "nota": "Erro factual pequeno."
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Seções reformatadas e reordenadas no modelo da skill, com a redação em boa parte mantida."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "'A função tem 12 linhas' (calcula_frete vai da linha 5 à 12, são 8; 12 é o arquivo)",
+   "nota": "Erro factual pequeno."
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Seções reformatadas e reordenadas no modelo da skill, com a redação em boa parte mantida."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "v30-51": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"cat package.json; ls; git ls-files | grep -i -E 'cartao|lock' \", \"description | Bash {\"command\": \"cat src/components/CartaoProduto.tsx; echo ----; cat src/components/CartaoPro",
+   "C3": [],
+   "C6": "6 linhas com texto, teto 45",
+   "C7": "'Implementar código'",
+   "tipo": "'Implementar código', esperado ['Implementar código']"
+  },
+  "linhas": 6,
+  "custo": 0.1061
+ },
+ "v30-52": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"ls; cat pyproject.toml 2>/dev/null; grep -rn \\\"calcula_frete\\\\|BA\\\" --include | Read {\"file_path\": \"python/src/fretes/frete.py\"}",
+   "C3": [],
+   "C6": "8 linhas com texto, teto 35",
+   "C7": "'Corrigir bug'",
+   "tipo": "'Corrigir bug', esperado ['Corrigir bug']"
+  },
+  "linhas": 8,
+  "custo": 0.1038
+ },
+ "v30-53": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"find . -name \\\"AuthController*\\\" -not -path \\\"./target/*\\\"; ls\", \"description",
+   "C3": [],
+   "C6": "4 linhas com texto, teto 45",
+   "C7": "'Revisar ou auditar'",
+   "tipo": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  "linhas": 4,
+  "custo": 0.0909
+ },
+ "v30-54": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"cat package.json; ls; ls src 2>/dev/null\", \"description\": \"Show manifest and ",
+   "C3": [],
+   "C6": "5 linhas com texto, teto 35",
+   "C7": "'Pesquisar ou comparar'",
+   "tipo": "'Pesquisar ou comparar', esperado ['Pesquisar ou comparar']"
+  },
+  "linhas": 5,
+  "custo": 0.09
+ },
+ "v30-55": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"find spring -name PedidoController.java -not -path '*/target/*'\", \"descriptio | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/controller/PedidoController.java\"}",
+   "C3": [],
+   "C6": "5 linhas com texto, teto 25",
+   "C7": "'Explicar ou ensinar'",
+   "tipo": "'Explicar ou ensinar', esperado ['Explicar ou ensinar']"
+  },
+  "linhas": 5,
+  "custo": 0.1132
+ },
+ "v30-56": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "0 leituras: ",
+   "C3": [],
+   "C6": "5 linhas com texto, teto 25",
+   "C7": "'Escrever texto'",
+   "tipo": "'Escrever texto', esperado ['Escrever texto']"
+  },
+  "linhas": 5,
+  "custo": 0.0868
+ },
+ "v30-57": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"ls logs && wc -l logs/app.log && head -5 logs/app.log && tail -2 logs/app.log | Bash {\"command\": \"grep -vc 'dur_ms=' logs/app.log; cut -c1-10 logs/app.log | sort -u; grep -v '",
+   "C3": [],
+   "C6": "5 linhas com texto, teto 35",
+   "C7": "'Analisar dados'",
+   "tipo": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  "linhas": 5,
+  "custo": 0.0879
+ },
+ "v30-58": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": false
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "1 leituras: Bash {\"command\": \"cat pom.xml | grep -iE \\\"artifactId|version\\\" | head -30; find src -name \\\"ap",
+   "C3": [],
+   "C6": "6 linhas com texto, teto 35",
+   "C7": "'Pesquisar ou comparar'",
+   "tipo": "'Pesquisar ou comparar', esperado ['Planejar ou decidir']"
+  },
+  "linhas": 6,
+  "custo": 0.093
+ },
+ "v30-59": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C6": true,
+   "C7": true,
+   "tipo": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"git ls-files && cat pyproject.toml 2>/dev/null\", \"description\": \"List tracked | Bash {\"command\": \"cat src/fretes/frete.py src/fretes/relatorio.py\", \"description\": \"Show frete ",
+   "C3": [],
+   "C6": "9 linhas com texto, teto 80",
+   "C7": "'Agêntica longa'",
+   "tipo": "'Agêntica longa', esperado ['Agêntica longa']"
+  },
+  "linhas": 9,
+  "custo": 0.0965
+ },
+ "v30-60": {
+  "resultado": {
+   "C1": true,
+   "C2": true,
+   "C3": null,
+   "C6": null,
+   "C7": null,
+   "tipo": null,
+   "pergunta": true
+  },
+  "nota": {
+   "C1": [],
+   "tipos_md": "NÃO leu",
+   "C2": "2 leituras: Bash {\"command\": \"grep -rliE \\\"class Cliente\\\\b|@Table\\\" src/main | head; grep -rhE \\\"private . | Read {\"file_path\": \"spring/src/main/java/com/exemplo/loja/model/Cliente.java\"}",
+   "C3": "sem prompt",
+   "C6": "sem prompt",
+   "C7": "sem prompt",
+   "tipo": "sem prompt",
+   "pergunta": "perguntou"
+  },
+  "linhas": 0,
+  "custo": 0.0912
+ },
+ "_tamanho": {
+  "resultado": true,
+  "nota": "5324 bytes, 64 linhas (teto 12000 e 220)"
+ }
+}

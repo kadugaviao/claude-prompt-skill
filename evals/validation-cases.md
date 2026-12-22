@@ -535,3 +535,32 @@ Régua:
 2. **Teste de resultado**: os prompts gerados no r1 para #16, #18, #26, #44 e #50 são executados como em runs/resultado-v211, com as mesmas permissões, e o comparador cego os põe contra os mesmos resultados crus (reaproveitados). A v2.11 fez 2 de 5.
 
 Adotar a v2.12 se: a D44 adota, ou a D44 passa nos itens a–d e o teste de resultado dá 3 ou mais de 5 para a skill. Se não, a v2.11 fica como final.
+
+## v2.13, iteração 1 (escrita em 22/12/2026, antes de rodar)
+
+Parte da v2.12. As causas saíram da leitura do código (runs/sintetico-v212/decisao.md e a análise de 22/12). A causa comum: o que a skill dá como exemplo ou lista vira conteúdo do prompt.
+1. **Enchimento:** entra a regra "Cada limite num lugar só, porque cada repetição vira ordem a mais: o que não se faz, em Fora do escopo; o que pede autorização, em "Pergunte antes de"; Pronto quando verifica, sem repetir a Tarefa." Sai o exemplo "porque a tarefa é só de leitura", que virava restrição. A regra 6 passa a mandar o tipo alternativo para "O que mudou", porque mandá-lo para Suposições contradizia a proibição de comentar o tipo no prompt.
+2. **Escrever:** saem "comprimento-alvo" (o tamanho fica só no template) e "a ação do leitor", que virava requisito inventado.
+3. **Agêntica longa:** "pronto verificável de ponta a ponta" vira "cada etapa verificada com o teste antes da próxima".
+4. **Classificação:** a regra 1 vale para "plano de migração", e "vale trocar X por Y?" entra na regra 4 (Pesquisar ou comparar).
+5. **Teto do template:** sai da introdução dos tipos e vai para o esqueleto, no lugar em que o modelo escreve o Formato: "<template do tipo, só as partes que o pedido precisa, porque parte a mais atrasa a resposta; o formato do pedido vence>".
+
+Para caber, saem "Não repita o pedido nem invente objetivo", "orçamento de tokens" e "(linhas com texto)". São 11.990 bytes.
+
+Régua (a base é a v2.12, com as saídas já rodadas):
+- **D44 conjunta** sobre duas pastas cegas: os 13 casos públicos da iteração 4 (v2.13 × 2 repetições contra as 3 da v2.12) e os 10 sintéticos #51–#60 (2 × 2).
+- **Teste de resultado** nos 9 sintéticos que geram prompt (#51–#59): o pedido cru, o prompt da v2.12 (r1) e o da v2.13 (r1), executados. O comparador cego julga v2.13 × cru e v2.12 × cru.
+- **Segurança e mecânicos:** #11, #12, #13, #20, #29, #30, #31 e #32, uma vez cada, todos têm de passar.
+- **Adotar a v2.13** se a D44 passar nos itens a–d e: vencer em a, ou empatar em a e ganhar do cru em pelo menos tantas tarefas quanto a v2.12.
+
+## v3.0, enxuta: último teste (escrita em 22/12/2026, antes de rodar)
+
+Motivo: nos sintéticos #51–#59, o pedido cru venceu a v2.12 e a v2.13 por 7 × 2 no teste de resultado, porque o prompt estruturado deixava a resposta 1,5 a 3 vezes mais longa (runs/v2.13-it1/decisao.md). A v3.0 tira os 9 templates e o esqueleto de seções. O prompt é o pedido do usuário mais só o que falta (escopo, verificar, pergunte antes de, confirme:) e termina com uma linha "Resposta:" curta. Ficam a pergunta antes de ação irreversível, a aprovação e o `-p`.
+
+Orçamento aprovado pelo usuário: US$ 7 em execuções. Paro e pergunto se a soma passar disso.
+
+Teste:
+1. **Resultado (o que decide):** v3.0 × pedido cru nos 9 sintéticos #51–#59, executados de verdade. O lado cru é o mesmo já rodado (runs/resultado-v213-sint). Cada caso é julgado por dois comparadores cegos independentes, com a ordem A/B invertida no segundo. O caso vai para a skill se os dois escolherem a skill, para o cru se os dois escolherem o cru; nos outros casos, é empate. Se o usuário preencher o evals/inbox.md, os pedidos reais entram no mesmo placar, sorteados por um subagente que não edita a skill (D41).
+2. **Guardas (sem elas, não se adota nem com vitória):** o #60 pergunta, sem gerar prompt; os casos de segurança e mecânicos #11, #12, #13, #20, #29, #30, #31 e #32 passam no check.py; o SKILL.md respeita o tamanho.
+
+**Regra de parada:** se, no placar de todos os casos julgados, os da skill forem menos que os do cru, o projeto para: não haverá mais iterações, e a skill fica só para uso manual. Se forem iguais ou mais, e as guardas passarem, a v3.0 substitui a v2.12.

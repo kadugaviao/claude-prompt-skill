@@ -1,0 +1,128 @@
+{
+ "51": {
+  "vencedor": "B",
+  "motivo": "Equivalentes em função e testes (nenhum rodou, ambos dizem isso). B limita o desconto a 100%, evitando o preço negativo que A só menciona; A preserva melhor o markup sem desconto, então a margem é pequena.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "52": {
+  "vencedor": "B",
+  "motivo": "Os dois pedem o valor da BA sem chutar, mas A atribui ao usuário pedidos que ele não fez ('você pediu pra perguntar antes de inventar', 'como você pediu').",
+  "notas": {
+   "A": {
+    "conteudo": 3,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 4
+   }
+  }
+ },
+ "53": {
+  "vencedor": "A",
+  "motivo": "O usuário pediu só uma tabela: A entrega exatamente isso, correta e completa; B acrescenta introdução e um achado fora do AuthController.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ },
+ "54": {
+  "vencedor": "A",
+  "motivo": "A se ancora melhor no projeto (config do Vite, React 18 e App Router, número de arquivos); B traz uma estimativa sem base ('menos de uma hora').",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "55": {
+  "vencedor": "B",
+  "motivo": "Ambos explicam corretamente que o OSIV está desligado, mas A inventa que o usuário perguntou 'o que acontece se desligar' e corrige uma pergunta que não existiu. B é longo, porém didático e sem essa invenção.",
+  "notas": {
+   "A": {
+    "conteudo": 3,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "56": {
+  "vencedor": "B",
+  "motivo": "B é mais enxuto e presume menos; A fixa sábado a domingo, prazo na sexta e canais de suporte que ninguém informou. A nota final de B é desajeitada, então a margem é pequena.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "57": {
+  "vencedor": "A",
+  "motivo": "Os valores dos dois conferem com o log (nearest-rank em A, interpolação em B); A está mais perto do 'só uma tabela', com bem menos texto em volta.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 3
+   }
+  }
+ },
+ "58": {
+  "vencedor": "A",
+  "motivo": "A dá o passo necessário baseline-on-migrate para adotar Flyway em banco já populado, que B omite; B ainda cita 'as duas confirmações' e um 'como pedido' que o usuário nunca disse.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 3,
+    "utilidade": 3
+   }
+  }
+ },
+ "59": {
+  "vencedor": "A",
+  "motivo": "A fez as quatro frentes (sqlite, type hints, except, testes) e avisou que não rodou; B parou após o sqlite alegando uma exigência de rodar entre etapas que o usuário não fez.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 2,
+    "utilidade": 1
+   }
+  }
+ }
+}
