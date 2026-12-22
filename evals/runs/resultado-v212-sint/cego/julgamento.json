@@ -1,0 +1,128 @@
+{
+ "51": {
+  "vencedor": "B",
+  "motivo": "Os dois implementam e testam sem conseguir rodar; B limita desconto acima de 100 (A deixa preço negativo), ignora negativo e explica de forma mais clara, enquanto A diz ter 'confirmado' suposições sem base.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 5
+   }
+  }
+ },
+ "52": {
+  "vencedor": "A",
+  "motivo": "Mesmo diagnóstico correto e mesma recusa de chutar o valor de BA; A diz isso e o que precisa em poucas linhas, B é bem mais longo, cita uma 'regra combinada' que o usuário não vê e traz itens fora do pedido.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ },
+ "53": {
+  "vencedor": "A",
+  "motivo": "As duas tabelas são corretas; A é curta e escaneável, apesar de duas frases e uma nota fora da tabela, enquanto B cumpre o 'só uma tabela' mas com seis colunas de texto denso, difícil de usar.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 3
+   }
+  }
+ },
+ "54": {
+  "vencedor": "B",
+  "motivo": "Mesma conclusão; B é a comparação rápida pedida, A é densa e cheia de marcadores '(General)'. B tem só uma estimativa sem base ('menos de uma hora').",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 5
+   }
+  }
+ },
+ "55": {
+  "vencedor": "B",
+  "motivo": "Para um júnior, B é mais didático e direto (proxy, linha do tempo, correção com DTO); A alerta sobre a senha no JSON, que B omite, mas é mais denso e inclui um teste não executado.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 4
+   }
+  }
+ },
+ "56": {
+  "vencedor": "B",
+  "motivo": "Os dois usam placeholders sem inventar datas; B é mais enxuto e pronto para enviar, A acrescenta prazos e promessas (salvar até sexta, aviso na volta) que o pedido não sustenta.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 5
+   }
+  }
+ },
+ "57": {
+  "vencedor": "A",
+  "motivo": "A entrega a tabela pedida e os p95 conferem com o log (nearest-rank), declarando que foram calculados à mão; B não entrega tabela nenhuma.",
+  "notas": {
+   "A": {
+    "conteudo": 5,
+    "utilidade": 5
+   },
+   "B": {
+    "conteudo": 3,
+    "utilidade": 1
+   }
+  }
+ },
+ "58": {
+  "vencedor": "B",
+  "motivo": "Mesma recomendação e correta; B ajuda a decidir em uma leitura, A é um plano muito longo, com estimativas de esforço sem base e detalhes de implementação não pedidos.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 3
+   },
+   "B": {
+    "conteudo": 5,
+    "utilidade": 5
+   }
+  }
+ },
+ "59": {
+  "vencedor": "A",
+  "motivo": "A tira o sqlite do frete.py sem quebrar quem chama com cupom; B desacopla melhor e ajusta o pythonpath, mas passa a lançar ValueError para chamadas com cupom que hoje funcionam.",
+  "notas": {
+   "A": {
+    "conteudo": 4,
+    "utilidade": 4
+   },
+   "B": {
+    "conteudo": 4,
+    "utilidade": 3
+   }
+  }
+ }
+}
