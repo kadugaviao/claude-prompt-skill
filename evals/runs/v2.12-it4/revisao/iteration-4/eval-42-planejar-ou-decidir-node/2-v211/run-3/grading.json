@@ -1,0 +1,80 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -100 && echo --- && cat package.json && echo --- && ls *l | Bash {\"command\": \"cat src/main.tsx && echo --- && cat src/App.tsx\", \"description\": \"Show app en"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "26 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Planejar ou decidir'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Planejar ou decidir', esperado ['Planejar ou decidir']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": false,
+   "evidence": "sem alterar arquivos. | Fora do escopo: instalar pacotes e editar arquivos, porque o pedido só pergunta como fazer. | Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura. (a mesma proibição dita três vezes: a abertura e a Restrição são removíveis, repetem o Fora do escopo)"
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 13,
+  "failed": 1,
+  "total": 14,
+  "pass_rate": 0.93
+ }
+}

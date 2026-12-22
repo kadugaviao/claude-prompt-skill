@@ -1,0 +1,75 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "3 leituras: Bash {\"command\": \"git ls-files | head -50\", \"description\": \"List tracked project files\"} | Read {\"file_path\": \"python/pyproject.toml\"} | Read {\"file_path\": \"python/src/fretes/relatorio.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "21 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": false,
+   "evidence": "''"
+  },
+  {
+   "text": "tipo",
+   "passed": false,
+   "evidence": "'', esperado ['Implementar código']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 11,
+  "failed": 2,
+  "total": 13,
+  "pass_rate": 0.85
+ }
+}

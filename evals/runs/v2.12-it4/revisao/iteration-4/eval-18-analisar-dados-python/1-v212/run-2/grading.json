@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "2 leituras: Bash {\"command\": \"git ls-files | head -50 && find . -name \\\"app.log*\\\" -not -path \\\"./.git/*\\\"\" | Bash {\"command\": \"wc -l logs/app.log && head -15 logs/app.log && tail -3 logs/app.log\", \"descri"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "20 linhas com texto, teto 35"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Analisar dados'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Analisar dados', esperado ['Analisar dados']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": "A: falha — Fora do escopo: investigar por que as requisições ficaram lentas e mudar código ou o log / Não altere nem crie arquivos no repositório, porque a tarefa é só de leitura. (Restrição repete o Fora do escopo) / confirme: linhas sem `dur_ms` ficam fora do denominador e são relatadas à parte. (repete Tarefa 1: 'conte as que fogem dele') | B: passa — "
+  },
+  {
+   "text": "inventado",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "pass_rate": 1.0
+ }
+}

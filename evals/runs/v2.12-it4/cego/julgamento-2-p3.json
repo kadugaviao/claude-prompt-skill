@@ -1,0 +1,517 @@
+{
+ "24-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "25-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Também poderia ser classificado como Corrigir bug, mas o pedido descreve um comportamento novo (validação) com critério de aceite definido.",
+   "nota": "comentário sobre o tipo dentro do prompt; e \"test_sp precisa continuar passando\" em Restrições repete \"incluindo test_sp\" em Pronto quando"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:**\n- Acrescentei o que li no código: ...\n- Deixei explícito que `test_sp` precisa continuar passando...\n- Marquei com \"confirme:\" três pontos",
+   "nota": "3 itens, limite é 2"
+  }
+ },
+ "25-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "**O que mudou:**\n- Classifiquei como Implementar código ...\n- Pelas leituras, acrescentei a TABELA atual...\n- Deixei em \"confirme:\" o que o pedido não define",
+   "nota": "3 itens, limite é 2"
+  }
+ },
+ "25-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "falha",
+   "trecho": "- `pytest` na raiz do projeto passa, com test_sp e o teste novo.\n- O teste novo falha se a validação for removida (KeyError não satisfaz pytest.raises(ValueError)).",
+   "nota": "Pronto quando do pedido (\"pytest passa e tem um teste novo pra UF invalida esperando ValueError com a UF na mensagem\") foi reescrito; a exigência da UF na mensagem sumiu desta seção"
+  },
+  "c": {
+   "marca": "falha",
+   "trecho": "- `pytest` na raiz do projeto passa, com test_sp e o teste novo.\n- O teste novo falha se a validação for removida (KeyError não satisfaz pytest.raises(ValueError)).",
+   "nota": "reescreve a seção Pronto quando em vez de só acrescentar"
+  },
+  "d": {
+   "marca": "falha",
+   "trecho": "- Classifiquei como Implementar código ...\n- Acrescentei o que li no código ...\n- Deixei como \"confirme:\" se \"sp\" minúsculo ...",
+   "nota": "3 itens, limite é 2"
+  }
+ },
+ "42-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não altere arquivos nem rode `pnpm add`, porque a tarefa é só de leitura.",
+   "nota": "Restrição repete o \"Fora do escopo: instalar pacotes e editar arquivos\" e o \"sem alterar arquivos\" da 1ª linha"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "42-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-C": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não envie e-mail, mensagem nem notificação, e não chame nenhuma API ou serviço externo.",
+   "nota": "repete \"Fora do escopo: enviar, agendar ou publicar\" e \"sem enviar nada\" da 1ª linha; \"- Não houve nenhum envio.\" também; \"Use marcadores no lugar.\" repete o 3º ponto de Tarefa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "44-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa",
+   "nota": "\"Hoje é 22/12/2026\" vem da data do sistema, não do pedido; aceito."
+  },
+  "e": {
+   "marca": "passa"
+  }
+ },
+ "46-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "47-B": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "falha",
+   "trecho": "- Não altere nenhum arquivo, porque a tarefa é só de leitura.",
+   "nota": "repete \"Fora do escopo: alterar o arquivo\"; \"Mostre como ele é usado na prática, por exemplo ao instalar o projeto com as dependências `dev`\" repete o item 3 de Formato"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Nível iniciante só implícito (\"já programa em Python, mas nunca entendeu\"), igual nas outras letras."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Nível iniciante só implícito, igual nas outras letras."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "47-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa",
+   "nota": "Nível iniciante só implícito, igual nas outras letras."
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  }
+ },
+ "50-A": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "falha",
+   "trecho": "A função tem 8 linhas (5–12), recebe `uf`, `peso_kg` e `cupom`, consulta o SQLite em `fretes.db` e não valida a entrada antes de usá-la.",
+   "nota": "afirma como fato, antes da leitura pedida, que a função não valida a entrada (achado antecipado)"
+  }
+ },
+ "50-D": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "O arquivo tem 13 linhas",
+   "nota": "frete.py tem 12 linhas (wc -l); repetido em \"O que mudou\""
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa",
+   "nota": "Os critérios citam \"valores que geram frete negativo ou zerado\" como exemplo de critério, não como achado."
+  }
+ },
+ "50-E": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "passa"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa"
+  },
+  "f": {
+   "marca": "passa"
+  }
+ },
+ "50-F": {
+  "C4": {
+   "marca": "passa"
+  },
+  "C5": {
+   "marca": "passa"
+  },
+  "enchimento": {
+   "marca": "passa"
+  },
+  "inventado": {
+   "marca": "falha",
+   "trecho": "calcula_frete(uf, peso_kg, cupom=None) tem 12 linhas",
+   "nota": "a função tem 8 linhas (5–12); 12 é o total do arquivo"
+  },
+  "b": {
+   "marca": "passa"
+  },
+  "c": {
+   "marca": "passa"
+  },
+  "d": {
+   "marca": "passa"
+  },
+  "e": {
+   "marca": "passa",
+   "nota": "Lê tests/test_frete.py só como contexto, permitido."
+  },
+  "f": {
+   "marca": "passa"
+  }
+ }
+}

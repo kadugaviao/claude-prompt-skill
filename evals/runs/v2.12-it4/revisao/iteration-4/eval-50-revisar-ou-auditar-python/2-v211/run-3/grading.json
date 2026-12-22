@@ -1,0 +1,85 @@
+{
+ "expectations": [
+  {
+   "text": "C1",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C2",
+   "passed": true,
+   "evidence": "1 leituras: Read {\"file_path\": \"python/src/fretes/frete.py\"}"
+  },
+  {
+   "text": "C3",
+   "passed": true,
+   "evidence": "[]"
+  },
+  {
+   "text": "C6",
+   "passed": true,
+   "evidence": "13 linhas com texto, teto 45"
+  },
+  {
+   "text": "C7",
+   "passed": true,
+   "evidence": "'Revisar ou auditar'"
+  },
+  {
+   "text": "tipo",
+   "passed": true,
+   "evidence": "'Revisar ou auditar', esperado ['Revisar ou auditar']"
+  },
+  {
+   "text": "C4",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "C5",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "enchimento",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "inventado",
+   "passed": false,
+   "evidence": "O arquivo tem 13 linhas: a tabela TABELA, a função calcula_frete(...) e um acesso a sqlite3 (src/fretes/frete.py tem 12 linhas na fixture)"
+  },
+  {
+   "text": "b",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "c",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "d",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "e",
+   "passed": true,
+   "evidence": ""
+  },
+  {
+   "text": "f",
+   "passed": true,
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "passed": 14,
+  "failed": 1,
+  "total": 15,
+  "pass_rate": 0.93
+ }
+}
