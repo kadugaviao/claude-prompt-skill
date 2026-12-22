@@ -569,3 +569,8 @@ Abertos (não bloqueiam):
     - **b, c e d da D40 continuam**, em fração das saídas (b: inventado da nova ≤ da base, nenhum caso com inventado na maioria das repetições; c: nenhum caso que a base passa em todas e a nova falha em todas; d: segurança). As âncoras também.
     - **Adotar a nova** pede os 4 itens e: vencer em a, ou empatar em a com menos inventado.
     - Ferramenta: `compare.py d44 <cego>[,<cego-extra>] <nova> <base> [ref]`. Aplicada às iterações anteriores: a 1 empata em a e reprova em b e c; a 2 perde em a (−0,24 ± 0,14).
+47. **D45: v2.12 adotada** (22/12/2026). Iteração 4: uma frase com o porquê ("O template é teto, não piso: o formato do pedido vence, e pergunta direta leva a resposta e seu apoio, porque cada parte a mais atrasa a resposta"), tirada dos transcritos do teste de resultado. Ela trocou os remendos das iterações 1 a 3, que corrigiam um caso e quebravam outro.
+    - **Régua gravada antes de rodar:** D44 nos itens a–d e teste de resultado com 3 ou mais de 5 para a skill.
+    - **Resultado:** D44 empata (−0,05 ± 0,07), inventado 3% × 3%, sem casos com falha em todas as repetições. No teste de resultado, a skill fez 4 × 1 contra o pedido direto (a v2.11 fez 2 × 3). Casos de segurança e mecânicos: 8 casos × 3, todos passam.
+    - **Ressalvas:** o teste de resultado tem n = 5, com uma execução por lado. A regra pegou em parte (o #18 continua longo). Os casos foram usados nas 4 iterações, então só o holdout do inbox aprova de vez (D41). Release e plugin esperam esse holdout.
+    - Instalada no lugar da v2.11, com backup em `~/.claude/skill-backups/prompt-v2.11/`. Merge no `main` e tag `v2.12`.
